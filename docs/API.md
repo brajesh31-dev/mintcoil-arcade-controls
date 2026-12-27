@@ -227,3 +227,7 @@
 - `mintcoil-file-format-gate`: group image/document/data; value {group,file,accepted}; actual File or null form value.
 - `mintcoil-line-clamp`: value 1–5; numeric form string.
 - `mintcoil-currency-wheel`: value {amount,currency,formatted}; JSON form value.
+
+- `mintcoil-query-dock`: value {key,value,enabled,query}; query string form value.
+- `mintcoil-buffer-rail`: value {played,buffered}; JSON form value.
+- `mintcoil-normalize-press`: value {source,mode,result}; result string form value.
