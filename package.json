@@ -21,7 +21,10 @@
     "./mintcoil-detent-volume": "./controls/mintcoil-detent-volume.js",
     "./mintcoil-band-range": "./controls/mintcoil-band-range.js",
     "./mintcoil-basket-check": "./controls/mintcoil-basket-check.js",
-    "./mintcoil-stamp-field": "./controls/mintcoil-stamp-field.js"
+    "./mintcoil-stamp-field": "./controls/mintcoil-stamp-field.js",
+    "./mintcoil-key-hold": "./controls/mintcoil-key-hold.js",
+    "./mintcoil-winding-timer": "./controls/mintcoil-winding-timer.js",
+    "./mintcoil-ticket-search": "./controls/mintcoil-ticket-search.js"
   },
   "files": [
     "controls",
