@@ -11,3 +11,7 @@
 - `mintcoil-token-stepper`: value integer 0–8 getter/setter.
 - `mintcoil-carousel-tabs`: value Toys, Parts or Records; semantic tablist and panel.
 - `mintcoil-detent-volume`: value 0–100 step 10; native alternate range; no autoplay.
+
+- `mintcoil-band-range`: value [lower,upper] 0–100 step 5, form value lower,upper.
+- `mintcoil-basket-check`: value boolean, form on only when checked.
+- `mintcoil-stamp-field`: value string up to twelve code units; clear and native input.
