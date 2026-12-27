@@ -252,3 +252,12 @@ Direct right clock cycles permitted offsets, shortest-path hands track mathemati
 
 ## Column Rack
 Selected tile lifts, slides to new physical position; actual DOM column order and Undo remain synchronized.
+
+## Set Hopper
+Direct independent hopper tokens add/remove actual items and compress into chute, real result count.
+
+## Weighted Beam
+Each brass weight scales and settles against its own pan, numerical result follows arithmetic.
+
+## Duration Gears
+All changed physical gears rotate in consistent direction on carry and borrow, actual canonical total stays synchronized.
