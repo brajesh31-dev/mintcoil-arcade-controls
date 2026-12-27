@@ -2261,7 +2261,8 @@ export const ITEMS=[
       "byte-budget-weight.webp",
       "byte-budget-paper.webp"
     ],
-    "tag": "mintcoil-byte-budget"
+    "tag": "mintcoil-byte-budget",
+    "version": 2
   },
   {
     "slug": "mintcoil-line-height",
@@ -2273,7 +2274,8 @@ export const ITEMS=[
       "line-height-lever.webp",
       "line-height-paper.webp"
     ],
-    "tag": "mintcoil-line-height"
+    "tag": "mintcoil-line-height",
+    "version": 2
   },
   {
     "slug": "mintcoil-dedup-rack",
@@ -2285,7 +2287,8 @@ export const ITEMS=[
       "dedup-rack-coral.webp",
       "dedup-rack-ivory.webp"
     ],
-    "tag": "mintcoil-dedup-rack"
+    "tag": "mintcoil-dedup-rack",
+    "version": 2
   },
   {
     "slug": "mintcoil-collation-dial",
@@ -2322,5 +2325,41 @@ export const ITEMS=[
       "keyboard-mode-ivory.webp"
     ],
     "tag": "mintcoil-keyboard-mode"
+  },
+  {
+    "slug": "mintcoil-range-select",
+    "title": "Range Select Rack",
+    "category": "Input",
+    "description": "Select a contiguous range of six genuine tokens using Shift-click or Shift-arrow, with select all and clear.",
+    "art": [
+      "range-select-frame.webp",
+      "range-select-coral.webp",
+      "range-select-ivory.webp"
+    ],
+    "tag": "mintcoil-range-select"
+  },
+  {
+    "slug": "mintcoil-cursor-guide",
+    "title": "Cursor Guide",
+    "category": "Input",
+    "description": "Set and inspect actual native textarea selection endpoints in UTF-16 code units.",
+    "art": [
+      "cursor-guide-frame.webp",
+      "cursor-guide-pointer.webp",
+      "cursor-guide-ruler.webp"
+    ],
+    "tag": "mintcoil-cursor-guide"
+  },
+  {
+    "slug": "mintcoil-table-transpose",
+    "title": "Table Transpose",
+    "category": "Input",
+    "description": "Transpose a real two-by-three matrix into three-by-two and reverse without altering data.",
+    "art": [
+      "transpose-frame.webp",
+      "transpose-handle.webp",
+      "transpose-card.webp"
+    ],
+    "tag": "mintcoil-table-transpose"
   }
 ];
