@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 171; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 174; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -183,6 +183,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | File Format Gate | `@brajesh31-dev/mintcoil-file-format-gate` |
 | Line Clamp Press | `@brajesh31-dev/mintcoil-line-clamp` |
 | Currency Wheel | `@brajesh31-dev/mintcoil-currency-wheel` |
+| Query Dock | `@brajesh31-dev/mintcoil-query-dock` |
+| Buffer Rail | `@brajesh31-dev/mintcoil-buffer-rail` |
+| Normalize Press | `@brajesh31-dev/mintcoil-normalize-press` |
 
 ## Build and verification
 
