@@ -1012,7 +1012,8 @@ export const ITEMS=[
       "coin-coral.webp",
       "coin-ivory.webp"
     ],
-    "tag": "mintcoil-coin-counter"
+    "tag": "mintcoil-coin-counter",
+    "version": 2
   },
   {
     "slug": "mintcoil-offset-clock",
@@ -1024,7 +1025,8 @@ export const ITEMS=[
       "offset-hand.webp",
       "offset-face.webp"
     ],
-    "tag": "mintcoil-offset-clock"
+    "tag": "mintcoil-offset-clock",
+    "version": 2
   },
   {
     "slug": "mintcoil-column-rack",
@@ -1037,5 +1039,41 @@ export const ITEMS=[
       "column-ivory.webp"
     ],
     "tag": "mintcoil-column-rack"
+  },
+  {
+    "slug": "mintcoil-set-hopper",
+    "title": "Set Hopper",
+    "category": "Input",
+    "description": "True stable union, intersection and A-minus-B of unique user-provided string tokens.",
+    "art": [
+      "set-hopper.webp",
+      "set-star.webp",
+      "set-moon.webp"
+    ],
+    "tag": "mintcoil-set-hopper"
+  },
+  {
+    "slug": "mintcoil-weighted-beam",
+    "title": "Weighted Beam",
+    "category": "Input",
+    "description": "Actual weighted arithmetic mean of two samples, independent adjustable weight and zero-weight validity.",
+    "art": [
+      "weighted-beam.webp",
+      "weighted-coral.webp",
+      "weighted-ivory.webp"
+    ],
+    "tag": "mintcoil-weighted-beam"
+  },
+  {
+    "slug": "mintcoil-duration-gears",
+    "title": "Duration Gears",
+    "category": "Input",
+    "description": "Exact canonical seconds and H:M:S carry/borrow, direct independent mechanical gears.",
+    "art": [
+      "duration-frame.webp",
+      "duration-coral.webp",
+      "duration-ivory.webp"
+    ],
+    "tag": "mintcoil-duration-gears"
   }
 ];
