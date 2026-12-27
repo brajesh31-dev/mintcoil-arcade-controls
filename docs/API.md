@@ -203,3 +203,7 @@
 - `mintcoil-autocomplete-chute`: value selected option, matches and open getters; FormData selection.
 - `mintcoil-tree-branches`: value selected branch, expanded getter/setter; FormData tree state.
 - `mintcoil-tag-rename`: value tag array, selected/draft/acceptable getters; FormData tags.
+
+- `mintcoil-page-size-gate`: value page size, page, pages and visible getters; FormData exact page records.
+- `mintcoil-range-docket`: value date range, active and matches getters; FormData range and matching IDs.
+- `mintcoil-row-detail`: value expanded record IDs; FormData IDs.
