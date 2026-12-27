@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 108; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 111; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -120,6 +120,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Silhouette Valve | `@brajesh31-dev/mintcoil-silhouette-valve` |
 | Frame Reel | `@brajesh31-dev/mintcoil-frame-reel` |
 | CSV Docket | `@brajesh31-dev/mintcoil-csv-docket` |
+| Decimal Lathe | `@brajesh31-dev/mintcoil-decimal-lathe` |
+| Record Sieve | `@brajesh31-dev/mintcoil-record-sieve` |
+| Date Shift | `@brajesh31-dev/mintcoil-date-shift` |
 
 ## Build and verification
 
