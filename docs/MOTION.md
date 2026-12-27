@@ -135,3 +135,12 @@ Ticket advances on explicit check, glass jewel takes valid/invalid color only af
 
 ## Card Archive
 Independent cards enter physical archive box and exit when restored, actual archived state drives position.
+
+## Film Scrubber
+Carriage rolls along real timeline and responds to seek from current position, reverse and cancellation.
+
+## Week Rack
+Independent day tokens flip between sun and star and settle into physical rack, selection reversible.
+
+## Priority Tower
+Selected lens lights and springs subtly while previous lens dims, direct real selection state.
