@@ -223,5 +223,41 @@ export const ITEMS=[
       "discard-cup.webp"
     ],
     "tag": "mintcoil-ticket-discard"
+  },
+  {
+    "slug": "mintcoil-token-dock",
+    "title": "Token Dock",
+    "category": "Selection",
+    "description": "Two unique draggable tokens and three physical dock slots; real atomic placement, swap and Undo.",
+    "art": [
+      "tray-dock.webp",
+      "tray-bolt.webp",
+      "tray-flower.webp"
+    ],
+    "tag": "mintcoil-token-dock"
+  },
+  {
+    "slug": "mintcoil-proof-press",
+    "title": "Proof Press",
+    "category": "Actions",
+    "description": "Review a local sample and press the actual spring plunger to mark approval; revoke state anytime.",
+    "art": [
+      "press-housing.webp",
+      "press-plunger.webp",
+      "press-card.webp"
+    ],
+    "tag": "mintcoil-proof-press"
+  },
+  {
+    "slug": "mintcoil-gear-sort",
+    "title": "Gear Sort",
+    "category": "Selection",
+    "description": "Actual stable sort of caller-provided inventory, dial cycles the order and native select supports explicit choice.",
+    "art": [
+      "gear-console.webp",
+      "gear-brass.webp",
+      "gear-blue.webp"
+    ],
+    "tag": "mintcoil-gear-sort"
   }
 ];
