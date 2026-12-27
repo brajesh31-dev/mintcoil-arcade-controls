@@ -145,4 +145,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Time Window | `npm i @brajesh31-dev/mintcoil-time-window` |
 | Density Fan | `npm i @brajesh31-dev/mintcoil-density-fan` |
 | Pivot Turntable | `npm i @brajesh31-dev/mintcoil-pivot-turntable` |
+| Accordion Bay | `npm i @brajesh31-dev/mintcoil-accordion-bay` |
+| Closable Tab Rail | `npm i @brajesh31-dev/mintcoil-closable-tab-rail` |
+| Validation Station | `npm i @brajesh31-dev/mintcoil-validation-station` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
