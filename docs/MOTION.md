@@ -335,3 +335,12 @@ Physical gate advances as unmatched tickets leave the tray, selected tickets sli
 
 ## Date Shift
 Independent calendar wheel follows signed shifts, both card values show the exact date calculation.
+
+## Text Slice
+Physical paper ribbon extends or retracts with selected text length; lever selects all or clears.
+
+## Change Balance
+Two independent physical weights change and tilt with actual difference; comparison reverses.
+
+## Score Cutoff
+Threshold pointer moves in both directions; independent sample pegs recede when filtered and lift again on return.
