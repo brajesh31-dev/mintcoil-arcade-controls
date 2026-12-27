@@ -47,3 +47,7 @@
 - `mintcoil-mode-disc`: value Browse/Edit/Review.
 - `mintcoil-access-cabinet`: value array Read/Edit/Share, form CSV local flags.
 - `mintcoil-weight-converter`: value canonical grams 0–1000; unit g/oz, converted getter.
+
+- `mintcoil-disclosure-pod`: value boolean open/closed, message upto240 characters.
+- `mintcoil-tag-punch`: value string array up to6, JSON form value.
+- `mintcoil-rewind-history`: value current string, history array, index getter.
