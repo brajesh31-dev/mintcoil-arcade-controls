@@ -102,7 +102,10 @@
     "./mintcoil-snap-board": "./controls/mintcoil-snap-board.js",
     "./mintcoil-mixture-meter": "./controls/mintcoil-mixture-meter.js",
     "./mintcoil-workday-rack": "./controls/mintcoil-workday-rack.js",
-    "./mintcoil-crop-viewer": "./controls/mintcoil-crop-viewer.js"
+    "./mintcoil-crop-viewer": "./controls/mintcoil-crop-viewer.js",
+    "./mintcoil-corner-forge": "./controls/mintcoil-corner-forge.js",
+    "./mintcoil-type-press": "./controls/mintcoil-type-press.js",
+    "./mintcoil-gradient-lens": "./controls/mintcoil-gradient-lens.js"
   },
   "files": [
     "controls",
