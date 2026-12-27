@@ -71,3 +71,7 @@
 - `mintcoil-digit-flip`: value four digit string, local only not authentication.
 - `mintcoil-tape-length`: value centimeters step5, inches getter.
 - `mintcoil-joystick-vector`: value [x,y] each -100–100 step10, form CSV.
+
+- `mintcoil-photo-rotate`: value 0/90/180/270, PNG export locally.
+- `mintcoil-parcel-message`: value current draft; log getter, form current draft.
+- `mintcoil-threshold-gate`: value 0–100 step5, records {name,score} array up to3, matches getter.
