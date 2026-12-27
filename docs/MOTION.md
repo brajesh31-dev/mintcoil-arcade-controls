@@ -389,3 +389,12 @@ Independent command keys rise on selection and descend out of view when filtered
 
 ## Notification Channels
 Three physical lamps illuminate and lift with actual independent local settings, all-on/off are reversible.
+
+## Scroll Shuttle
+Individual rail carriage follows actual scrollTop; reverse drag and keyboard move the same scrollable document.
+
+## Popover Dock
+Physical latch lifts while choices appear, selection settles card, Escape reverses without changing value.
+
+## Inline Edit Press
+Press lever contacts the label only on actual commit, cancel restores previously committed value.
