@@ -124,4 +124,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Find Index | `npm i @brajesh31-dev/mintcoil-find-index` |
 | Key Assignment | `npm i @brajesh31-dev/mintcoil-key-assignment` |
 | Queue Gate | `npm i @brajesh31-dev/mintcoil-queue-gate` |
+| Label Proof | `npm i @brajesh31-dev/mintcoil-label-proof` |
+| Grid Span | `npm i @brajesh31-dev/mintcoil-grid-span` |
+| Border Press | `npm i @brajesh31-dev/mintcoil-border-press` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
