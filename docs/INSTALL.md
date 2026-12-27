@@ -16,4 +16,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Token Stepper | `npm i @brajesh31-dev/mintcoil-token-stepper` |
 | Carousel Tabs | `npm i @brajesh31-dev/mintcoil-carousel-tabs` |
 | Detent Volume | `npm i @brajesh31-dev/mintcoil-detent-volume` |
+| Capsule Band Range | `npm i @brajesh31-dev/mintcoil-band-range` |
+| Basket Check | `npm i @brajesh31-dev/mintcoil-basket-check` |
+| Spring Stamp Field | `npm i @brajesh31-dev/mintcoil-stamp-field` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
