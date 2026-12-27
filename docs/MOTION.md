@@ -425,3 +425,12 @@ Physical tabs raise when active, eject on close, restore in original order.
 
 ## Validation Station
 Central status lens changes on a real validation result and physical press focuses invalid input.
+
+## Sticky Header
+Magnet latch engages and disengages true CSS sticky positioning, native scroll demonstrates the actual difference.
+
+## Flex Axis
+Independent tiles use position-based FLIP animation into actual CSS flex order, reversible and reduced-motion safe.
+
+## Serial Mask
+Physical print lever toggles grouping and ticket feeds from the machine, raw serial preserved.
