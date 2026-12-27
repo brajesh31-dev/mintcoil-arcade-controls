@@ -259,5 +259,41 @@ export const ITEMS=[
       "gear-blue.webp"
     ],
     "tag": "mintcoil-gear-sort"
+  },
+  {
+    "slug": "mintcoil-ticket-pagination",
+    "title": "Ticket Pagination",
+    "category": "Navigation",
+    "description": "Actual bounded pagination via physical punch knob, previous and reset; caller can set total pages.",
+    "art": [
+      "punch-reader.webp",
+      "punch-ticket.webp",
+      "punch-knob.webp"
+    ],
+    "tag": "mintcoil-ticket-pagination"
+  },
+  {
+    "slug": "mintcoil-capsule-filter",
+    "title": "Capsule Rack Filter",
+    "category": "Selection",
+    "description": "Two collectible capsules act as genuine multi-select filters for caller-supplied typed records.",
+    "art": [
+      "rack-cabinet.webp",
+      "rack-star.webp",
+      "rack-moon.webp"
+    ],
+    "tag": "mintcoil-capsule-filter"
+  },
+  {
+    "slug": "mintcoil-notice-flag",
+    "title": "Notice Flag",
+    "category": "Feedback",
+    "description": "Caller-supplied local notice opened by physical flag, dismissed with exact state undo.",
+    "art": [
+      "notice-housing.webp",
+      "notice-flag.webp",
+      "notice-slip.webp"
+    ],
+    "tag": "mintcoil-notice-flag"
   }
 ];
