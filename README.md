@@ -1,4 +1,19 @@
 # Mintcoil Arcade Controls
-Original capsule-arcade mechanisms. Planned 202 independent, zero-dependency controls.
 
-Development in progress; live gallery and release status will be verified separately.
+Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
+
+**Target:** 202 original standalone controls. Source implements 1; live deployment and release status are checked separately.
+
+- [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
+- [Install guide](docs/INSTALL.md)
+- [Motion](docs/MOTION.md) · [API](docs/API.md) · [Accessibility](docs/ACCESSIBILITY.md)
+
+## Components
+
+| Control | Package |
+|---|---|
+| Shell Hatch Switch | `@brajesh31-dev/mintcoil-shell-switch` |
+
+## Build and verification
+
+`npm run check` validates standalone source and byte-matched embedded WebPs. `npm test` exercises functional interaction in three widths and both reduced-motion configurations. Each module is independently usable with no runtime dependencies. GitHub Packages and release assets are supported after full verified release.
