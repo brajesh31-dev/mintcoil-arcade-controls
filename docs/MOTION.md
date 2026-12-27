@@ -18,3 +18,12 @@ Each stage interpolates to its own progress, roll precedes hinge opening and upr
 
 ## Prize Dial Rating
 Independent pointer rotates to real rating, selected star tokens brighten, collectible rises with spring rebound and recedes on clear.
+
+## Token Stepper
+Each token enters the tube and settles at its own stack position; removal reverses trajectory; lever rebounds on real state change.
+
+## Carousel Tabs
+Selected capsule rises independently from its docking recess; pointer slides to selected slot; previous capsule settles on reverse.
+
+## Detent Volume
+Independent knob rotates and horn waves respond to real gain, reverse drag and Escape cancellation; explicit noise sample uses the selected gain.
