@@ -19,4 +19,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Capsule Band Range | `npm i @brajesh31-dev/mintcoil-band-range` |
 | Basket Check | `npm i @brajesh31-dev/mintcoil-basket-check` |
 | Spring Stamp Field | `npm i @brajesh31-dev/mintcoil-stamp-field` |
+| Key Hold Lock | `npm i @brajesh31-dev/mintcoil-key-hold` |
+| Winding Timer | `npm i @brajesh31-dev/mintcoil-winding-timer` |
+| Ticket Search | `npm i @brajesh31-dev/mintcoil-ticket-search` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
