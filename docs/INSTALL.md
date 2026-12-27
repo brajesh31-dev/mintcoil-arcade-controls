@@ -97,4 +97,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Easing Rail | `npm i @brajesh31-dev/mintcoil-easing-rail` |
 | Exposure Projector | `npm i @brajesh31-dev/mintcoil-exposure-projector` |
 | Snap Board | `npm i @brajesh31-dev/mintcoil-snap-board` |
+| Mixture Meter | `npm i @brajesh31-dev/mintcoil-mixture-meter` |
+| Workday Rack | `npm i @brajesh31-dev/mintcoil-workday-rack` |
+| Crop Viewer | `npm i @brajesh31-dev/mintcoil-crop-viewer` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
