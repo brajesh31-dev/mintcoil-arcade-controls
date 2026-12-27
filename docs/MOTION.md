@@ -153,3 +153,12 @@ Independent gear and crank turn only while actual awaited work runs, stop on com
 
 ## Drawer Save
 Physical drawer pulls out and capsule appears for actual stored value, save closes drawer, restore reopens.
+
+## Digit Flip
+Selected individual card flips on actual digit change, direct reverse wraps 0↔9.
+
+## Tape Length
+Flexible artwork extends with actual input, ring moves with length, reverse and cancellation restore.
+
+## Joystick Vector
+Handle tilts and moves in two axes from actual vector, reverse drag and center restore.
