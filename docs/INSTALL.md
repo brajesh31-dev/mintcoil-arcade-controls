@@ -151,4 +151,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Sticky Header | `npm i @brajesh31-dev/mintcoil-sticky-header` |
 | Flex Axis | `npm i @brajesh31-dev/mintcoil-flex-axis` |
 | Serial Mask | `npm i @brajesh31-dev/mintcoil-serial-mask` |
+| Image Position | `npm i @brajesh31-dev/mintcoil-image-position` |
+| Date Format | `npm i @brajesh31-dev/mintcoil-date-format` |
+| Opacity Blend | `npm i @brajesh31-dev/mintcoil-opacity-blend` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
