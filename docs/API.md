@@ -143,3 +143,7 @@
 - `mintcoil-silhouette-valve`: value integer threshold; ready getter; FormData threshold.
 - `mintcoil-frame-reel`: value frame integer, fps, timecode; FormData exact timecode JSON.
 - `mintcoil-csv-docket`: value raw source, rows and reviewed getters; FormData approved rows.
+
+- `mintcoil-decimal-lathe`: value decimal string, places getter and setter, result getter; FormData rounded decimal.
+- `mintcoil-record-sieve`: value search string, matches and selected IDs getters; FormData selected IDs.
+- `mintcoil-date-shift`: value signed day shift, base date, result getter; FormData shifted date.
