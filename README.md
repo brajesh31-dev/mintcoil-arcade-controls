@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 159; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 162; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -171,6 +171,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Gap Gauge | `@brajesh31-dev/mintcoil-gap-gauge` |
 | Layer Order | `@brajesh31-dev/mintcoil-layer-order` |
 | Blur Chamber | `@brajesh31-dev/mintcoil-blur-chamber` |
+| Focus Ring | `@brajesh31-dev/mintcoil-focus-ring` |
+| Underline Switch | `@brajesh31-dev/mintcoil-underline-switch` |
+| Wrap Selector | `@brajesh31-dev/mintcoil-wrap-selector` |
 
 ## Build and verification
 
