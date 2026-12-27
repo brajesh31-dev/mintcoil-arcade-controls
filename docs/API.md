@@ -239,3 +239,7 @@
 - `mintcoil-timezone-wheel`: value {utc,zone,localDate,localTime}; JSON form value.
 - `mintcoil-file-digest`: value {name,size,state,digest}; compute(), clear(); digest or null form value.
 - `mintcoil-fraction-drums`: value {numerator,denominator,reduced,outputNumerator,outputDenominator}; ratio string form value.
+
+- `mintcoil-byte-budget`: value string; bytes; limit; real form validity and string value.
+- `mintcoil-line-height`: value 1–2 in 0.1 steps; numeric form string.
+- `mintcoil-dedup-rack`: value {entries,ignoreCase,deduplicate,output,duplicates}; JSON form value.
