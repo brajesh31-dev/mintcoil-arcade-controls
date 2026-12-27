@@ -836,5 +836,41 @@ export const ITEMS=[
       "pair-moon.webp"
     ],
     "tag": "mintcoil-pair-tray"
+  },
+  {
+    "slug": "mintcoil-replace-punch",
+    "title": "Replace Punch",
+    "category": "Input",
+    "description": "Real literal replace-all, bounded result, match count and exact Undo with physical punch lever.",
+    "art": [
+      "replace-punch.webp",
+      "replace-lever.webp",
+      "replace-card.webp"
+    ],
+    "tag": "mintcoil-replace-punch"
+  },
+  {
+    "slug": "mintcoil-mean-gauge",
+    "title": "Mean Gauge",
+    "category": "Input",
+    "description": "Compute the exact rolling arithmetic mean of up to six numeric samples.",
+    "art": [
+      "mean-gauge.webp",
+      "mean-needle.webp",
+      "mean-wheel.webp"
+    ],
+    "tag": "mintcoil-mean-gauge"
+  },
+  {
+    "slug": "mintcoil-round-robin",
+    "title": "Round Robin",
+    "category": "Actions",
+    "description": "Deterministic cyclic assignment to three recipients, real task log and Undo.",
+    "art": [
+      "round-carousel.webp",
+      "round-blue.webp",
+      "round-coral.webp"
+    ],
+    "tag": "mintcoil-round-robin"
   }
 ];
