@@ -331,5 +331,42 @@ export const ITEMS=[
       "bookmark-clip.webp"
     ],
     "tag": "mintcoil-ribbon-bookmark"
+  },
+  {
+    "slug": "mintcoil-safe-password",
+    "title": "Safe Password",
+    "category": "Input",
+    "description": "Local practice password field with direct rotating safe wheel to reveal or mask, Escape and blur remask. Demo form output always masked.",
+    "art": [
+      "safe-case.webp",
+      "safe-wheel.webp",
+      "safe-slip.webp"
+    ],
+    "tag": "mintcoil-safe-password",
+    "secret": true
+  },
+  {
+    "slug": "mintcoil-marble-route",
+    "title": "Marble Route",
+    "category": "Selection",
+    "description": "Pick either of two glass marbles and route to a chosen left, center or right funnel; deterministic and reversible.",
+    "art": [
+      "marble-gate.webp",
+      "marble-blue.webp",
+      "marble-coral.webp"
+    ],
+    "tag": "mintcoil-marble-route"
+  },
+  {
+    "slug": "mintcoil-clock-time",
+    "title": "Clock Time",
+    "category": "Input",
+    "description": "Actual 24-hour time value selected with independent draggable hour and minute hands, native time input and AM/PM switch.",
+    "art": [
+      "clock-face.webp",
+      "clock-hour.webp",
+      "clock-minute.webp"
+    ],
+    "tag": "mintcoil-clock-time"
   }
 ];
