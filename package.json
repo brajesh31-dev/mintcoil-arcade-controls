@@ -159,7 +159,10 @@
     "./mintcoil-opacity-blend": "./controls/mintcoil-opacity-blend.js",
     "./mintcoil-snap-track": "./controls/mintcoil-snap-track.js",
     "./mintcoil-reading-measure": "./controls/mintcoil-reading-measure.js",
-    "./mintcoil-text-align-press": "./controls/mintcoil-text-align-press.js"
+    "./mintcoil-text-align-press": "./controls/mintcoil-text-align-press.js",
+    "./mintcoil-autocomplete-chute": "./controls/mintcoil-autocomplete-chute.js",
+    "./mintcoil-tree-branches": "./controls/mintcoil-tree-branches.js",
+    "./mintcoil-tag-rename": "./controls/mintcoil-tag-rename.js"
   },
   "files": [
     "controls",
