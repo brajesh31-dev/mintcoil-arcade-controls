@@ -159,3 +159,7 @@
 - `mintcoil-label-proof`: value text, width and mode getters/setters; FormData exact configuration.
 - `mintcoil-grid-span`: value column/row span; FormData exact spans.
 - `mintcoil-border-press`: value width, borderStyle getter/setter; FormData width, style and CSS.
+
+- `mintcoil-optical-fit`: value CSS object-fit mode; FormData mode.
+- `mintcoil-logarithmic-dial`: value number, exponent getter; FormData actual number.
+- `mintcoil-preset-slots`: value adjustable integer, slots and selected getters; FormData actual configuration.
