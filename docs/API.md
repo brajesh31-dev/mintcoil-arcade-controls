@@ -223,3 +223,7 @@
 - `mintcoil-recipient-tray`: value array; capacity 1–4; JSON form value.
 - `mintcoil-subject-press`: value {mode,subject,output}; string form value.
 - `mintcoil-snooze-bell`: duration 5/15/30; start(), cancel(); value {duration,state,remaining}; reminder event.
+
+- `mintcoil-file-format-gate`: group image/document/data; value {group,file,accepted}; actual File or null form value.
+- `mintcoil-line-clamp`: value 1–5; numeric form string.
+- `mintcoil-currency-wheel`: value {amount,currency,formatted}; JSON form value.
