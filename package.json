@@ -75,7 +75,10 @@
     "./mintcoil-note-roll": "./controls/mintcoil-note-roll.js",
     "./mintcoil-manifest-scanner": "./controls/mintcoil-manifest-scanner.js",
     "./mintcoil-text-budget": "./controls/mintcoil-text-budget.js",
-    "./mintcoil-copy-stamp": "./controls/mintcoil-copy-stamp.js"
+    "./mintcoil-copy-stamp": "./controls/mintcoil-copy-stamp.js",
+    "./mintcoil-ratio-counter": "./controls/mintcoil-ratio-counter.js",
+    "./mintcoil-date-span": "./controls/mintcoil-date-span.js",
+    "./mintcoil-pair-tray": "./controls/mintcoil-pair-tray.js"
   },
   "files": [
     "controls",
