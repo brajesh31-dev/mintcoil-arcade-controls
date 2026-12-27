@@ -81,3 +81,12 @@ Dial rotates and capsule center tint and three sample wells update from real hue
 
 ## Ribbon Bookmark
 Independent clip rotates and shifts into the passbook; ribbon unfurls and retracts with spring easing.
+
+## Safe Password
+Safe wheel turns and blank slip emerges on reveal, reverse hides, never displays password on artwork.
+
+## Marble Route
+Direct selected marble moves to chosen outlet with separate spring response; independent routing, clear returns both.
+
+## Clock Time
+Independent hands turn in response to real time; direct pointer drag or keyboard, cancellation restores prior time.
