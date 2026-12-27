@@ -3,3 +3,7 @@
 
 - `mintcoil-gantry-picker`: value selected toy name or null; pending selection index; grab() and cancel().
 - `mintcoil-coil-launcher`: value {power,lastLaunch}; launch event detail {power}; launch().
+
+- `mintcoil-intake-capsule`: value actual file name,size,type,tier array; max 3, max 5 MiB each.
+- `mintcoil-rail-progress`: value numeric 0–100 setter/getter, visualState normalized stages.
+- `mintcoil-prize-dial-rating`: value numeric 0–5, native radio group and clear.
