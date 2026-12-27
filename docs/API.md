@@ -195,3 +195,7 @@
 - `mintcoil-image-position`: value coordinate pair; FormData x and y percentages.
 - `mintcoil-date-format`: value date, locale and result getters; FormData date locale formatted.
 - `mintcoil-opacity-blend`: value opacity integer; FormData percentage.
+
+- `mintcoil-snap-track`: value slide index, FormData actual selected card.
+- `mintcoil-reading-measure`: value measure integer; FormData measure.
+- `mintcoil-text-align-press`: value text alignment; FormData alignment.
