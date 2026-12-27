@@ -440,5 +440,41 @@ export const ITEMS=[
       "weight-capsule.webp"
     ],
     "tag": "mintcoil-weight-converter"
+  },
+  {
+    "slug": "mintcoil-disclosure-pod",
+    "title": "Disclosure Pod",
+    "category": "Navigation",
+    "description": "A real expandable content disclosure with directly interactive lid, spring robot and caller-supplied local message.",
+    "art": [
+      "disclose-bowl.webp",
+      "disclose-lid.webp",
+      "disclose-robot.webp"
+    ],
+    "tag": "mintcoil-disclosure-pod"
+  },
+  {
+    "slug": "mintcoil-tag-punch",
+    "title": "Tag Punch",
+    "category": "Input",
+    "description": "Actual six unique bounded text tags; punch lever creates tag, tap physical tag removes, Undo restores.",
+    "art": [
+      "tag-machine.webp",
+      "tag-blank.webp",
+      "tag-lever.webp"
+    ],
+    "tag": "mintcoil-tag-punch"
+  },
+  {
+    "slug": "mintcoil-rewind-history",
+    "title": "Rewind History",
+    "category": "Actions",
+    "description": "Real local snapshot history with physical Undo/Redo spool; new commit truncates redo branch.",
+    "art": [
+      "history-machine.webp",
+      "history-wheel.webp",
+      "history-reel.webp"
+    ],
+    "tag": "mintcoil-rewind-history"
   }
 ];
