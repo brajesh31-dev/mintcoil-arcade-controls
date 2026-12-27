@@ -963,5 +963,41 @@ export const ITEMS=[
       "chord-ivory.webp"
     ],
     "tag": "mintcoil-chord-panel"
+  },
+  {
+    "slug": "mintcoil-quorum-rack",
+    "title": "Quorum Rack",
+    "category": "Selection",
+    "description": "Three independent local approvals, configurable real quorum and native form validity.",
+    "art": [
+      "quorum-rack.webp",
+      "quorum-coral.webp",
+      "quorum-ivory.webp"
+    ],
+    "tag": "mintcoil-quorum-rack"
+  },
+  {
+    "slug": "mintcoil-bucket-valve",
+    "title": "Bucket Valve",
+    "category": "Input",
+    "description": "Real numeric classification below, inside or above configurable inclusive bounds.",
+    "art": [
+      "bucket-valve.webp",
+      "bucket-handle.webp",
+      "bucket-flow.webp"
+    ],
+    "tag": "mintcoil-bucket-valve"
+  },
+  {
+    "slug": "mintcoil-diff-clip",
+    "title": "Diff Clip",
+    "category": "Input",
+    "description": "Token-level longest common subsequence diff, actual additions and removals, click either clip to reverse.",
+    "art": [
+      "diff-frame.webp",
+      "diff-coral.webp",
+      "diff-ivory.webp"
+    ],
+    "tag": "mintcoil-diff-clip"
   }
 ];
