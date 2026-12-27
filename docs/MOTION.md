@@ -189,3 +189,12 @@ Direct token selection and physical rack slot stamping, individual token move re
 
 ## Note Roll
 Paper feeds according to real character count, lever clears and Undo restores exact multiline text.
+
+## Manifest Scanner
+Card travels into slot with align-and-seat motion; real validation lights lens, eject reverses the path.
+
+## Text Budget
+Spool winds and unwinds with actual character count, tape tracks budget and brake trims exact code points.
+
+## Copy Stamp
+Stamp compresses against ticket during actual request; only verified clipboard success reveals impression and releases ticket.
