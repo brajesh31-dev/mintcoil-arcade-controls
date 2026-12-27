@@ -171,7 +171,10 @@
     "./mintcoil-blur-chamber": "./controls/mintcoil-blur-chamber.js",
     "./mintcoil-focus-ring": "./controls/mintcoil-focus-ring.js",
     "./mintcoil-underline-switch": "./controls/mintcoil-underline-switch.js",
-    "./mintcoil-wrap-selector": "./controls/mintcoil-wrap-selector.js"
+    "./mintcoil-wrap-selector": "./controls/mintcoil-wrap-selector.js",
+    "./mintcoil-breakpoint-carriage": "./controls/mintcoil-breakpoint-carriage.js",
+    "./mintcoil-conditional-latch": "./controls/mintcoil-conditional-latch.js",
+    "./mintcoil-clamp-rail": "./controls/mintcoil-clamp-rail.js"
   },
   "files": [
     "controls",
