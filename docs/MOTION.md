@@ -54,3 +54,12 @@ Beam tips in proportion to imbalance with spring overshoot; latest physical bloc
 
 ## Ticket Discard
 Paper moves into the shredder; glass paper cup rises only when local change completes; undo reverses the path.
+
+## Token Dock
+Selected artwork lifts; actual tokens travel independently to target positions on transfer and undo; direct drag and keyboard alternative.
+
+## Proof Press
+Direct physical plunger compresses and rebounds; approval ink stamp appears only for actual approved state then disappears on revoke.
+
+## Gear Sort
+Direct clickable main gear rotates 36 degrees and matched secondary gear counterrotates; stable actual inventory order changes.
