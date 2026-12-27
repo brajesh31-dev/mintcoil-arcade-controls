@@ -255,3 +255,7 @@
 - `mintcoil-slug-stamp`: value {title,ascii,preview,applied,slug}; applied string or null form value.
 - `mintcoil-repeat-step`: value 0–100; numeric form value.
 - `mintcoil-grapheme-meter`: value string; count; limit; actual form validity.
+
+- `mintcoil-color-format`: value {color,mode,formatted}; formatted string form value.
+- `mintcoil-draft-baseline`: value {baseline,draft,dirty}; committed baseline form value.
+- `mintcoil-delimiter-switch`: value {text,delimiter,trim,tokens}; JSON token array form value.
