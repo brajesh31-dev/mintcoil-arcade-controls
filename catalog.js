@@ -1,0 +1,2 @@
+export const TARGET=202;
+export const ITEMS=[{"slug":"mintcoil-shell-switch","title":"Shell Hatch Switch","category":"Switches","description":"Slide a genuine capsule switch to reveal an upright original collectible robot; independently damped shell, hinge and toy, reversible and interruptible.","art":["switch-lid.webp","switch-bowl.webp","switch-toy.webp","switch-rail.webp"],"tag":"mintcoil-shell-switch"}];
