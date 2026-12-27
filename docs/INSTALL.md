@@ -64,4 +64,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Photo Rotate | `npm i @brajesh31-dev/mintcoil-photo-rotate` |
 | Parcel Message | `npm i @brajesh31-dev/mintcoil-parcel-message` |
 | Threshold Gate | `npm i @brajesh31-dev/mintcoil-threshold-gate` |
+| Lane Transfer | `npm i @brajesh31-dev/mintcoil-lane-transfer` |
+| Seal Dialog | `npm i @brajesh31-dev/mintcoil-seal-dialog` |
+| Service Lift | `npm i @brajesh31-dev/mintcoil-service-lift` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
