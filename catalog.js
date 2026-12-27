@@ -1697,7 +1697,8 @@ export const ITEMS=[
       "time-flip.webp",
       "time-ticket.webp"
     ],
-    "tag": "mintcoil-time-window"
+    "tag": "mintcoil-time-window",
+    "version": 2
   },
   {
     "slug": "mintcoil-density-fan",
@@ -1709,7 +1710,8 @@ export const ITEMS=[
       "density-coral.webp",
       "density-ivory.webp"
     ],
-    "tag": "mintcoil-density-fan"
+    "tag": "mintcoil-density-fan",
+    "version": 2
   },
   {
     "slug": "mintcoil-pivot-turntable",
@@ -1721,7 +1723,8 @@ export const ITEMS=[
       "pivot-knob.webp",
       "pivot-tile.webp"
     ],
-    "tag": "mintcoil-pivot-turntable"
+    "tag": "mintcoil-pivot-turntable",
+    "version": 2
   },
   {
     "slug": "mintcoil-accordion-bay",
@@ -1733,7 +1736,8 @@ export const ITEMS=[
       "accordion-door.webp",
       "accordion-latch.webp"
     ],
-    "tag": "mintcoil-accordion-bay"
+    "tag": "mintcoil-accordion-bay",
+    "version": 2
   },
   {
     "slug": "mintcoil-closable-tab-rail",
@@ -1745,7 +1749,8 @@ export const ITEMS=[
       "tab-ticket.webp",
       "tab-eject.webp"
     ],
-    "tag": "mintcoil-closable-tab-rail"
+    "tag": "mintcoil-closable-tab-rail",
+    "version": 2
   },
   {
     "slug": "mintcoil-validation-station",
@@ -1758,5 +1763,41 @@ export const ITEMS=[
       "validation-ivory.webp"
     ],
     "tag": "mintcoil-validation-station"
+  },
+  {
+    "slug": "mintcoil-sticky-header",
+    "title": "Sticky Header",
+    "category": "Navigation",
+    "description": "Actual sticky header in a real scrollable local document with reversible latch switch.",
+    "art": [
+      "sticky-reader.webp",
+      "sticky-latch.webp",
+      "sticky-card.webp"
+    ],
+    "tag": "mintcoil-sticky-header"
+  },
+  {
+    "slug": "mintcoil-flex-axis",
+    "title": "Flex Axis",
+    "category": "Input",
+    "description": "Actual CSS flex-direction in rows, columns and reversals with keyboard and accessible select.",
+    "art": [
+      "flex-board.webp",
+      "flex-coral.webp",
+      "flex-ivory.webp"
+    ],
+    "tag": "mintcoil-flex-axis"
+  },
+  {
+    "slug": "mintcoil-serial-mask",
+    "title": "Serial Mask",
+    "category": "Input",
+    "description": "Eight-digit local inventory serial, grouped/raw display with exact preserved digits and validation.",
+    "art": [
+      "serial-machine.webp",
+      "serial-lever.webp",
+      "serial-ticket.webp"
+    ],
+    "tag": "mintcoil-serial-mask"
   }
 ];
