@@ -91,3 +91,7 @@
 - `mintcoil-ratio-counter`: value two integers 1–99; reduced getter.
 - `mintcoil-date-span`: value pair ISO dates, days getter or null, reversed getter.
 - `mintcoil-pair-tray`: value array of source/destination objects, one-to-one uniqueness.
+
+- `mintcoil-replace-punch`: value literal text, matches getter.
+- `mintcoil-mean-gauge`: value array 0–100, mean getter or null.
+- `mintcoil-round-robin`: value ordered assignment array, next recipient getter.
