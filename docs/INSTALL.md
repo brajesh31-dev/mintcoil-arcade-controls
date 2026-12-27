@@ -22,4 +22,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Key Hold Lock | `npm i @brajesh31-dev/mintcoil-key-hold` |
 | Winding Timer | `npm i @brajesh31-dev/mintcoil-winding-timer` |
 | Ticket Search | `npm i @brajesh31-dev/mintcoil-ticket-search` |
+| Prize Carousel | `npm i @brajesh31-dev/mintcoil-prize-carousel` |
+| Balance Allocation | `npm i @brajesh31-dev/mintcoil-balance-allocation` |
+| Ticket Discard | `npm i @brajesh31-dev/mintcoil-ticket-discard` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
