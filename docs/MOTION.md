@@ -380,3 +380,12 @@ Winding hand tracks actual timer progress and indicator glows only while a commi
 
 ## Tally Difference
 Independent tactile push keys increment values and keyboard reverses without affecting the other counter.
+
+## Route Breadcrumb
+Independent navigation tokens rise on active route; ancestor selection retracts later slots.
+
+## Command Shelf
+Independent command keys rise on selection and descend out of view when filtered; real event only on activation.
+
+## Notification Channels
+Three physical lamps illuminate and lift with actual independent local settings, all-on/off are reversible.
