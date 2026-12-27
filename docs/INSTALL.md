@@ -10,4 +10,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Shell Hatch Switch | `npm i @brajesh31-dev/mintcoil-shell-switch` |
 | Gantry Picker | `npm i @brajesh31-dev/mintcoil-gantry-picker` |
 | Coil Charge Launcher | `npm i @brajesh31-dev/mintcoil-coil-launcher` |
+| Intake Capsule | `npm i @brajesh31-dev/mintcoil-intake-capsule` |
+| Rail Hatch Progress | `npm i @brajesh31-dev/mintcoil-rail-progress` |
+| Prize Dial Rating | `npm i @brajesh31-dev/mintcoil-prize-dial-rating` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
