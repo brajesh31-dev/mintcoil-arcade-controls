@@ -578,3 +578,12 @@ Actual caps compress under pointer contact and return on release; the numeric va
 
 ## Grapheme Meter
 Brass marker travels with the real grapheme count and highlights when the limit is exceeded; reverses as text is removed.
+
+## Color Format Dial
+Optical lens renders the actual source color while the coral dial turns between representations and the ivory plaque changes its true CSS value.
+
+## Draft Baseline
+Stamp lifts when actual text differs and seats on local commit; the receipt appears on confirmed baseline and retracts when dirty.
+
+## Delimiter Switch
+Coral separator paddle moves through different detents as actual token strips drop into the three pockets.
