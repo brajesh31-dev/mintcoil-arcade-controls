@@ -93,7 +93,10 @@
     "./mintcoil-diff-clip": "./controls/mintcoil-diff-clip.js",
     "./mintcoil-coin-counter": "./controls/mintcoil-coin-counter.js",
     "./mintcoil-offset-clock": "./controls/mintcoil-offset-clock.js",
-    "./mintcoil-column-rack": "./controls/mintcoil-column-rack.js"
+    "./mintcoil-column-rack": "./controls/mintcoil-column-rack.js",
+    "./mintcoil-set-hopper": "./controls/mintcoil-set-hopper.js",
+    "./mintcoil-weighted-beam": "./controls/mintcoil-weighted-beam.js",
+    "./mintcoil-duration-gears": "./controls/mintcoil-duration-gears.js"
   },
   "files": [
     "controls",
