@@ -548,5 +548,41 @@ export const ITEMS=[
       "archive-ivory.webp"
     ],
     "tag": "mintcoil-card-archive"
+  },
+  {
+    "slug": "mintcoil-film-scrubber",
+    "title": "Film Scrubber",
+    "category": "Progress",
+    "description": "Actual elapsed timeline with direct physical carriage seek, play/pause and reset.",
+    "art": [
+      "scrub-rail.webp",
+      "scrub-carriage.webp",
+      "scrub-rocker.webp"
+    ],
+    "tag": "mintcoil-film-scrubber"
+  },
+  {
+    "slug": "mintcoil-week-rack",
+    "title": "Week Rack",
+    "category": "Selection",
+    "description": "Seven independent recurring weekday flags; physical ceramic tokens toggle with presets and clear.",
+    "art": [
+      "week-rack.webp",
+      "week-sun.webp",
+      "week-star.webp"
+    ],
+    "tag": "mintcoil-week-rack"
+  },
+  {
+    "slug": "mintcoil-priority-tower",
+    "title": "Priority Tower",
+    "category": "Selection",
+    "description": "Directly clickable physical glass lenses for genuine Urgent/Normal/Low priority, keyboard arrow access.",
+    "art": [
+      "signal-tower.webp",
+      "signal-coral.webp",
+      "signal-green.webp"
+    ],
+    "tag": "mintcoil-priority-tower"
   }
 ];
