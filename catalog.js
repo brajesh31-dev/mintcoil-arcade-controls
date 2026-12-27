@@ -512,5 +512,41 @@ export const ITEMS=[
       "shutter-handle.webp"
     ],
     "tag": "mintcoil-shutter-reveal"
+  },
+  {
+    "slug": "mintcoil-tempo-pendulum",
+    "title": "Tempo Pendulum",
+    "category": "Selection",
+    "description": "Real silent visual BPM and elapsed beat counter with physical start/pause button.",
+    "art": [
+      "tempo-case.webp",
+      "tempo-pendulum.webp",
+      "tempo-button.webp"
+    ],
+    "tag": "mintcoil-tempo-pendulum"
+  },
+  {
+    "slug": "mintcoil-ticket-format",
+    "title": "Ticket Format",
+    "category": "Input",
+    "description": "Actual local AA-1234 format validation, physical jewel button and ticket insert; no authentication or network.",
+    "art": [
+      "verify-machine.webp",
+      "verify-ticket.webp",
+      "verify-jewel.webp"
+    ],
+    "tag": "mintcoil-ticket-format"
+  },
+  {
+    "slug": "mintcoil-card-archive",
+    "title": "Card Archive",
+    "category": "Actions",
+    "description": "Archive either local card by direct artwork, exact Undo and restore all, stable original order.",
+    "art": [
+      "archive-box.webp",
+      "archive-coral.webp",
+      "archive-ivory.webp"
+    ],
+    "tag": "mintcoil-card-archive"
   }
 ];
