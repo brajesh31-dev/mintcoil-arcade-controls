@@ -2415,7 +2415,8 @@ export const ITEMS=[
       "color-format-knob.webp",
       "color-format-plaque.webp"
     ],
-    "tag": "mintcoil-color-format"
+    "tag": "mintcoil-color-format",
+    "version": 2
   },
   {
     "slug": "mintcoil-draft-baseline",
@@ -2427,7 +2428,8 @@ export const ITEMS=[
       "draft-baseline-stamp.webp",
       "draft-baseline-ticket.webp"
     ],
-    "tag": "mintcoil-draft-baseline"
+    "tag": "mintcoil-draft-baseline",
+    "version": 2
   },
   {
     "slug": "mintcoil-delimiter-switch",
@@ -2476,5 +2478,53 @@ export const ITEMS=[
       "focus-rail-ivory.webp"
     ],
     "tag": "mintcoil-focus-rail"
+  },
+  {
+    "slug": "mintcoil-relative-time",
+    "title": "Relative Time Stamp",
+    "category": "Input",
+    "description": "Generate actual relative date language from a bounded signed offset, unit and locale using Intl.RelativeTimeFormat.",
+    "art": [
+      "relative-time-frame.webp",
+      "relative-time-dial.webp",
+      "relative-time-ticket.webp"
+    ],
+    "tag": "mintcoil-relative-time"
+  },
+  {
+    "slug": "mintcoil-image-probe",
+    "title": "Image Probe",
+    "category": "Input",
+    "description": "Decode and measure a locally selected supported image, with no network upload and an 8 MB file limit.",
+    "art": [
+      "image-probe-frame.webp",
+      "image-probe-latch.webp",
+      "image-probe-photo.webp"
+    ],
+    "tag": "mintcoil-image-probe"
+  },
+  {
+    "slug": "mintcoil-phrase-seal",
+    "title": "Phrase Seal",
+    "category": "Input",
+    "description": "Require a user-defined exact confirmation phrase before recording a reversible local confirmation.",
+    "art": [
+      "phrase-seal-frame.webp",
+      "phrase-seal-stamp.webp",
+      "phrase-seal-paper.webp"
+    ],
+    "tag": "mintcoil-phrase-seal"
+  },
+  {
+    "slug": "mintcoil-final-proof",
+    "title": "Final Proof",
+    "category": "Input",
+    "description": "Review real input fields, confirm a snapshot, then invalidate or undo that confirmation whenever the draft changes.",
+    "art": [
+      "final-proof-frame.webp",
+      "final-proof-lever.webp",
+      "final-proof-ticket.webp"
+    ],
+    "tag": "mintcoil-final-proof"
   }
 ];
