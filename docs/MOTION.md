@@ -216,3 +216,12 @@ Direct coral wheel adds actual sample, brass needle settles at computed mean; re
 
 ## Round Robin
 Capsule moves to next carousel seat on genuine assignment; Undo restores prior recipient.
+
+## Case Shutter
+Shutter slides across optical window as real case conversion takes place, source remains intact; arrow keys reverse.
+
+## Match Dock
+Direct cord selection, ports connect only on actual match and unplug as text diverges.
+
+## Expiry Capsule
+Independent lid moves into machine socket on store and reverses on expiry or clear; clock follows actual deadline.
