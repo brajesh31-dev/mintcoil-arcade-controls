@@ -596,3 +596,15 @@ Coral gear rotates as frame rate changes and an independent spool turns with the
 
 ## Focus Rail
 A selected coral key lifts out of its physical socket, while real keyboard focus moves independently of selection.
+
+## Relative Time Stamp
+Knurled time dial turns between offsets and a physical ticket produces the exact Intl relative-time text.
+
+## Image Probe
+A sliding opaque shutter lifts only on successful image decode, revealing the actual preview and intrinsic pixel dimensions.
+
+## Phrase Seal
+Wax stamp seats only on exact phrase match and a deliberate confirmation; editing the phrase invalidates the seal and reverses the state.
+
+## Final Proof
+Review lever presses the actual proof through the receipt slot, confirm changes the mark, and changing any field retracts the receipt.
