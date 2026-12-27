@@ -202,4 +202,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Color Format Dial | `npm i @brajesh31-dev/mintcoil-color-format` |
 | Draft Baseline | `npm i @brajesh31-dev/mintcoil-draft-baseline` |
 | Delimiter Switch | `npm i @brajesh31-dev/mintcoil-delimiter-switch` |
+| Field State | `npm i @brajesh31-dev/mintcoil-field-state` |
+| Timecode Gear | `npm i @brajesh31-dev/mintcoil-timecode-gear` |
+| Focus Rail | `npm i @brajesh31-dev/mintcoil-focus-rail` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
