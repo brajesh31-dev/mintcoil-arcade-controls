@@ -1050,7 +1050,8 @@ export const ITEMS=[
       "set-star.webp",
       "set-moon.webp"
     ],
-    "tag": "mintcoil-set-hopper"
+    "tag": "mintcoil-set-hopper",
+    "version": 2
   },
   {
     "slug": "mintcoil-weighted-beam",
@@ -1062,7 +1063,8 @@ export const ITEMS=[
       "weighted-coral.webp",
       "weighted-ivory.webp"
     ],
-    "tag": "mintcoil-weighted-beam"
+    "tag": "mintcoil-weighted-beam",
+    "version": 2
   },
   {
     "slug": "mintcoil-duration-gears",
@@ -1086,7 +1088,8 @@ export const ITEMS=[
       "easing-carriage.webp",
       "easing-knob.webp"
     ],
-    "tag": "mintcoil-easing-rail"
+    "tag": "mintcoil-easing-rail",
+    "version": 2
   },
   {
     "slug": "mintcoil-exposure-projector",
@@ -1098,7 +1101,8 @@ export const ITEMS=[
       "exposure-photo.webp",
       "exposure-iris.webp"
     ],
-    "tag": "mintcoil-exposure-projector"
+    "tag": "mintcoil-exposure-projector",
+    "version": 2
   },
   {
     "slug": "mintcoil-snap-board",
@@ -1110,6 +1114,43 @@ export const ITEMS=[
       "snap-ball.webp",
       "snap-magnet.webp"
     ],
-    "tag": "mintcoil-snap-board"
+    "tag": "mintcoil-snap-board",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-mixture-meter",
+    "title": "Mixture Meter",
+    "category": "Input",
+    "description": "Real base-liquid fraction of two benign measured liquid volumes, no hazardous application.",
+    "art": [
+      "mix-dispenser.webp",
+      "mix-knob.webp",
+      "mix-drop.webp"
+    ],
+    "tag": "mintcoil-mixture-meter"
+  },
+  {
+    "slug": "mintcoil-workday-rack",
+    "title": "Workday Rack",
+    "category": "Input",
+    "description": "True inclusive UTC business-day count with weekend inclusion and exact calendar bounds.",
+    "art": [
+      "days-rack.webp",
+      "days-coral.webp",
+      "days-ivory.webp"
+    ],
+    "tag": "mintcoil-workday-rack"
+  },
+  {
+    "slug": "mintcoil-crop-viewer",
+    "title": "Crop Viewer",
+    "category": "Actions",
+    "description": "Genuine center-crop original image with 1:1, 4:3, 16:9 ratios and exact local PNG export.",
+    "art": [
+      "crop-viewer.webp",
+      "crop-image.webp",
+      "crop-lens.webp"
+    ],
+    "tag": "mintcoil-crop-viewer"
   }
 ];
