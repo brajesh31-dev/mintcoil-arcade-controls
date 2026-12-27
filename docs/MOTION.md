@@ -279,3 +279,12 @@ Three independent physical cards alter actual dates and weekend state, date coun
 
 ## Crop Viewer
 Physical lens rotates between ratio presets, preview crops while actual exporter renders exact frame.
+
+## Corner Forge
+Physical screw rotates under drag while real tile border radius changes.
+
+## Type Press
+Thumbwheel directly adjusts actual line height, moving typeset strips; size separately adjusts real font.
+
+## Gradient Lens
+Physical dial takes shortest rotation, reflected gradient in glass matches actual CSS.
