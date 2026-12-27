@@ -584,5 +584,41 @@ export const ITEMS=[
       "signal-green.webp"
     ],
     "tag": "mintcoil-priority-tower"
+  },
+  {
+    "slug": "mintcoil-die-shape",
+    "title": "Die Shape",
+    "category": "Selection",
+    "description": "Actual Star/Circle/Diamond selection with draft then physical approval of shape, revert draft.",
+    "art": [
+      "die-press.webp",
+      "die-star.webp",
+      "die-tile.webp"
+    ],
+    "tag": "mintcoil-die-shape"
+  },
+  {
+    "slug": "mintcoil-refresh-crank",
+    "title": "Refresh Crank",
+    "category": "Actions",
+    "description": "Genuine async caller callback with cancellation, retry and local deterministic demo; no default network.",
+    "art": [
+      "refresh-unit.webp",
+      "refresh-crank.webp",
+      "refresh-gear.webp"
+    ],
+    "tag": "mintcoil-refresh-crank"
+  },
+  {
+    "slug": "mintcoil-drawer-save",
+    "title": "Drawer Save",
+    "category": "Actions",
+    "description": "Explicit local storage save and restore of caller value; physical drawer opens and closes, no cloud sync.",
+    "art": [
+      "drawer-cabinet.webp",
+      "drawer-tray.webp",
+      "drawer-capsule.webp"
+    ],
+    "tag": "mintcoil-drawer-save"
   }
 ];
