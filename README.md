@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 30; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 33; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -42,6 +42,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Safe Password | `@brajesh31-dev/mintcoil-safe-password` |
 | Marble Route | `@brajesh31-dev/mintcoil-marble-route` |
 | Clock Time | `@brajesh31-dev/mintcoil-clock-time` |
+| Date Flip | `@brajesh31-dev/mintcoil-date-flip` |
+| Spotlight Contrast | `@brajesh31-dev/mintcoil-spotlight-contrast` |
+| Receipt Export | `@brajesh31-dev/mintcoil-receipt-export` |
 
 ## Build and verification
 
