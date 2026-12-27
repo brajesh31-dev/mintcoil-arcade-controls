@@ -235,3 +235,7 @@
 - `mintcoil-tri-filter`: value all/include/exclude; filtered records; string form value.
 - `mintcoil-tooltip-anchor`: value top/right/bottom/left; open state; string form value.
 - `mintcoil-resize-jig`: value {width,height}; JSON form value.
+
+- `mintcoil-timezone-wheel`: value {utc,zone,localDate,localTime}; JSON form value.
+- `mintcoil-file-digest`: value {name,size,state,digest}; compute(), clear(); digest or null form value.
+- `mintcoil-fraction-drums`: value {numerator,denominator,reduced,outputNumerator,outputDenominator}; ratio string form value.
