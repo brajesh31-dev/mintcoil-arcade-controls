@@ -11,7 +11,8 @@ export const ITEMS=[
       "switch-toy.webp",
       "switch-rail.webp"
     ],
-    "tag": "mintcoil-shell-switch"
+    "tag": "mintcoil-shell-switch",
+    "version": 3
   },
   {
     "slug": "mintcoil-gantry-picker",
@@ -39,7 +40,8 @@ export const ITEMS=[
       "coil-spring.webp",
       "coil-capsule.webp"
     ],
-    "tag": "mintcoil-coil-launcher"
+    "tag": "mintcoil-coil-launcher",
+    "version": 2
   },
   {
     "slug": "mintcoil-intake-capsule",
@@ -198,7 +200,8 @@ export const ITEMS=[
       "carousel-rocket.webp",
       "carousel-cat.webp"
     ],
-    "tag": "mintcoil-prize-carousel"
+    "tag": "mintcoil-prize-carousel",
+    "version": 2
   },
   {
     "slug": "mintcoil-balance-allocation",
@@ -210,7 +213,8 @@ export const ITEMS=[
       "balance-beam.webp",
       "balance-block.webp"
     ],
-    "tag": "mintcoil-balance-allocation"
+    "tag": "mintcoil-balance-allocation",
+    "version": 2
   },
   {
     "slug": "mintcoil-ticket-discard",
@@ -270,7 +274,8 @@ export const ITEMS=[
       "punch-ticket.webp",
       "punch-knob.webp"
     ],
-    "tag": "mintcoil-ticket-pagination"
+    "tag": "mintcoil-ticket-pagination",
+    "version": 2
   },
   {
     "slug": "mintcoil-capsule-filter",
@@ -294,7 +299,8 @@ export const ITEMS=[
       "notice-flag.webp",
       "notice-slip.webp"
     ],
-    "tag": "mintcoil-notice-flag"
+    "tag": "mintcoil-notice-flag",
+    "version": 2
   },
   {
     "slug": "mintcoil-inspection-loupe",
@@ -451,7 +457,8 @@ export const ITEMS=[
       "disclose-lid.webp",
       "disclose-robot.webp"
     ],
-    "tag": "mintcoil-disclosure-pod"
+    "tag": "mintcoil-disclosure-pod",
+    "version": 3
   },
   {
     "slug": "mintcoil-tag-punch",
@@ -655,7 +662,8 @@ export const ITEMS=[
       "joystick-handle.webp",
       "joystick-arrow.webp"
     ],
-    "tag": "mintcoil-joystick-vector"
+    "tag": "mintcoil-joystick-vector",
+    "version": 2
   },
   {
     "slug": "mintcoil-photo-rotate",
@@ -739,7 +747,8 @@ export const ITEMS=[
       "split-lens.webp",
       "split-slider.webp"
     ],
-    "tag": "mintcoil-viewer-split"
+    "tag": "mintcoil-viewer-split",
+    "version": 2
   },
   {
     "slug": "mintcoil-stock-rack",
@@ -763,7 +772,8 @@ export const ITEMS=[
       "note-paper.webp",
       "note-lever.webp"
     ],
-    "tag": "mintcoil-note-roll"
+    "tag": "mintcoil-note-roll",
+    "version": 2
   },
   {
     "slug": "mintcoil-manifest-scanner",
@@ -799,7 +809,8 @@ export const ITEMS=[
       "copy-stamp.webp",
       "copy-ticket.webp"
     ],
-    "tag": "mintcoil-copy-stamp"
+    "tag": "mintcoil-copy-stamp",
+    "version": 2
   },
   {
     "slug": "mintcoil-ratio-counter",
@@ -823,7 +834,8 @@ export const ITEMS=[
       "span-ticket.webp",
       "span-tab.webp"
     ],
-    "tag": "mintcoil-date-span"
+    "tag": "mintcoil-date-span",
+    "version": 2
   },
   {
     "slug": "mintcoil-pair-tray",
@@ -835,7 +847,8 @@ export const ITEMS=[
       "pair-star.webp",
       "pair-moon.webp"
     ],
-    "tag": "mintcoil-pair-tray"
+    "tag": "mintcoil-pair-tray",
+    "version": 2
   },
   {
     "slug": "mintcoil-replace-punch",
@@ -847,7 +860,8 @@ export const ITEMS=[
       "replace-lever.webp",
       "replace-card.webp"
     ],
-    "tag": "mintcoil-replace-punch"
+    "tag": "mintcoil-replace-punch",
+    "version": 2
   },
   {
     "slug": "mintcoil-mean-gauge",
@@ -859,7 +873,8 @@ export const ITEMS=[
       "mean-needle.webp",
       "mean-wheel.webp"
     ],
-    "tag": "mintcoil-mean-gauge"
+    "tag": "mintcoil-mean-gauge",
+    "version": 2
   },
   {
     "slug": "mintcoil-round-robin",
@@ -871,6 +886,43 @@ export const ITEMS=[
       "round-blue.webp",
       "round-coral.webp"
     ],
-    "tag": "mintcoil-round-robin"
+    "tag": "mintcoil-round-robin",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-case-shutter",
+    "title": "Case Shutter",
+    "category": "Input",
+    "description": "Non-destructive Unicode uppercase/lowercase/original transformation with a physical sliding shutter.",
+    "art": [
+      "case-frame.webp",
+      "case-shutter.webp",
+      "case-glass.webp"
+    ],
+    "tag": "mintcoil-case-shutter"
+  },
+  {
+    "slug": "mintcoil-match-dock",
+    "title": "Match Dock",
+    "category": "Input",
+    "description": "Actual exact or ignore-case repeated text validation, independent cable loop and genuine form validity.",
+    "art": [
+      "match-dock.webp",
+      "match-coral.webp",
+      "match-ivory.webp"
+    ],
+    "tag": "mintcoil-match-dock"
+  },
+  {
+    "slug": "mintcoil-expiry-capsule",
+    "title": "Expiry Capsule",
+    "category": "Actions",
+    "description": "Real time-limited in-memory note with user-selected lifetime, no persistence.",
+    "art": [
+      "expiry-machine.webp",
+      "expiry-lid.webp",
+      "expiry-ball.webp"
+    ],
+    "tag": "mintcoil-expiry-capsule"
   }
 ];
