@@ -127,3 +127,7 @@
 - `mintcoil-corner-forge`: value radius percent; FormData exact CSS percent.
 - `mintcoil-type-press`: value lineHeight and fontSize object.
 - `mintcoil-gradient-lens`: value angle degrees; css getter and FormData exact gradient string.
+
+- `mintcoil-shadow-stage`: value X,Y,blur array; css getter and FormData exact drop-shadow.
+- `mintcoil-align-platform`: value vertical/horizontal index pair; css getter.
+- `mintcoil-direction-printer`: value text/direction object; form actual text/direction.
