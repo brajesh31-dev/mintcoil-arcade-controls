@@ -59,3 +59,7 @@
 - `mintcoil-tempo-pendulum`: value BPM 40–180 step5, running and beats getters.
 - `mintcoil-ticket-format`: value string, valid/checked getters, local formatcheck event.
 - `mintcoil-card-archive`: value array archived names, records two names, active getter, JSON form value.
+
+- `mintcoil-film-scrubber`: value seconds, duration 1–120, running getter.
+- `mintcoil-week-rack`: value ordered array Mon–Sun, form CSV.
+- `mintcoil-priority-tower`: value Urgent/Normal/Low.
