@@ -1278,7 +1278,8 @@ export const ITEMS=[
       "url-ticket.webp",
       "url-button.webp"
     ],
-    "tag": "mintcoil-url-ticket"
+    "tag": "mintcoil-url-ticket",
+    "version": 2
   },
   {
     "slug": "mintcoil-markdown-plate",
@@ -1290,7 +1291,8 @@ export const ITEMS=[
       "markdown-paper.webp",
       "markdown-wheel.webp"
     ],
-    "tag": "mintcoil-markdown-plate"
+    "tag": "mintcoil-markdown-plate",
+    "version": 2
   },
   {
     "slug": "mintcoil-branch-check",
@@ -1302,6 +1304,43 @@ export const ITEMS=[
       "branch-coral.webp",
       "branch-ivory.webp"
     ],
-    "tag": "mintcoil-branch-check"
+    "tag": "mintcoil-branch-check",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-silhouette-valve",
+    "title": "Silhouette Valve",
+    "category": "Input",
+    "description": "Actual thresholded original raster image, with a draggable horizontal shutter and keyboard backup.",
+    "art": [
+      "silhouette-machine.webp",
+      "silhouette-lever.webp",
+      "silhouette-sample.webp"
+    ],
+    "tag": "mintcoil-silhouette-valve"
+  },
+  {
+    "slug": "mintcoil-frame-reel",
+    "title": "Frame Reel",
+    "category": "Input",
+    "description": "Exact integer frame index and non-drop timecode at 24, 25, 30 or 60 fps.",
+    "art": [
+      "frame-holder.webp",
+      "frame-reel.webp",
+      "frame-lever.webp"
+    ],
+    "tag": "mintcoil-frame-reel"
+  },
+  {
+    "slug": "mintcoil-csv-docket",
+    "title": "CSV Docket",
+    "category": "Input",
+    "description": "Strict local CSV parsing that preserves quoted cells and rejects inconsistent row lengths.",
+    "art": [
+      "csv-tray.webp",
+      "csv-paper.webp",
+      "csv-stamp.webp"
+    ],
+    "tag": "mintcoil-csv-docket"
   }
 ];
