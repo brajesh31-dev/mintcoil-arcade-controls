@@ -560,3 +560,12 @@ Two brass-mounted coral levers pivot independently while the ivory lamp illumina
 
 ## Keyboard Mode
 Coral keycap lifts to select the actual keyboard type while ivory caps settle back; the text remains unchanged.
+
+## Range Select Rack
+Selected coral tickets rise together out of the brass-edged slots; extending or reversing the selection changes the exact lifted range.
+
+## Cursor Guide
+A coral guide slides along the ruler with the actual native selection endpoint while the visible text selection changes.
+
+## Table Transpose
+Corner handle turns a quarter turn while ivory cells reorganize into the actual transposed rows and columns.
