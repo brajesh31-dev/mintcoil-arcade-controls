@@ -151,5 +151,41 @@ export const ITEMS=[
       "stamp-ticket.webp"
     ],
     "tag": "mintcoil-stamp-field"
+  },
+  {
+    "slug": "mintcoil-key-hold",
+    "title": "Key Hold Lock",
+    "category": "Actions",
+    "description": "Deliberate 800 ms hold unlocks a physical padlock; partial release cancels, and relock reverses the shackle.",
+    "art": [
+      "lock-body.webp",
+      "lock-key.webp",
+      "lock-shackle.webp"
+    ],
+    "tag": "mintcoil-key-hold"
+  },
+  {
+    "slug": "mintcoil-winding-timer",
+    "title": "Winding Timer",
+    "category": "Feedback",
+    "description": "Real 5\u201360 second countdown with start, pause and reset, physical indicator and silent bell.",
+    "art": [
+      "timer-face.webp",
+      "timer-winder.webp",
+      "timer-bell.webp"
+    ],
+    "tag": "mintcoil-winding-timer"
+  },
+  {
+    "slug": "mintcoil-ticket-search",
+    "title": "Ticket Search",
+    "category": "Input",
+    "description": "Real local case-insensitive filtering of caller-provided records from a ticket inspection desk.",
+    "art": [
+      "search-desk.webp",
+      "search-lens.webp",
+      "search-ticket.webp"
+    ],
+    "tag": "mintcoil-ticket-search"
   }
 ];
