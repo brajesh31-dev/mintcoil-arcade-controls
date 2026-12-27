@@ -201,7 +201,10 @@
     "./mintcoil-table-transpose": "./controls/mintcoil-table-transpose.js",
     "./mintcoil-slug-stamp": "./controls/mintcoil-slug-stamp.js",
     "./mintcoil-repeat-step": "./controls/mintcoil-repeat-step.js",
-    "./mintcoil-grapheme-meter": "./controls/mintcoil-grapheme-meter.js"
+    "./mintcoil-grapheme-meter": "./controls/mintcoil-grapheme-meter.js",
+    "./mintcoil-color-format": "./controls/mintcoil-color-format.js",
+    "./mintcoil-draft-baseline": "./controls/mintcoil-draft-baseline.js",
+    "./mintcoil-delimiter-switch": "./controls/mintcoil-delimiter-switch.js"
   },
   "files": [
     "controls",
