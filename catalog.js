@@ -620,5 +620,41 @@ export const ITEMS=[
       "drawer-capsule.webp"
     ],
     "tag": "mintcoil-drawer-save"
+  },
+  {
+    "slug": "mintcoil-digit-flip",
+    "title": "Digit Flip",
+    "category": "Input",
+    "description": "Actual four-digit local numeric code, select individual printed digit and rotate via physical knob or keyboard.",
+    "art": [
+      "digit-case.webp",
+      "digit-card.webp",
+      "digit-knob.webp"
+    ],
+    "tag": "mintcoil-digit-flip"
+  },
+  {
+    "slug": "mintcoil-tape-length",
+    "title": "Tape Length",
+    "category": "Selection",
+    "description": "Direct physical pull ring sets actual 0\u2013200 cm length and precise inch conversion.",
+    "art": [
+      "tape-housing.webp",
+      "tape-strip.webp",
+      "tape-ring.webp"
+    ],
+    "tag": "mintcoil-tape-length"
+  },
+  {
+    "slug": "mintcoil-joystick-vector",
+    "title": "Joystick Vector",
+    "category": "Selection",
+    "description": "Physical ball-top joystick selects actual bounded X/Y vector, arrow keys and separate accessible ranges.",
+    "art": [
+      "joystick-base.webp",
+      "joystick-handle.webp",
+      "joystick-arrow.webp"
+    ],
+    "tag": "mintcoil-joystick-vector"
   }
 ];
