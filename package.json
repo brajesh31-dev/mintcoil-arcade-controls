@@ -42,7 +42,10 @@
     "./mintcoil-clock-time": "./controls/mintcoil-clock-time.js",
     "./mintcoil-date-flip": "./controls/mintcoil-date-flip.js",
     "./mintcoil-spotlight-contrast": "./controls/mintcoil-spotlight-contrast.js",
-    "./mintcoil-receipt-export": "./controls/mintcoil-receipt-export.js"
+    "./mintcoil-receipt-export": "./controls/mintcoil-receipt-export.js",
+    "./mintcoil-mode-disc": "./controls/mintcoil-mode-disc.js",
+    "./mintcoil-access-cabinet": "./controls/mintcoil-access-cabinet.js",
+    "./mintcoil-weight-converter": "./controls/mintcoil-weight-converter.js"
   },
   "files": [
     "controls",
