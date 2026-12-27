@@ -7,3 +7,7 @@
 - `mintcoil-intake-capsule`: value actual file name,size,type,tier array; max 3, max 5 MiB each.
 - `mintcoil-rail-progress`: value numeric 0–100 setter/getter, visualState normalized stages.
 - `mintcoil-prize-dial-rating`: value numeric 0–5, native radio group and clear.
+
+- `mintcoil-token-stepper`: value integer 0–8 getter/setter.
+- `mintcoil-carousel-tabs`: value Toys, Parts or Records; semantic tablist and panel.
+- `mintcoil-detent-volume`: value 0–100 step 10; native alternate range; no autoplay.
