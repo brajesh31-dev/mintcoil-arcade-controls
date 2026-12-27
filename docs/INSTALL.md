@@ -52,4 +52,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Tempo Pendulum | `npm i @brajesh31-dev/mintcoil-tempo-pendulum` |
 | Ticket Format | `npm i @brajesh31-dev/mintcoil-ticket-format` |
 | Card Archive | `npm i @brajesh31-dev/mintcoil-card-archive` |
+| Film Scrubber | `npm i @brajesh31-dev/mintcoil-film-scrubber` |
+| Week Rack | `npm i @brajesh31-dev/mintcoil-week-rack` |
+| Priority Tower | `npm i @brajesh31-dev/mintcoil-priority-tower` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
