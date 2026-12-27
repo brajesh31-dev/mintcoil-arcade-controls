@@ -51,7 +51,10 @@
     "./mintcoil-rewind-history": "./controls/mintcoil-rewind-history.js",
     "./mintcoil-address-label": "./controls/mintcoil-address-label.js",
     "./mintcoil-compass-heading": "./controls/mintcoil-compass-heading.js",
-    "./mintcoil-shutter-reveal": "./controls/mintcoil-shutter-reveal.js"
+    "./mintcoil-shutter-reveal": "./controls/mintcoil-shutter-reveal.js",
+    "./mintcoil-tempo-pendulum": "./controls/mintcoil-tempo-pendulum.js",
+    "./mintcoil-ticket-format": "./controls/mintcoil-ticket-format.js",
+    "./mintcoil-card-archive": "./controls/mintcoil-card-archive.js"
   },
   "files": [
     "controls",
