@@ -67,4 +67,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Lane Transfer | `npm i @brajesh31-dev/mintcoil-lane-transfer` |
 | Seal Dialog | `npm i @brajesh31-dev/mintcoil-seal-dialog` |
 | Service Lift | `npm i @brajesh31-dev/mintcoil-service-lift` |
+| Viewer Split | `npm i @brajesh31-dev/mintcoil-viewer-split` |
+| Stock Rack | `npm i @brajesh31-dev/mintcoil-stock-rack` |
+| Note Roll | `npm i @brajesh31-dev/mintcoil-note-roll` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
