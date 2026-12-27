@@ -120,7 +120,10 @@
     "./mintcoil-csv-docket": "./controls/mintcoil-csv-docket.js",
     "./mintcoil-decimal-lathe": "./controls/mintcoil-decimal-lathe.js",
     "./mintcoil-record-sieve": "./controls/mintcoil-record-sieve.js",
-    "./mintcoil-date-shift": "./controls/mintcoil-date-shift.js"
+    "./mintcoil-date-shift": "./controls/mintcoil-date-shift.js",
+    "./mintcoil-text-slice": "./controls/mintcoil-text-slice.js",
+    "./mintcoil-change-balance": "./controls/mintcoil-change-balance.js",
+    "./mintcoil-score-cutoff": "./controls/mintcoil-score-cutoff.js"
   },
   "files": [
     "controls",
