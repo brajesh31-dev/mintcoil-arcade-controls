@@ -479,3 +479,12 @@ Independent glass plates lift and their real stacking order changes; Undo restor
 
 ## Blur Chamber
 Physical focus knob rotates with actual Gaussian blur; original image becomes sharp when returning to zero.
+
+## Focus Ring
+Coral brass dial rotates with real outline width; preview key displays the current ring and reverses.
+
+## Underline Switch
+Coral cast lever pivots to apply or remove link decoration; reverse movement restores the underline.
+
+## Wrap Selector
+Independent enamel selectors rise and fall as the live print sample reflows.
