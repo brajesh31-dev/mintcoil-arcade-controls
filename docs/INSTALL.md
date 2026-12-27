@@ -133,4 +133,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Document Carousel | `npm i @brajesh31-dev/mintcoil-document-carousel` |
 | Debounce Clock | `npm i @brajesh31-dev/mintcoil-debounce-clock` |
 | Tally Difference | `npm i @brajesh31-dev/mintcoil-tally-difference` |
+| Route Breadcrumb | `npm i @brajesh31-dev/mintcoil-route-breadcrumb` |
+| Command Shelf | `npm i @brajesh31-dev/mintcoil-command-shelf` |
+| Notification Channels | `npm i @brajesh31-dev/mintcoil-notification-channels` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
