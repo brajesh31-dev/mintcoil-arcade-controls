@@ -129,7 +129,10 @@
     "./mintcoil-queue-gate": "./controls/mintcoil-queue-gate.js",
     "./mintcoil-label-proof": "./controls/mintcoil-label-proof.js",
     "./mintcoil-grid-span": "./controls/mintcoil-grid-span.js",
-    "./mintcoil-border-press": "./controls/mintcoil-border-press.js"
+    "./mintcoil-border-press": "./controls/mintcoil-border-press.js",
+    "./mintcoil-optical-fit": "./controls/mintcoil-optical-fit.js",
+    "./mintcoil-logarithmic-dial": "./controls/mintcoil-logarithmic-dial.js",
+    "./mintcoil-preset-slots": "./controls/mintcoil-preset-slots.js"
   },
   "files": [
     "controls",
