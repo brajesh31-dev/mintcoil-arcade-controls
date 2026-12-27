@@ -187,4 +187,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Timezone Wheel | `npm i @brajesh31-dev/mintcoil-timezone-wheel` |
 | File Digest | `npm i @brajesh31-dev/mintcoil-file-digest` |
 | Fraction Drums | `npm i @brajesh31-dev/mintcoil-fraction-drums` |
+| Byte Budget | `npm i @brajesh31-dev/mintcoil-byte-budget` |
+| Line Height Gauge | `npm i @brajesh31-dev/mintcoil-line-height` |
+| Dedup Rack | `npm i @brajesh31-dev/mintcoil-dedup-rack` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
