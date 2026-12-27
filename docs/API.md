@@ -191,3 +191,7 @@
 - `mintcoil-sticky-header`: value boolean sticky preference; FormData boolean string.
 - `mintcoil-flex-axis`: value flex-direction; FormData direction.
 - `mintcoil-serial-mask`: value raw inventory digits, grouped/result getters; FormData raw digits.
+
+- `mintcoil-image-position`: value coordinate pair; FormData x and y percentages.
+- `mintcoil-date-format`: value date, locale and result getters; FormData date locale formatted.
+- `mintcoil-opacity-blend`: value opacity integer; FormData percentage.
