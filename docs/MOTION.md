@@ -306,3 +306,12 @@ Physical pin tips move on board, live line endpoints and true mathematical dista
 
 ## JSON Press
 Physical press lever toggles real formatting, rejected JSON shows no fabricated success.
+
+## URL Ticket
+Independent paper feeds out of terminal and retracts on second action; actual query is encoded without navigation.
+
+## Markdown Plate
+Physical type wheel rotates and pulls plate between raw source and safe proof; no active HTML.
+
+## Branch Check
+Independent raised coral pegs and ivory inactive pegs; parent rotates for mixed state and toggles all.
