@@ -167,3 +167,7 @@
 - `mintcoil-document-carousel`: value document array, page getter/setter; FormData documents and page.
 - `mintcoil-debounce-clock`: value committed text; draft, pending and delay; FormData committed text.
 - `mintcoil-tally-difference`: value two counters, difference getter; FormData counts and difference.
+
+- `mintcoil-route-breadcrumb`: value path array; children getter; FormData path.
+- `mintcoil-command-shelf`: value selected command, query and matches getters; mintcoil-command event; FormData command.
+- `mintcoil-notification-channels`: value boolean array; FormData preference mapping.
