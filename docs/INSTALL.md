@@ -88,4 +88,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Quorum Rack | `npm i @brajesh31-dev/mintcoil-quorum-rack` |
 | Bucket Valve | `npm i @brajesh31-dev/mintcoil-bucket-valve` |
 | Diff Clip | `npm i @brajesh31-dev/mintcoil-diff-clip` |
+| Coin Counter | `npm i @brajesh31-dev/mintcoil-coin-counter` |
+| Offset Clock | `npm i @brajesh31-dev/mintcoil-offset-clock` |
+| Column Rack | `npm i @brajesh31-dev/mintcoil-column-rack` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
