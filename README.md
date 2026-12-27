@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 141; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 144; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -153,6 +153,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Accordion Bay | `@brajesh31-dev/mintcoil-accordion-bay` |
 | Closable Tab Rail | `@brajesh31-dev/mintcoil-closable-tab-rail` |
 | Validation Station | `@brajesh31-dev/mintcoil-validation-station` |
+| Sticky Header | `@brajesh31-dev/mintcoil-sticky-header` |
+| Flex Axis | `@brajesh31-dev/mintcoil-flex-axis` |
+| Serial Mask | `@brajesh31-dev/mintcoil-serial-mask` |
 
 ## Build and verification
 
