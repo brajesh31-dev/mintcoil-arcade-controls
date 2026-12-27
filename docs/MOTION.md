@@ -488,3 +488,12 @@ Coral cast lever pivots to apply or remove link decoration; reverse movement res
 
 ## Wrap Selector
 Independent enamel selectors rise and fall as the live print sample reflows.
+
+## Breakpoint Carriage
+Independent coral carriage moves horizontally while the viewport expands and the ivory tiles reflow.
+
+## Conditional Latch
+Physical lever pivots as the optional field drops into the cabinet; reverse retracts it and reopening restores the draft.
+
+## Clamp Rail
+Independent opposed clamp jaws narrow or widen a real numeric band while the stored value is constrained.
