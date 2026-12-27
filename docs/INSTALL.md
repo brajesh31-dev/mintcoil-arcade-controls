@@ -154,4 +154,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Image Position | `npm i @brajesh31-dev/mintcoil-image-position` |
 | Date Format | `npm i @brajesh31-dev/mintcoil-date-format` |
 | Opacity Blend | `npm i @brajesh31-dev/mintcoil-opacity-blend` |
+| Snap Track | `npm i @brajesh31-dev/mintcoil-snap-track` |
+| Reading Measure | `npm i @brajesh31-dev/mintcoil-reading-measure` |
+| Text Align Press | `npm i @brajesh31-dev/mintcoil-text-align-press` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
