@@ -49,4 +49,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Address Label | `npm i @brajesh31-dev/mintcoil-address-label` |
 | Compass Heading | `npm i @brajesh31-dev/mintcoil-compass-heading` |
 | Shutter Reveal | `npm i @brajesh31-dev/mintcoil-shutter-reveal` |
+| Tempo Pendulum | `npm i @brajesh31-dev/mintcoil-tempo-pendulum` |
+| Ticket Format | `npm i @brajesh31-dev/mintcoil-ticket-format` |
+| Card Archive | `npm i @brajesh31-dev/mintcoil-card-archive` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
