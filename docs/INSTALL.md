@@ -163,4 +163,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Page Size Gate | `npm i @brajesh31-dev/mintcoil-page-size-gate` |
 | Range Docket | `npm i @brajesh31-dev/mintcoil-range-docket` |
 | Row Detail | `npm i @brajesh31-dev/mintcoil-row-detail` |
+| Gap Gauge | `npm i @brajesh31-dev/mintcoil-gap-gauge` |
+| Layer Order | `npm i @brajesh31-dev/mintcoil-layer-order` |
+| Blur Chamber | `npm i @brajesh31-dev/mintcoil-blur-chamber` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
