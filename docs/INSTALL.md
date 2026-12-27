@@ -85,4 +85,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Blend Chamber | `npm i @brajesh31-dev/mintcoil-blend-chamber` |
 | Format Register | `npm i @brajesh31-dev/mintcoil-format-register` |
 | Chord Panel | `npm i @brajesh31-dev/mintcoil-chord-panel` |
+| Quorum Rack | `npm i @brajesh31-dev/mintcoil-quorum-rack` |
+| Bucket Valve | `npm i @brajesh31-dev/mintcoil-bucket-valve` |
+| Diff Clip | `npm i @brajesh31-dev/mintcoil-diff-clip` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
