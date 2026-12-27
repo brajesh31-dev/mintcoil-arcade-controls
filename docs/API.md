@@ -27,3 +27,7 @@
 - `mintcoil-token-dock`: value ordered array of Bolt, Flower and empty; form CSV.
 - `mintcoil-proof-press`: value boolean, form approved or unapproved.
 - `mintcoil-gear-sort`: value name/stock/stock-desc, records {name,stock} array, sorted getter.
+
+- `mintcoil-ticket-pagination`: value integer page 1–total, total 1–99.
+- `mintcoil-capsule-filter`: value array Star/Moon, records and matches arrays.
+- `mintcoil-notice-flag`: value unread/read/dismissed, message string up to 80 chars.
