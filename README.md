@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 75; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 78; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -87,6 +87,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Case Shutter | `@brajesh31-dev/mintcoil-case-shutter` |
 | Match Dock | `@brajesh31-dev/mintcoil-match-dock` |
 | Expiry Capsule | `@brajesh31-dev/mintcoil-expiry-capsule` |
+| Blend Chamber | `@brajesh31-dev/mintcoil-blend-chamber` |
+| Format Register | `@brajesh31-dev/mintcoil-format-register` |
+| Chord Panel | `@brajesh31-dev/mintcoil-chord-panel` |
 
 ## Build and verification
 
