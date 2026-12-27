@@ -147,7 +147,10 @@
     "./mintcoil-aspect-coupler": "./controls/mintcoil-aspect-coupler.js",
     "./mintcoil-time-window": "./controls/mintcoil-time-window.js",
     "./mintcoil-density-fan": "./controls/mintcoil-density-fan.js",
-    "./mintcoil-pivot-turntable": "./controls/mintcoil-pivot-turntable.js"
+    "./mintcoil-pivot-turntable": "./controls/mintcoil-pivot-turntable.js",
+    "./mintcoil-accordion-bay": "./controls/mintcoil-accordion-bay.js",
+    "./mintcoil-closable-tab-rail": "./controls/mintcoil-closable-tab-rail.js",
+    "./mintcoil-validation-station": "./controls/mintcoil-validation-station.js"
   },
   "files": [
     "controls",
