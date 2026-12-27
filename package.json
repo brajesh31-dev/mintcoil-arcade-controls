@@ -105,7 +105,10 @@
     "./mintcoil-crop-viewer": "./controls/mintcoil-crop-viewer.js",
     "./mintcoil-corner-forge": "./controls/mintcoil-corner-forge.js",
     "./mintcoil-type-press": "./controls/mintcoil-type-press.js",
-    "./mintcoil-gradient-lens": "./controls/mintcoil-gradient-lens.js"
+    "./mintcoil-gradient-lens": "./controls/mintcoil-gradient-lens.js",
+    "./mintcoil-shadow-stage": "./controls/mintcoil-shadow-stage.js",
+    "./mintcoil-align-platform": "./controls/mintcoil-align-platform.js",
+    "./mintcoil-direction-printer": "./controls/mintcoil-direction-printer.js"
   },
   "files": [
     "controls",
