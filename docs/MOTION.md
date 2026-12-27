@@ -470,3 +470,12 @@ Gate lever engages and reverses actual date filtering, matching record IDs print
 
 ## Row Detail
 Individual physical drawer fronts pull out with real details and return on collapse.
+
+## Gap Gauge
+Physical gauge handle tracks actual CSS gap while independent tiles separate or reunite.
+
+## Layer Order
+Independent glass plates lift and their real stacking order changes; Undo restores the previous arrangement.
+
+## Blur Chamber
+Physical focus knob rotates with actual Gaussian blur; original image becomes sharp when returning to zero.
