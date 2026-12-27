@@ -1203,7 +1203,8 @@ export const ITEMS=[
       "shadow-cube.webp",
       "shadow-lamp.webp"
     ],
-    "tag": "mintcoil-shadow-stage"
+    "tag": "mintcoil-shadow-stage",
+    "version": 2
   },
   {
     "slug": "mintcoil-align-platform",
@@ -1215,7 +1216,8 @@ export const ITEMS=[
       "align-cube.webp",
       "align-knob.webp"
     ],
-    "tag": "mintcoil-align-platform"
+    "tag": "mintcoil-align-platform",
+    "version": 2
   },
   {
     "slug": "mintcoil-direction-printer",
@@ -1228,5 +1230,41 @@ export const ITEMS=[
       "direction-lever.webp"
     ],
     "tag": "mintcoil-direction-printer"
+  },
+  {
+    "slug": "mintcoil-pixel-loupe",
+    "title": "Pixel Loupe",
+    "category": "Input",
+    "description": "Actual canvas RGB sampling of an original still life, click/drag and keyboard coordinates.",
+    "art": [
+      "pixel-frame.webp",
+      "pixel-sample.webp",
+      "pixel-loupe.webp"
+    ],
+    "tag": "mintcoil-pixel-loupe"
+  },
+  {
+    "slug": "mintcoil-path-measure",
+    "title": "Path Measure",
+    "category": "Input",
+    "description": "Real Euclidean distance between two independent draggable measuring pins in calibrated units.",
+    "art": [
+      "path-board.webp",
+      "path-coral.webp",
+      "path-ivory.webp"
+    ],
+    "tag": "mintcoil-path-measure"
+  },
+  {
+    "slug": "mintcoil-json-press",
+    "title": "JSON Press",
+    "category": "Input",
+    "description": "Strict native local JSON validation with pretty and compact formatting and unchanged source.",
+    "art": [
+      "json-press.webp",
+      "json-paper.webp",
+      "json-lever.webp"
+    ],
+    "tag": "mintcoil-json-press"
   }
 ];
