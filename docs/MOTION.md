@@ -171,3 +171,12 @@ Envelope enters physical hatch only upon explicit local deposit, Undo restores e
 
 ## Threshold Gate
 Physical slide gate moves vertically and independent pearls signal actual filtered records; reversible.
+
+## Lane Transfer
+Physical plus/minus controls transfer real selected item and badge slides between lanes with reversible motion.
+
+## Seal Dialog
+Direct trigger opens genuine modal; seal emerges only on confirm and retracts on Undo.
+
+## Service Lift
+Independent elevator travels to real selected accessible floor, reverse and reset; the next floor must be unlocked.
