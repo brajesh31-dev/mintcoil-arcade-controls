@@ -2146,7 +2146,8 @@ export const ITEMS=[
       "query-dock-key.webp",
       "query-dock-ticket.webp"
     ],
-    "tag": "mintcoil-query-dock"
+    "tag": "mintcoil-query-dock",
+    "version": 2
   },
   {
     "slug": "mintcoil-buffer-rail",
@@ -2158,7 +2159,8 @@ export const ITEMS=[
       "buffer-rail-coral.webp",
       "buffer-rail-ivory.webp"
     ],
-    "tag": "mintcoil-buffer-rail"
+    "tag": "mintcoil-buffer-rail",
+    "version": 2
   },
   {
     "slug": "mintcoil-normalize-press",
@@ -2170,7 +2172,8 @@ export const ITEMS=[
       "normalize-press-sheet.webp",
       "normalize-press-lever.webp"
     ],
-    "tag": "mintcoil-normalize-press"
+    "tag": "mintcoil-normalize-press",
+    "version": 2
   },
   {
     "slug": "mintcoil-tri-filter",
@@ -2207,5 +2210,41 @@ export const ITEMS=[
       "resize-jig-panel.webp"
     ],
     "tag": "mintcoil-resize-jig"
+  },
+  {
+    "slug": "mintcoil-timezone-wheel",
+    "title": "Timezone Wheel",
+    "category": "Input",
+    "description": "Format one actual UTC instant into five IANA time zones, including daylight saving changes.",
+    "art": [
+      "timezone-frame.webp",
+      "timezone-knob.webp",
+      "timezone-hand.webp"
+    ],
+    "tag": "mintcoil-timezone-wheel"
+  },
+  {
+    "slug": "mintcoil-file-digest",
+    "title": "File Digest",
+    "category": "Input",
+    "description": "Compute an actual SHA-256 checksum of a selected local file, with clear/cancellation and an 8 MB bound.",
+    "art": [
+      "file-digest-frame.webp",
+      "file-digest-paper.webp",
+      "file-digest-latch.webp"
+    ],
+    "tag": "mintcoil-file-digest"
+  },
+  {
+    "slug": "mintcoil-fraction-drums",
+    "title": "Fraction Drums",
+    "category": "Input",
+    "description": "Reduce any bounded integer fraction exactly using greatest common divisor and restore the original ratio.",
+    "art": [
+      "fraction-frame.webp",
+      "fraction-coral.webp",
+      "fraction-ivory.webp"
+    ],
+    "tag": "mintcoil-fraction-drums"
   }
 ];
