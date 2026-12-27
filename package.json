@@ -54,7 +54,10 @@
     "./mintcoil-shutter-reveal": "./controls/mintcoil-shutter-reveal.js",
     "./mintcoil-tempo-pendulum": "./controls/mintcoil-tempo-pendulum.js",
     "./mintcoil-ticket-format": "./controls/mintcoil-ticket-format.js",
-    "./mintcoil-card-archive": "./controls/mintcoil-card-archive.js"
+    "./mintcoil-card-archive": "./controls/mintcoil-card-archive.js",
+    "./mintcoil-film-scrubber": "./controls/mintcoil-film-scrubber.js",
+    "./mintcoil-week-rack": "./controls/mintcoil-week-rack.js",
+    "./mintcoil-priority-tower": "./controls/mintcoil-priority-tower.js"
   },
   "files": [
     "controls",
