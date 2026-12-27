@@ -175,4 +175,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Recipient Tray | `npm i @brajesh31-dev/mintcoil-recipient-tray` |
 | Subject Press | `npm i @brajesh31-dev/mintcoil-subject-press` |
 | Snooze Bell | `npm i @brajesh31-dev/mintcoil-snooze-bell` |
+| File Format Gate | `npm i @brajesh31-dev/mintcoil-file-format-gate` |
+| Line Clamp Press | `npm i @brajesh31-dev/mintcoil-line-clamp` |
+| Currency Wheel | `npm i @brajesh31-dev/mintcoil-currency-wheel` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
