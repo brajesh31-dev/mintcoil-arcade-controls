@@ -119,3 +119,7 @@
 - `mintcoil-easing-rail`: value easing CSS string, duration ms, end boolean.
 - `mintcoil-exposure-projector`: value brightness percentage 50–150.
 - `mintcoil-snap-board`: value coordinate pair, snap getter; form position and snap.
+
+- `mintcoil-mixture-meter`: value two milliliter counts, percentage getter, actual percentage in FormData.
+- `mintcoil-workday-rack`: value start/end pair, days or null, includeWeekends getter.
+- `mintcoil-crop-viewer`: value ratio string, dimensions getter.
