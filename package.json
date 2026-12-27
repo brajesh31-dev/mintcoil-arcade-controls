@@ -117,7 +117,10 @@
     "./mintcoil-branch-check": "./controls/mintcoil-branch-check.js",
     "./mintcoil-silhouette-valve": "./controls/mintcoil-silhouette-valve.js",
     "./mintcoil-frame-reel": "./controls/mintcoil-frame-reel.js",
-    "./mintcoil-csv-docket": "./controls/mintcoil-csv-docket.js"
+    "./mintcoil-csv-docket": "./controls/mintcoil-csv-docket.js",
+    "./mintcoil-decimal-lathe": "./controls/mintcoil-decimal-lathe.js",
+    "./mintcoil-record-sieve": "./controls/mintcoil-record-sieve.js",
+    "./mintcoil-date-shift": "./controls/mintcoil-date-shift.js"
   },
   "files": [
     "controls",
