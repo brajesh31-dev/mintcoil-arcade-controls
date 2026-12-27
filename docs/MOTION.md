@@ -225,3 +225,12 @@ Direct cord selection, ports connect only on actual match and unplug as text div
 
 ## Expiry Capsule
 Independent lid moves into machine socket on store and reverses on expiry or clear; clock follows actual deadline.
+
+## Blend Chamber
+Two independently tilting glass vials adjust mix; glass chamber changes only to computed RGB.
+
+## Format Register
+Physical dial rotates shortest discrete steps, numeric receipt reflects actual native formatted value.
+
+## Chord Panel
+Two physical keycaps depress for armed capture, rebound on cancellation or recorded chord.
