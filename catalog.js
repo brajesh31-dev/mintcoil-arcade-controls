@@ -476,5 +476,41 @@ export const ITEMS=[
       "history-reel.webp"
     ],
     "tag": "mintcoil-rewind-history"
+  },
+  {
+    "slug": "mintcoil-address-label",
+    "title": "Address Label",
+    "category": "Input",
+    "description": "Real native local email validation, valid address stamp artwork, invalid addresses set form validity; no email sent.",
+    "art": [
+      "email-machine.webp",
+      "email-card.webp",
+      "email-wheel.webp"
+    ],
+    "tag": "mintcoil-address-label"
+  },
+  {
+    "slug": "mintcoil-compass-heading",
+    "title": "Compass Heading",
+    "category": "Selection",
+    "description": "Real circular 0\u2013359 degree heading, directional label, direct needle drag and keyboard alternate.",
+    "art": [
+      "compass-base.webp",
+      "compass-needle.webp",
+      "compass-knob.webp"
+    ],
+    "tag": "mintcoil-compass-heading"
+  },
+  {
+    "slug": "mintcoil-shutter-reveal",
+    "title": "Shutter Reveal",
+    "category": "Selection",
+    "description": "Real reveal fraction via vertically draggable brass ring, caller-provided message, native range alternative.",
+    "art": [
+      "shutter-frame.webp",
+      "shutter-panel.webp",
+      "shutter-handle.webp"
+    ],
+    "tag": "mintcoil-shutter-reveal"
   }
 ];
