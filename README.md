@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 189; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 192; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -201,6 +201,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Range Select Rack | `@brajesh31-dev/mintcoil-range-select` |
 | Cursor Guide | `@brajesh31-dev/mintcoil-cursor-guide` |
 | Table Transpose | `@brajesh31-dev/mintcoil-table-transpose` |
+| Slug Stamp | `@brajesh31-dev/mintcoil-slug-stamp` |
+| Repeat Step | `@brajesh31-dev/mintcoil-repeat-step` |
+| Grapheme Meter | `@brajesh31-dev/mintcoil-grapheme-meter` |
 
 ## Build and verification
 
