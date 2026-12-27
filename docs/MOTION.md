@@ -587,3 +587,12 @@ Stamp lifts when actual text differs and seats on local commit; the receipt appe
 
 ## Delimiter Switch
 Coral separator paddle moves through different detents as actual token strips drop into the three pockets.
+
+## Field State
+Lever rotates through four physical lock states and the actual native field behavior and plaque change together.
+
+## Timecode Gear
+Coral gear rotates as frame rate changes and an independent spool turns with the actual frame count.
+
+## Focus Rail
+A selected coral key lifts out of its physical socket, while real keyboard focus moves independently of selection.
