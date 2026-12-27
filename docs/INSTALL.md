@@ -190,4 +190,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Byte Budget | `npm i @brajesh31-dev/mintcoil-byte-budget` |
 | Line Height Gauge | `npm i @brajesh31-dev/mintcoil-line-height` |
 | Dedup Rack | `npm i @brajesh31-dev/mintcoil-dedup-rack` |
+| Collation Dial | `npm i @brajesh31-dev/mintcoil-collation-dial` |
+| Logic Gate | `npm i @brajesh31-dev/mintcoil-logic-gate` |
+| Keyboard Mode | `npm i @brajesh31-dev/mintcoil-keyboard-mode` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
