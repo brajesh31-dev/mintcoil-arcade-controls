@@ -1075,5 +1075,41 @@ export const ITEMS=[
       "duration-ivory.webp"
     ],
     "tag": "mintcoil-duration-gears"
+  },
+  {
+    "slug": "mintcoil-easing-rail",
+    "title": "Easing Rail",
+    "category": "Actions",
+    "description": "Real CSS easing and duration with reversible physical carriage preview and native selector.",
+    "art": [
+      "easing-rail.webp",
+      "easing-carriage.webp",
+      "easing-knob.webp"
+    ],
+    "tag": "mintcoil-easing-rail"
+  },
+  {
+    "slug": "mintcoil-exposure-projector",
+    "title": "Exposure Projector",
+    "category": "Input",
+    "description": "Actual brightness filter of original landscape image and direct iris pointer control.",
+    "art": [
+      "exposure-projector.webp",
+      "exposure-photo.webp",
+      "exposure-iris.webp"
+    ],
+    "tag": "mintcoil-exposure-projector"
+  },
+  {
+    "slug": "mintcoil-snap-board",
+    "title": "Snap Board",
+    "category": "Input",
+    "description": "True two-dimensional movable ball, independently toggle magnetic snapping or free coordinates.",
+    "art": [
+      "snap-board.webp",
+      "snap-ball.webp",
+      "snap-magnet.webp"
+    ],
+    "tag": "mintcoil-snap-board"
   }
 ];
