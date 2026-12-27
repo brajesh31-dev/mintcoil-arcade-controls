@@ -2057,5 +2057,41 @@ export const ITEMS=[
       "clamp-rail-ivory.webp"
     ],
     "tag": "mintcoil-clamp-rail"
+  },
+  {
+    "slug": "mintcoil-recipient-tray",
+    "title": "Recipient Tray",
+    "category": "Input",
+    "description": "Select up to three draft recipients through physically moving enamel tokens; local selection only.",
+    "art": [
+      "recipient-tray-frame.webp",
+      "recipient-tray-coral.webp",
+      "recipient-tray-ivory.webp"
+    ],
+    "tag": "mintcoil-recipient-tray"
+  },
+  {
+    "slug": "mintcoil-subject-press",
+    "title": "Subject Press",
+    "category": "Input",
+    "description": "Edit a local subject and switch reversible plain, reply, or forward prefixes.",
+    "art": [
+      "subject-press-frame.webp",
+      "subject-press-envelope.webp",
+      "subject-press-lever.webp"
+    ],
+    "tag": "mintcoil-subject-press"
+  },
+  {
+    "slug": "mintcoil-snooze-bell",
+    "title": "Snooze Bell",
+    "category": "Input",
+    "description": "Set or cancel a real short local reminder timer; expiry releases a ticket and rings the illustrated bell.",
+    "art": [
+      "snooze-bell-frame.webp",
+      "snooze-bell-bell.webp",
+      "snooze-bell-ticket.webp"
+    ],
+    "tag": "mintcoil-snooze-bell"
   }
 ];
