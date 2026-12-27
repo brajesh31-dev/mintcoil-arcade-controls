@@ -974,7 +974,8 @@ export const ITEMS=[
       "quorum-coral.webp",
       "quorum-ivory.webp"
     ],
-    "tag": "mintcoil-quorum-rack"
+    "tag": "mintcoil-quorum-rack",
+    "version": 2
   },
   {
     "slug": "mintcoil-bucket-valve",
@@ -998,6 +999,43 @@ export const ITEMS=[
       "diff-coral.webp",
       "diff-ivory.webp"
     ],
-    "tag": "mintcoil-diff-clip"
+    "tag": "mintcoil-diff-clip",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-coin-counter",
+    "title": "Coin Counter",
+    "category": "Input",
+    "description": "Exact integer denomination arithmetic, direct independent coins and keyboard reversal. No purchase or chance.",
+    "art": [
+      "coin-rack.webp",
+      "coin-coral.webp",
+      "coin-ivory.webp"
+    ],
+    "tag": "mintcoil-coin-counter"
+  },
+  {
+    "slug": "mintcoil-offset-clock",
+    "title": "Offset Clock",
+    "category": "Input",
+    "description": "Real fixed UTC offset conversion with accurate day rollover, two independent mechanical hands.",
+    "art": [
+      "offset-clock.webp",
+      "offset-hand.webp",
+      "offset-face.webp"
+    ],
+    "tag": "mintcoil-offset-clock"
+  },
+  {
+    "slug": "mintcoil-column-rack",
+    "title": "Column Rack",
+    "category": "Selection",
+    "description": "Actual table column permutation, direct tile selection and keyboard reordering with undo.",
+    "art": [
+      "column-rack.webp",
+      "column-coral.webp",
+      "column-ivory.webp"
+    ],
+    "tag": "mintcoil-column-rack"
   }
 ];
