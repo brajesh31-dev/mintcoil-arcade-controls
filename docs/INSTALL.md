@@ -139,4 +139,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Scroll Shuttle | `npm i @brajesh31-dev/mintcoil-scroll-shuttle` |
 | Popover Dock | `npm i @brajesh31-dev/mintcoil-popover-dock` |
 | Inline Edit Press | `npm i @brajesh31-dev/mintcoil-inline-edit-press` |
+| View Dock | `npm i @brajesh31-dev/mintcoil-view-dock` |
+| Tracking Rail | `npm i @brajesh31-dev/mintcoil-tracking-rail` |
+| Aspect Coupler | `npm i @brajesh31-dev/mintcoil-aspect-coupler` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
