@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 66; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 69; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -78,6 +78,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Manifest Scanner | `@brajesh31-dev/mintcoil-manifest-scanner` |
 | Text Budget | `@brajesh31-dev/mintcoil-text-budget` |
 | Copy Stamp | `@brajesh31-dev/mintcoil-copy-stamp` |
+| Ratio Counter | `@brajesh31-dev/mintcoil-ratio-counter` |
+| Date Span | `@brajesh31-dev/mintcoil-date-span` |
+| Pair Tray | `@brajesh31-dev/mintcoil-pair-tray` |
 
 ## Build and verification
 
