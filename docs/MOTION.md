@@ -569,3 +569,12 @@ A coral guide slides along the ruler with the actual native selection endpoint w
 
 ## Table Transpose
 Corner handle turns a quarter turn while ivory cells reorganize into the actual transposed rows and columns.
+
+## Slug Stamp
+Stamp handle presses down and the encoded ivory ticket advances through the slot; changing the original invalidates the stamp.
+
+## Repeat Step
+Actual caps compress under pointer contact and return on release; the numeric value advances only during the genuine hold or keyboard click.
+
+## Grapheme Meter
+Brass marker travels with the real grapheme count and highlights when the limit is exceeded; reverses as text is removed.
