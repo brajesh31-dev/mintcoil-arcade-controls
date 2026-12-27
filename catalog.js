@@ -764,5 +764,41 @@ export const ITEMS=[
       "note-lever.webp"
     ],
     "tag": "mintcoil-note-roll"
+  },
+  {
+    "slug": "mintcoil-manifest-scanner",
+    "title": "Manifest Scanner",
+    "category": "Input",
+    "description": "Validated local JSON manifest intake, with physical card insertion, reject and return.",
+    "art": [
+      "scanner-base.webp",
+      "scanner-card.webp",
+      "scanner-lens.webp"
+    ],
+    "tag": "mintcoil-manifest-scanner"
+  },
+  {
+    "slug": "mintcoil-text-budget",
+    "title": "Text Budget",
+    "category": "Input",
+    "description": "Actual Unicode code-point limit and form validity with winding spool and trim brake.",
+    "art": [
+      "budget-body.webp",
+      "budget-spool.webp",
+      "budget-brake.webp"
+    ],
+    "tag": "mintcoil-text-budget"
+  },
+  {
+    "slug": "mintcoil-copy-stamp",
+    "title": "Copy Stamp",
+    "category": "Actions",
+    "description": "Actual clipboard write with a physical stamp that reveals an impression only on success.",
+    "art": [
+      "copy-base.webp",
+      "copy-stamp.webp",
+      "copy-ticket.webp"
+    ],
+    "tag": "mintcoil-copy-stamp"
   }
 ];
