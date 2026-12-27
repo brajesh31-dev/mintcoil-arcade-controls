@@ -24,7 +24,10 @@
     "./mintcoil-stamp-field": "./controls/mintcoil-stamp-field.js",
     "./mintcoil-key-hold": "./controls/mintcoil-key-hold.js",
     "./mintcoil-winding-timer": "./controls/mintcoil-winding-timer.js",
-    "./mintcoil-ticket-search": "./controls/mintcoil-ticket-search.js"
+    "./mintcoil-ticket-search": "./controls/mintcoil-ticket-search.js",
+    "./mintcoil-prize-carousel": "./controls/mintcoil-prize-carousel.js",
+    "./mintcoil-balance-allocation": "./controls/mintcoil-balance-allocation.js",
+    "./mintcoil-ticket-discard": "./controls/mintcoil-ticket-discard.js"
   },
   "files": [
     "controls",
