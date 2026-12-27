@@ -177,7 +177,10 @@
     "./mintcoil-clamp-rail": "./controls/mintcoil-clamp-rail.js",
     "./mintcoil-recipient-tray": "./controls/mintcoil-recipient-tray.js",
     "./mintcoil-subject-press": "./controls/mintcoil-subject-press.js",
-    "./mintcoil-snooze-bell": "./controls/mintcoil-snooze-bell.js"
+    "./mintcoil-snooze-bell": "./controls/mintcoil-snooze-bell.js",
+    "./mintcoil-file-format-gate": "./controls/mintcoil-file-format-gate.js",
+    "./mintcoil-line-clamp": "./controls/mintcoil-line-clamp.js",
+    "./mintcoil-currency-wheel": "./controls/mintcoil-currency-wheel.js"
   },
   "files": [
     "controls",
