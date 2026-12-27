@@ -1127,7 +1127,8 @@ export const ITEMS=[
       "mix-knob.webp",
       "mix-drop.webp"
     ],
-    "tag": "mintcoil-mixture-meter"
+    "tag": "mintcoil-mixture-meter",
+    "version": 2
   },
   {
     "slug": "mintcoil-workday-rack",
@@ -1139,7 +1140,8 @@ export const ITEMS=[
       "days-coral.webp",
       "days-ivory.webp"
     ],
-    "tag": "mintcoil-workday-rack"
+    "tag": "mintcoil-workday-rack",
+    "version": 2
   },
   {
     "slug": "mintcoil-crop-viewer",
@@ -1151,7 +1153,8 @@ export const ITEMS=[
       "crop-image.webp",
       "crop-lens.webp"
     ],
-    "tag": "mintcoil-crop-viewer"
+    "tag": "mintcoil-crop-viewer",
+    "version": 2
   },
   {
     "slug": "mintcoil-corner-forge",
@@ -1163,7 +1166,8 @@ export const ITEMS=[
       "corner-tile.webp",
       "corner-screw.webp"
     ],
-    "tag": "mintcoil-corner-forge"
+    "tag": "mintcoil-corner-forge",
+    "version": 2
   },
   {
     "slug": "mintcoil-type-press",
@@ -1188,5 +1192,41 @@ export const ITEMS=[
       "gradient-dial.webp"
     ],
     "tag": "mintcoil-gradient-lens"
+  },
+  {
+    "slug": "mintcoil-shadow-stage",
+    "title": "Shadow Stage",
+    "category": "Input",
+    "description": "Actual CSS drop-shadow with directly draggable light and separate blur adjustment.",
+    "art": [
+      "shadow-stage.webp",
+      "shadow-cube.webp",
+      "shadow-lamp.webp"
+    ],
+    "tag": "mintcoil-shadow-stage"
+  },
+  {
+    "slug": "mintcoil-align-platform",
+    "title": "Align Platform",
+    "category": "Input",
+    "description": "Real CSS alignment of a cube to nine grid positions with direct dial and keyboard.",
+    "art": [
+      "align-grid.webp",
+      "align-cube.webp",
+      "align-knob.webp"
+    ],
+    "tag": "mintcoil-align-platform"
+  },
+  {
+    "slug": "mintcoil-direction-printer",
+    "title": "Direction Printer",
+    "category": "Input",
+    "description": "True logical LTR/RTL text direction with a physical reversible feed lever, text remains unchanged.",
+    "art": [
+      "direction-printer.webp",
+      "direction-paper.webp",
+      "direction-lever.webp"
+    ],
+    "tag": "mintcoil-direction-printer"
   }
 ];
