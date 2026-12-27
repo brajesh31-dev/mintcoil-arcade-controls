@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 168; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 171; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -180,6 +180,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Recipient Tray | `@brajesh31-dev/mintcoil-recipient-tray` |
 | Subject Press | `@brajesh31-dev/mintcoil-subject-press` |
 | Snooze Bell | `@brajesh31-dev/mintcoil-snooze-bell` |
+| File Format Gate | `@brajesh31-dev/mintcoil-file-format-gate` |
+| Line Clamp Press | `@brajesh31-dev/mintcoil-line-clamp` |
+| Currency Wheel | `@brajesh31-dev/mintcoil-currency-wheel` |
 
 ## Build and verification
 
