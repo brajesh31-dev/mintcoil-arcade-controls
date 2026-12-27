@@ -10,7 +10,9 @@
     "url": "git+https://github.com/brajesh31-dev/mintcoil-arcade-controls.git"
   },
   "exports": {
-    "./mintcoil-shell-switch": "./controls/mintcoil-shell-switch.js"
+    "./mintcoil-shell-switch": "./controls/mintcoil-shell-switch.js",
+    "./mintcoil-gantry-picker": "./controls/mintcoil-gantry-picker.js",
+    "./mintcoil-coil-launcher": "./controls/mintcoil-coil-launcher.js"
   },
   "files": [
     "controls",
