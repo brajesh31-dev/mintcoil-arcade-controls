@@ -103,3 +103,7 @@
 - `mintcoil-blend-chamber`: value second-color percentage, color getter, FormData exact hex.
 - `mintcoil-format-register`: value numeric input, formatted and mode getters, FormData actual formatted string.
 - `mintcoil-chord-panel`: value shortcut string, armed boolean; no global listener.
+
+- `mintcoil-quorum-rack`: value boolean array, count, required and passed getters.
+- `mintcoil-bucket-valve`: value 0–100, bounds and bucket getters.
+- `mintcoil-diff-clip`: value text pair, diff getter of op/text.
