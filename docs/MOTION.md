@@ -515,3 +515,12 @@ The pressure bar travels along the real paper surface as the text clamps and exp
 
 ## Currency Wheel
 A real detent selector rotates the brass wheel and turns the coin as the readout changes locale and denomination.
+
+## Query Dock
+Key tab seats into the dock as the URL-encoded ticket emerges; removing it retracts the ticket while the draft remains.
+
+## Buffer Rail
+Two independent riding carriages move along parallel channels, and the coral playhead is constrained by the ivory buffer value.
+
+## Normalize Press
+The lever travels between four detents, unfolding a printed sheet with actual normalized output, and retracting to preserve original mode.
