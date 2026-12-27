@@ -55,4 +55,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Film Scrubber | `npm i @brajesh31-dev/mintcoil-film-scrubber` |
 | Week Rack | `npm i @brajesh31-dev/mintcoil-week-rack` |
 | Priority Tower | `npm i @brajesh31-dev/mintcoil-priority-tower` |
+| Die Shape | `npm i @brajesh31-dev/mintcoil-die-shape` |
+| Refresh Crank | `npm i @brajesh31-dev/mintcoil-refresh-crank` |
+| Drawer Save | `npm i @brajesh31-dev/mintcoil-drawer-save` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
