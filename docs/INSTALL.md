@@ -169,4 +169,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Focus Ring | `npm i @brajesh31-dev/mintcoil-focus-ring` |
 | Underline Switch | `npm i @brajesh31-dev/mintcoil-underline-switch` |
 | Wrap Selector | `npm i @brajesh31-dev/mintcoil-wrap-selector` |
+| Breakpoint Carriage | `npm i @brajesh31-dev/mintcoil-breakpoint-carriage` |
+| Conditional Latch | `npm i @brajesh31-dev/mintcoil-conditional-latch` |
+| Clamp Rail | `npm i @brajesh31-dev/mintcoil-clamp-rail` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
