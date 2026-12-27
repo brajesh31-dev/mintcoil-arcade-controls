@@ -61,4 +61,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Digit Flip | `npm i @brajesh31-dev/mintcoil-digit-flip` |
 | Tape Length | `npm i @brajesh31-dev/mintcoil-tape-length` |
 | Joystick Vector | `npm i @brajesh31-dev/mintcoil-joystick-vector` |
+| Photo Rotate | `npm i @brajesh31-dev/mintcoil-photo-rotate` |
+| Parcel Message | `npm i @brajesh31-dev/mintcoil-parcel-message` |
+| Threshold Gate | `npm i @brajesh31-dev/mintcoil-threshold-gate` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
