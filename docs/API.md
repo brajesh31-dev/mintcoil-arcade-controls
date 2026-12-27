@@ -139,3 +139,7 @@
 - `mintcoil-url-ticket`: value three strings; issued getter; FormData issued URL.
 - `mintcoil-markdown-plate`: value source string; proof getter; FormData source.
 - `mintcoil-branch-check`: value boolean triple; state getter; FormData boolean triple.
+
+- `mintcoil-silhouette-valve`: value integer threshold; ready getter; FormData threshold.
+- `mintcoil-frame-reel`: value frame integer, fps, timecode; FormData exact timecode JSON.
+- `mintcoil-csv-docket`: value raw source, rows and reviewed getters; FormData approved rows.
