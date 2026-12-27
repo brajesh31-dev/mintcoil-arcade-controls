@@ -165,7 +165,10 @@
     "./mintcoil-tag-rename": "./controls/mintcoil-tag-rename.js",
     "./mintcoil-page-size-gate": "./controls/mintcoil-page-size-gate.js",
     "./mintcoil-range-docket": "./controls/mintcoil-range-docket.js",
-    "./mintcoil-row-detail": "./controls/mintcoil-row-detail.js"
+    "./mintcoil-row-detail": "./controls/mintcoil-row-detail.js",
+    "./mintcoil-gap-gauge": "./controls/mintcoil-gap-gauge.js",
+    "./mintcoil-layer-order": "./controls/mintcoil-layer-order.js",
+    "./mintcoil-blur-chamber": "./controls/mintcoil-blur-chamber.js"
   },
   "files": [
     "controls",
