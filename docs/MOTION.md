@@ -63,3 +63,12 @@ Direct physical plunger compresses and rebounds; approval ink stamp appears only
 
 ## Gear Sort
 Direct clickable main gear rotates 36 degrees and matched secondary gear counterrotates; stable actual inventory order changes.
+
+## Ticket Pagination
+Punch knob depresses and releases; numbered ticket advances and returns directionally with real page change.
+
+## Capsule Rack Filter
+Each selected capsule lifts into its own rack shelf, reverses independently, actual filtered list updates.
+
+## Notice Flag
+Physical flag folds independently as slip emerges; dismissal retracts, Undo restores prior state.
