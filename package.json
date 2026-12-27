@@ -90,7 +90,10 @@
     "./mintcoil-chord-panel": "./controls/mintcoil-chord-panel.js",
     "./mintcoil-quorum-rack": "./controls/mintcoil-quorum-rack.js",
     "./mintcoil-bucket-valve": "./controls/mintcoil-bucket-valve.js",
-    "./mintcoil-diff-clip": "./controls/mintcoil-diff-clip.js"
+    "./mintcoil-diff-clip": "./controls/mintcoil-diff-clip.js",
+    "./mintcoil-coin-counter": "./controls/mintcoil-coin-counter.js",
+    "./mintcoil-offset-clock": "./controls/mintcoil-offset-clock.js",
+    "./mintcoil-column-rack": "./controls/mintcoil-column-rack.js"
   },
   "files": [
     "controls",
