@@ -297,3 +297,12 @@ Dial selects actual CSS align-items and justify-items; physical cube lands in re
 
 ## Direction Printer
 Lever reverses and paper moves according to actual dir attribute; no fake string reversal.
+
+## Pixel Loupe
+Loupe and marker directly track actual canvas pixel, swatch reflects actual sampled RGB.
+
+## Path Measure
+Physical pin tips move on board, live line endpoints and true mathematical distance follow actual values.
+
+## JSON Press
+Physical press lever toggles real formatting, rejected JSON shows no fabricated success.
