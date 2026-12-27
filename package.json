@@ -60,7 +60,10 @@
     "./mintcoil-priority-tower": "./controls/mintcoil-priority-tower.js",
     "./mintcoil-die-shape": "./controls/mintcoil-die-shape.js",
     "./mintcoil-refresh-crank": "./controls/mintcoil-refresh-crank.js",
-    "./mintcoil-drawer-save": "./controls/mintcoil-drawer-save.js"
+    "./mintcoil-drawer-save": "./controls/mintcoil-drawer-save.js",
+    "./mintcoil-digit-flip": "./controls/mintcoil-digit-flip.js",
+    "./mintcoil-tape-length": "./controls/mintcoil-tape-length.js",
+    "./mintcoil-joystick-vector": "./controls/mintcoil-joystick-vector.js"
   },
   "files": [
     "controls",
