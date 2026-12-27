@@ -108,7 +108,10 @@
     "./mintcoil-gradient-lens": "./controls/mintcoil-gradient-lens.js",
     "./mintcoil-shadow-stage": "./controls/mintcoil-shadow-stage.js",
     "./mintcoil-align-platform": "./controls/mintcoil-align-platform.js",
-    "./mintcoil-direction-printer": "./controls/mintcoil-direction-printer.js"
+    "./mintcoil-direction-printer": "./controls/mintcoil-direction-printer.js",
+    "./mintcoil-pixel-loupe": "./controls/mintcoil-pixel-loupe.js",
+    "./mintcoil-path-measure": "./controls/mintcoil-path-measure.js",
+    "./mintcoil-json-press": "./controls/mintcoil-json-press.js"
   },
   "files": [
     "controls",
