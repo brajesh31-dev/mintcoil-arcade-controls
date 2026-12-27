@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 198; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 202; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -210,6 +210,10 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Field State | `@brajesh31-dev/mintcoil-field-state` |
 | Timecode Gear | `@brajesh31-dev/mintcoil-timecode-gear` |
 | Focus Rail | `@brajesh31-dev/mintcoil-focus-rail` |
+| Relative Time Stamp | `@brajesh31-dev/mintcoil-relative-time` |
+| Image Probe | `@brajesh31-dev/mintcoil-image-probe` |
+| Phrase Seal | `@brajesh31-dev/mintcoil-phrase-seal` |
+| Final Proof | `@brajesh31-dev/mintcoil-final-proof` |
 
 ## Build and verification
 
