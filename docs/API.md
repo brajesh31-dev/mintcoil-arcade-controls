@@ -43,3 +43,7 @@
 - `mintcoil-date-flip`: value YYYY-MM-DD 1900–2100.
 - `mintcoil-spotlight-contrast`: value 0–100 step 5; contrast actual calculated ratio.
 - `mintcoil-receipt-export`: records {item,quantity} array, payload JSON, value export count.
+
+- `mintcoil-mode-disc`: value Browse/Edit/Review.
+- `mintcoil-access-cabinet`: value array Read/Edit/Share, form CSV local flags.
+- `mintcoil-weight-converter`: value canonical grams 0–1000; unit g/oz, converted getter.
