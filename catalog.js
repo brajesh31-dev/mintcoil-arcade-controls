@@ -79,5 +79,41 @@ export const ITEMS=[
       "rating-fox.webp"
     ],
     "tag": "mintcoil-prize-dial-rating"
+  },
+  {
+    "slug": "mintcoil-token-stepper",
+    "title": "Token Stepper",
+    "category": "Selection",
+    "description": "The actual integer count appears as a physical stack of original tokens; add with the lever, remove in reverse, reset stack.",
+    "art": [
+      "token-tube.webp",
+      "token-disc.webp",
+      "token-lever.webp"
+    ],
+    "tag": "mintcoil-token-stepper"
+  },
+  {
+    "slug": "mintcoil-carousel-tabs",
+    "title": "Carousel Tabs",
+    "category": "Navigation",
+    "description": "Three genuine semantic tab choices with a capsule rail and physically moving selection pointer, actual panel content.",
+    "art": [
+      "tabs-track.webp",
+      "tabs-capsule.webp",
+      "tabs-selector.webp"
+    ],
+    "tag": "mintcoil-carousel-tabs"
+  },
+  {
+    "slug": "mintcoil-detent-volume",
+    "title": "Detent Volume",
+    "category": "Selection",
+    "description": "A physical rotary gain dial with ten detents, genuine keyboard and numeric slider alternatives; opt-in short nonmusical noise sample.",
+    "art": [
+      "volume-panel.webp",
+      "volume-knob.webp",
+      "volume-horn.webp"
+    ],
+    "tag": "mintcoil-detent-volume"
   }
 ];
