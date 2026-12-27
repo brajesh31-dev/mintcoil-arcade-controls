@@ -117,3 +117,12 @@ Physical punch lever compresses and individual illustrated printed tag ejects, a
 
 ## Rewind History
 Independent reel wheels counterrotate on each genuine undo/redo or committed snapshot, reverse direction.
+
+## Address Label
+Direct physical stamp presses and printed blank card emerges only when current email is valid; editing retracts card.
+
+## Compass Heading
+Needle rotates along shortest angular path, crossing 359/0 without long spin; pointer cancellation restores.
+
+## Shutter Reveal
+Slatted artwork retracts in exact proportion to actual input; handle travels with panel and reverses.
