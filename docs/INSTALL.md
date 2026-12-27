@@ -25,4 +25,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Prize Carousel | `npm i @brajesh31-dev/mintcoil-prize-carousel` |
 | Balance Allocation | `npm i @brajesh31-dev/mintcoil-balance-allocation` |
 | Ticket Discard | `npm i @brajesh31-dev/mintcoil-ticket-discard` |
+| Token Dock | `npm i @brajesh31-dev/mintcoil-token-dock` |
+| Proof Press | `npm i @brajesh31-dev/mintcoil-proof-press` |
+| Gear Sort | `npm i @brajesh31-dev/mintcoil-gear-sort` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
