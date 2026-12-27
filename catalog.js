@@ -1457,5 +1457,41 @@ export const ITEMS=[
       "queue-gate.webp"
     ],
     "tag": "mintcoil-queue-gate"
+  },
+  {
+    "slug": "mintcoil-label-proof",
+    "title": "Label Proof",
+    "category": "Input",
+    "description": "Real label text overflow, wrapping and clipping, with unchanged source.",
+    "art": [
+      "label-machine.webp",
+      "label-rocker.webp",
+      "label-paper.webp"
+    ],
+    "tag": "mintcoil-label-proof"
+  },
+  {
+    "slug": "mintcoil-grid-span",
+    "title": "Grid Span",
+    "category": "Input",
+    "description": "Actual CSS grid span using direct two-axis resize, keyboard, and precise selects.",
+    "art": [
+      "grid-board.webp",
+      "grid-peg.webp",
+      "grid-tile.webp"
+    ],
+    "tag": "mintcoil-grid-span"
+  },
+  {
+    "slug": "mintcoil-border-press",
+    "title": "Border Press",
+    "category": "Input",
+    "description": "Real CSS border width from zero to fourteen pixels and four selectable styles.",
+    "art": [
+      "border-machine.webp",
+      "border-knob.webp",
+      "border-gauge.webp"
+    ],
+    "tag": "mintcoil-border-press"
   }
 ];
