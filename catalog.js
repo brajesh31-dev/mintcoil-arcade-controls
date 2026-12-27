@@ -1722,5 +1722,41 @@ export const ITEMS=[
       "pivot-tile.webp"
     ],
     "tag": "mintcoil-pivot-turntable"
+  },
+  {
+    "slug": "mintcoil-accordion-bay",
+    "title": "Accordion Bay",
+    "category": "Navigation",
+    "description": "Single-open disclosure cabinet with real content, collapse and arrow focus navigation.",
+    "art": [
+      "accordion-cabinet.webp",
+      "accordion-door.webp",
+      "accordion-latch.webp"
+    ],
+    "tag": "mintcoil-accordion-bay"
+  },
+  {
+    "slug": "mintcoil-closable-tab-rail",
+    "title": "Closable Tab Rail",
+    "category": "Navigation",
+    "description": "Actual selectable local tabs with close, last-closed restore and keyboard focus.",
+    "art": [
+      "tab-rail.webp",
+      "tab-ticket.webp",
+      "tab-eject.webp"
+    ],
+    "tag": "mintcoil-closable-tab-rail"
+  },
+  {
+    "slug": "mintcoil-validation-station",
+    "title": "Validation Station",
+    "category": "Input",
+    "description": "Local required name and email review with first-invalid focus and no external submission.",
+    "art": [
+      "validation-station.webp",
+      "validation-coral.webp",
+      "validation-ivory.webp"
+    ],
+    "tag": "mintcoil-validation-station"
   }
 ];
