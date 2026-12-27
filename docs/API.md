@@ -219,3 +219,7 @@
 - `mintcoil-breakpoint-carriage`: value 0–2; FormData compact/medium/wide.
 - `mintcoil-conditional-latch`: value {enabled,label}; JSON form value.
 - `mintcoil-clamp-rail`: value {min,max,value}; JSON form value.
+
+- `mintcoil-recipient-tray`: value array; capacity 1–4; JSON form value.
+- `mintcoil-subject-press`: value {mode,subject,output}; string form value.
+- `mintcoil-snooze-bell`: duration 5/15/30; start(), cancel(); value {duration,state,remaining}; reminder event.
