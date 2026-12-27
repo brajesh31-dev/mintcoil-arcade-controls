@@ -90,3 +90,12 @@ Direct selected marble moves to chosen outlet with separate spring response; ind
 
 ## Clock Time
 Independent hands turn in response to real time; direct pointer drag or keyboard, cancellation restores prior time.
+
+## Date Flip
+Separate month/day flip cards animate only changed values; knob turns in real direction and reverses.
+
+## Spotlight Contrast
+Artwork dial rotates, Fresnel lens brightness and projected beam respond in real time; reversible input.
+
+## Receipt Export
+Spring button compresses as receipt emerges, reset retracts paper; no fake network or download.
