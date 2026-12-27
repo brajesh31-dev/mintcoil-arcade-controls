@@ -2046,7 +2046,7 @@ export const ITEMS=[
       "conditional-latch-plaque.webp"
     ],
     "tag": "mintcoil-conditional-latch",
-    "version": 2
+    "version": 3
   },
   {
     "slug": "mintcoil-clamp-rail",
@@ -2107,7 +2107,8 @@ export const ITEMS=[
       "file-format-gate.webp",
       "file-format-card.webp"
     ],
-    "tag": "mintcoil-file-format-gate"
+    "tag": "mintcoil-file-format-gate",
+    "version": 2
   },
   {
     "slug": "mintcoil-line-clamp",
@@ -2119,7 +2120,8 @@ export const ITEMS=[
       "line-clamp-bar.webp",
       "line-clamp-paper.webp"
     ],
-    "tag": "mintcoil-line-clamp"
+    "tag": "mintcoil-line-clamp",
+    "version": 2
   },
   {
     "slug": "mintcoil-currency-wheel",
@@ -2131,7 +2133,8 @@ export const ITEMS=[
       "currency-wheel-knob.webp",
       "currency-wheel-coin.webp"
     ],
-    "tag": "mintcoil-currency-wheel"
+    "tag": "mintcoil-currency-wheel",
+    "version": 2
   },
   {
     "slug": "mintcoil-query-dock",
@@ -2168,5 +2171,41 @@ export const ITEMS=[
       "normalize-press-lever.webp"
     ],
     "tag": "mintcoil-normalize-press"
+  },
+  {
+    "slug": "mintcoil-tri-filter",
+    "title": "Tri Filter",
+    "category": "Input",
+    "description": "Choose all, include flagged, or exclude flagged records through a real three-state filter.",
+    "art": [
+      "tri-filter-frame.webp",
+      "tri-filter-paddle.webp",
+      "tri-filter-token.webp"
+    ],
+    "tag": "mintcoil-tri-filter"
+  },
+  {
+    "slug": "mintcoil-tooltip-anchor",
+    "title": "Tooltip Anchor",
+    "category": "Input",
+    "description": "Choose the actual placement of a focus, hover and tap tooltip with Escape dismissal.",
+    "art": [
+      "tooltip-anchor-frame.webp",
+      "tooltip-anchor-pin.webp",
+      "tooltip-anchor-sign.webp"
+    ],
+    "tag": "mintcoil-tooltip-anchor"
+  },
+  {
+    "slug": "mintcoil-resize-jig",
+    "title": "Resize Jig",
+    "category": "Input",
+    "description": "Resize an actual two-dimensional panel with pointer, directional keyboard keys or numeric inputs.",
+    "art": [
+      "resize-jig-frame.webp",
+      "resize-jig-grip.webp",
+      "resize-jig-panel.webp"
+    ],
+    "tag": "mintcoil-resize-jig"
   }
 ];
