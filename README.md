@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 129; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 132; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -141,6 +141,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Route Breadcrumb | `@brajesh31-dev/mintcoil-route-breadcrumb` |
 | Command Shelf | `@brajesh31-dev/mintcoil-command-shelf` |
 | Notification Channels | `@brajesh31-dev/mintcoil-notification-channels` |
+| Scroll Shuttle | `@brajesh31-dev/mintcoil-scroll-shuttle` |
+| Popover Dock | `@brajesh31-dev/mintcoil-popover-dock` |
+| Inline Edit Press | `@brajesh31-dev/mintcoil-inline-edit-press` |
 
 ## Build and verification
 
