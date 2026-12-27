@@ -70,4 +70,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Viewer Split | `npm i @brajesh31-dev/mintcoil-viewer-split` |
 | Stock Rack | `npm i @brajesh31-dev/mintcoil-stock-rack` |
 | Note Roll | `npm i @brajesh31-dev/mintcoil-note-roll` |
+| Manifest Scanner | `npm i @brajesh31-dev/mintcoil-manifest-scanner` |
+| Text Budget | `npm i @brajesh31-dev/mintcoil-text-budget` |
+| Copy Stamp | `npm i @brajesh31-dev/mintcoil-copy-stamp` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
