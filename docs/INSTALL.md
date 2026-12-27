@@ -8,4 +8,6 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Component | Install |
 |---|---|
 | Shell Hatch Switch | `npm i @brajesh31-dev/mintcoil-shell-switch` |
+| Gantry Picker | `npm i @brajesh31-dev/mintcoil-gantry-picker` |
+| Coil Charge Launcher | `npm i @brajesh31-dev/mintcoil-coil-launcher` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
