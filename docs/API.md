@@ -251,3 +251,7 @@
 - `mintcoil-range-select`: value selected token labels; JSON form value.
 - `mintcoil-cursor-guide`: value {text,start,end,selected}; JSON form value.
 - `mintcoil-table-transpose`: value {matrix,transposed,output}; transposed or original JSON matrix form value.
+
+- `mintcoil-slug-stamp`: value {title,ascii,preview,applied,slug}; applied string or null form value.
+- `mintcoil-repeat-step`: value 0–100; numeric form value.
+- `mintcoil-grapheme-meter`: value string; count; limit; actual form validity.
