@@ -115,3 +115,7 @@
 - `mintcoil-set-hopper`: value two token arrays, result getter; FormData exact result.
 - `mintcoil-weighted-beam`: value sample and weight arrays, mean getter (null at zero weight).
 - `mintcoil-duration-gears`: value total seconds, parts getter.
+
+- `mintcoil-easing-rail`: value easing CSS string, duration ms, end boolean.
+- `mintcoil-exposure-projector`: value brightness percentage 50–150.
+- `mintcoil-snap-board`: value coordinate pair, snap getter; form position and snap.
