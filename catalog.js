@@ -1341,7 +1341,8 @@ export const ITEMS=[
       "csv-paper.webp",
       "csv-stamp.webp"
     ],
-    "tag": "mintcoil-csv-docket"
+    "tag": "mintcoil-csv-docket",
+    "version": 2
   },
   {
     "slug": "mintcoil-decimal-lathe",
@@ -1353,7 +1354,8 @@ export const ITEMS=[
       "decimal-knob.webp",
       "decimal-strip.webp"
     ],
-    "tag": "mintcoil-decimal-lathe"
+    "tag": "mintcoil-decimal-lathe",
+    "version": 2
   },
   {
     "slug": "mintcoil-record-sieve",
@@ -1365,7 +1367,8 @@ export const ITEMS=[
       "sieve-gate.webp",
       "sieve-ticket.webp"
     ],
-    "tag": "mintcoil-record-sieve"
+    "tag": "mintcoil-record-sieve",
+    "version": 2
   },
   {
     "slug": "mintcoil-date-shift",
@@ -1377,6 +1380,43 @@ export const ITEMS=[
       "date-shift-wheel.webp",
       "date-shift-card.webp"
     ],
-    "tag": "mintcoil-date-shift"
+    "tag": "mintcoil-date-shift",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-text-slice",
+    "title": "Text Slice",
+    "category": "Input",
+    "description": "Bounded Unicode code-point extraction with independently editable start and end.",
+    "art": [
+      "slice-spool.webp",
+      "slice-ribbon.webp",
+      "slice-lever.webp"
+    ],
+    "tag": "mintcoil-text-slice"
+  },
+  {
+    "slug": "mintcoil-change-balance",
+    "title": "Change Balance",
+    "category": "Input",
+    "description": "Actual percent change and signed amount difference, with explicit zero baseline handling.",
+    "art": [
+      "change-cabinet.webp",
+      "change-mint.webp",
+      "change-ivory.webp"
+    ],
+    "tag": "mintcoil-change-balance"
+  },
+  {
+    "slug": "mintcoil-score-cutoff",
+    "title": "Score Cutoff",
+    "category": "Input",
+    "description": "Genuine inclusive threshold filter with direct physical pointer and accessible alternate range.",
+    "art": [
+      "cutoff-base.webp",
+      "cutoff-pointer.webp",
+      "cutoff-pin.webp"
+    ],
+    "tag": "mintcoil-score-cutoff"
   }
 ];
