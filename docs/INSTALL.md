@@ -76,4 +76,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Ratio Counter | `npm i @brajesh31-dev/mintcoil-ratio-counter` |
 | Date Span | `npm i @brajesh31-dev/mintcoil-date-span` |
 | Pair Tray | `npm i @brajesh31-dev/mintcoil-pair-tray` |
+| Replace Punch | `npm i @brajesh31-dev/mintcoil-replace-punch` |
+| Mean Gauge | `npm i @brajesh31-dev/mintcoil-mean-gauge` |
+| Round Robin | `npm i @brajesh31-dev/mintcoil-round-robin` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
