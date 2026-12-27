@@ -111,7 +111,10 @@
     "./mintcoil-direction-printer": "./controls/mintcoil-direction-printer.js",
     "./mintcoil-pixel-loupe": "./controls/mintcoil-pixel-loupe.js",
     "./mintcoil-path-measure": "./controls/mintcoil-path-measure.js",
-    "./mintcoil-json-press": "./controls/mintcoil-json-press.js"
+    "./mintcoil-json-press": "./controls/mintcoil-json-press.js",
+    "./mintcoil-url-ticket": "./controls/mintcoil-url-ticket.js",
+    "./mintcoil-markdown-plate": "./controls/mintcoil-markdown-plate.js",
+    "./mintcoil-branch-check": "./controls/mintcoil-branch-check.js"
   },
   "files": [
     "controls",
