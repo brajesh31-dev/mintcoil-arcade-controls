@@ -75,3 +75,7 @@
 - `mintcoil-photo-rotate`: value 0/90/180/270, PNG export locally.
 - `mintcoil-parcel-message`: value current draft; log getter, form current draft.
 - `mintcoil-threshold-gate`: value 0–100 step5, records {name,score} array up to3, matches getter.
+
+- `mintcoil-lane-transfer`: value selected array, items setter, JSON form value.
+- `mintcoil-seal-dialog`: value boolean, form sealed/unsealed.
+- `mintcoil-service-lift`: value Inspect/Prepare/Finish, unlocked getter.
