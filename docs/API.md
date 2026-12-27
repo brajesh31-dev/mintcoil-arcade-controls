@@ -183,3 +183,7 @@
 - `mintcoil-time-window`: value time pair, minutes and overnight getters; FormData exact interval.
 - `mintcoil-density-fan`: value density mode, padding getter; FormData density mode.
 - `mintcoil-pivot-turntable`: value angle, pivot getter/setter; FormData CSS angle and origin.
+
+- `mintcoil-accordion-bay`: value index -1 through 2; FormData selected label.
+- `mintcoil-closable-tab-rail`: value selected tab, tabs getter; FormData tabs and selection.
+- `mintcoil-validation-station`: value field strings, errors and reviewed getters; FormData only approved fields.
