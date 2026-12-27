@@ -153,7 +153,10 @@
     "./mintcoil-validation-station": "./controls/mintcoil-validation-station.js",
     "./mintcoil-sticky-header": "./controls/mintcoil-sticky-header.js",
     "./mintcoil-flex-axis": "./controls/mintcoil-flex-axis.js",
-    "./mintcoil-serial-mask": "./controls/mintcoil-serial-mask.js"
+    "./mintcoil-serial-mask": "./controls/mintcoil-serial-mask.js",
+    "./mintcoil-image-position": "./controls/mintcoil-image-position.js",
+    "./mintcoil-date-format": "./controls/mintcoil-date-format.js",
+    "./mintcoil-opacity-blend": "./controls/mintcoil-opacity-blend.js"
   },
   "files": [
     "controls",
