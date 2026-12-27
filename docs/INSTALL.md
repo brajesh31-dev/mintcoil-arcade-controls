@@ -196,4 +196,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Range Select Rack | `npm i @brajesh31-dev/mintcoil-range-select` |
 | Cursor Guide | `npm i @brajesh31-dev/mintcoil-cursor-guide` |
 | Table Transpose | `npm i @brajesh31-dev/mintcoil-table-transpose` |
+| Slug Stamp | `npm i @brajesh31-dev/mintcoil-slug-stamp` |
+| Repeat Step | `npm i @brajesh31-dev/mintcoil-repeat-step` |
+| Grapheme Meter | `npm i @brajesh31-dev/mintcoil-grapheme-meter` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
