@@ -79,3 +79,7 @@
 - `mintcoil-lane-transfer`: value selected array, items setter, JSON form value.
 - `mintcoil-seal-dialog`: value boolean, form sealed/unsealed.
 - `mintcoil-service-lift`: value Inspect/Prepare/Finish, unlocked getter.
+
+- `mintcoil-viewer-split`: value left panel percentage, right 100-value.
+- `mintcoil-stock-rack`: value array four slots Star/Moon/empty, counts getter.
+- `mintcoil-note-roll`: value string max120, form actual text.
