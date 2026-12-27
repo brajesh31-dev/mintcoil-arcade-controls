@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 93; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 96; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -105,6 +105,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Mixture Meter | `@brajesh31-dev/mintcoil-mixture-meter` |
 | Workday Rack | `@brajesh31-dev/mintcoil-workday-rack` |
 | Crop Viewer | `@brajesh31-dev/mintcoil-crop-viewer` |
+| Corner Forge | `@brajesh31-dev/mintcoil-corner-forge` |
+| Type Press | `@brajesh31-dev/mintcoil-type-press` |
+| Gradient Lens | `@brajesh31-dev/mintcoil-gradient-lens` |
 
 ## Build and verification
 
