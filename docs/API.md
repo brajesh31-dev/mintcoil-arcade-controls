@@ -135,3 +135,7 @@
 - `mintcoil-pixel-loupe`: value coordinate pair, color and ready getters; FormData sampled hex.
 - `mintcoil-path-measure`: value two coordinate pairs, distance getter; FormData points and distance.
 - `mintcoil-json-press`: value source string; result getter, pretty state; FormData real formatted JSON.
+
+- `mintcoil-url-ticket`: value three strings; issued getter; FormData issued URL.
+- `mintcoil-markdown-plate`: value source string; proof getter; FormData source.
+- `mintcoil-branch-check`: value boolean triple; state getter; FormData boolean triple.
