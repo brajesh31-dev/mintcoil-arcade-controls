@@ -99,3 +99,7 @@
 - `mintcoil-case-shutter`: value transformed text, source getter, mode getter.
 - `mintcoil-match-dock`: value two text strings, mode getter, matched getter; FormData includes texts and mode.
 - `mintcoil-expiry-capsule`: value stored note until expiry, remaining seconds getter.
+
+- `mintcoil-blend-chamber`: value second-color percentage, color getter, FormData exact hex.
+- `mintcoil-format-register`: value numeric input, formatted and mode getters, FormData actual formatted string.
+- `mintcoil-chord-panel`: value shortcut string, armed boolean; no global listener.
