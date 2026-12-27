@@ -2185,7 +2185,8 @@ export const ITEMS=[
       "tri-filter-paddle.webp",
       "tri-filter-token.webp"
     ],
-    "tag": "mintcoil-tri-filter"
+    "tag": "mintcoil-tri-filter",
+    "version": 2
   },
   {
     "slug": "mintcoil-tooltip-anchor",
@@ -2197,7 +2198,8 @@ export const ITEMS=[
       "tooltip-anchor-pin.webp",
       "tooltip-anchor-sign.webp"
     ],
-    "tag": "mintcoil-tooltip-anchor"
+    "tag": "mintcoil-tooltip-anchor",
+    "version": 2
   },
   {
     "slug": "mintcoil-resize-jig",
@@ -2246,5 +2248,41 @@ export const ITEMS=[
       "fraction-ivory.webp"
     ],
     "tag": "mintcoil-fraction-drums"
+  },
+  {
+    "slug": "mintcoil-byte-budget",
+    "title": "Byte Budget",
+    "category": "Input",
+    "description": "Validate the UTF-8 byte count of the actual local text input against a chosen limit without truncation.",
+    "art": [
+      "byte-budget-frame.webp",
+      "byte-budget-weight.webp",
+      "byte-budget-paper.webp"
+    ],
+    "tag": "mintcoil-byte-budget"
+  },
+  {
+    "slug": "mintcoil-line-height",
+    "title": "Line Height Gauge",
+    "category": "Input",
+    "description": "Change actual CSS line-height of the same four text lines with a bounded native range.",
+    "art": [
+      "line-height-frame.webp",
+      "line-height-lever.webp",
+      "line-height-paper.webp"
+    ],
+    "tag": "mintcoil-line-height"
+  },
+  {
+    "slug": "mintcoil-dedup-rack",
+    "title": "Dedup Rack",
+    "category": "Input",
+    "description": "Remove duplicate list entries stably, optionally ignore case, and reverse to restore the original list.",
+    "art": [
+      "dedup-rack-frame.webp",
+      "dedup-rack-coral.webp",
+      "dedup-rack-ivory.webp"
+    ],
+    "tag": "mintcoil-dedup-rack"
   }
 ];
