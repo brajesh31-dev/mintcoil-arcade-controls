@@ -48,7 +48,10 @@
     "./mintcoil-weight-converter": "./controls/mintcoil-weight-converter.js",
     "./mintcoil-disclosure-pod": "./controls/mintcoil-disclosure-pod.js",
     "./mintcoil-tag-punch": "./controls/mintcoil-tag-punch.js",
-    "./mintcoil-rewind-history": "./controls/mintcoil-rewind-history.js"
+    "./mintcoil-rewind-history": "./controls/mintcoil-rewind-history.js",
+    "./mintcoil-address-label": "./controls/mintcoil-address-label.js",
+    "./mintcoil-compass-heading": "./controls/mintcoil-compass-heading.js",
+    "./mintcoil-shutter-reveal": "./controls/mintcoil-shutter-reveal.js"
   },
   "files": [
     "controls",
