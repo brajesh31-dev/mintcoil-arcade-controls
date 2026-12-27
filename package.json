@@ -180,7 +180,10 @@
     "./mintcoil-snooze-bell": "./controls/mintcoil-snooze-bell.js",
     "./mintcoil-file-format-gate": "./controls/mintcoil-file-format-gate.js",
     "./mintcoil-line-clamp": "./controls/mintcoil-line-clamp.js",
-    "./mintcoil-currency-wheel": "./controls/mintcoil-currency-wheel.js"
+    "./mintcoil-currency-wheel": "./controls/mintcoil-currency-wheel.js",
+    "./mintcoil-query-dock": "./controls/mintcoil-query-dock.js",
+    "./mintcoil-buffer-rail": "./controls/mintcoil-buffer-rail.js",
+    "./mintcoil-normalize-press": "./controls/mintcoil-normalize-press.js"
   },
   "files": [
     "controls",
