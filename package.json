@@ -12,7 +12,10 @@
   "exports": {
     "./mintcoil-shell-switch": "./controls/mintcoil-shell-switch.js",
     "./mintcoil-gantry-picker": "./controls/mintcoil-gantry-picker.js",
-    "./mintcoil-coil-launcher": "./controls/mintcoil-coil-launcher.js"
+    "./mintcoil-coil-launcher": "./controls/mintcoil-coil-launcher.js",
+    "./mintcoil-intake-capsule": "./controls/mintcoil-intake-capsule.js",
+    "./mintcoil-rail-progress": "./controls/mintcoil-rail-progress.js",
+    "./mintcoil-prize-dial-rating": "./controls/mintcoil-prize-dial-rating.js"
   },
   "files": [
     "controls",
