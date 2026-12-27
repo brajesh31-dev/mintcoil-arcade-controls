@@ -1547,7 +1547,8 @@ export const ITEMS=[
       "document-ticket.webp",
       "document-wheel.webp"
     ],
-    "tag": "mintcoil-document-carousel"
+    "tag": "mintcoil-document-carousel",
+    "version": 2
   },
   {
     "slug": "mintcoil-debounce-clock",
@@ -1571,6 +1572,43 @@ export const ITEMS=[
       "tally-mint.webp",
       "tally-coral.webp"
     ],
-    "tag": "mintcoil-tally-difference"
+    "tag": "mintcoil-tally-difference",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-route-breadcrumb",
+    "title": "Route Breadcrumb",
+    "category": "Navigation",
+    "description": "Real local hierarchical path selection, ancestor navigation and valid child routes.",
+    "art": [
+      "route-rail.webp",
+      "route-ivory.webp",
+      "route-coral.webp"
+    ],
+    "tag": "mintcoil-route-breadcrumb"
+  },
+  {
+    "slug": "mintcoil-command-shelf",
+    "title": "Command Shelf",
+    "category": "Navigation",
+    "description": "Local command search, keyboard arrow navigation and explicit invocation event.",
+    "art": [
+      "command-shelf.webp",
+      "command-ivory.webp",
+      "command-coral.webp"
+    ],
+    "tag": "mintcoil-command-shelf"
+  },
+  {
+    "slug": "mintcoil-notification-channels",
+    "title": "Notification Channels",
+    "category": "Input",
+    "description": "Independent local email, in-app and push preferences, without sending notifications.",
+    "art": [
+      "channel-panel.webp",
+      "channel-coral.webp",
+      "channel-ivory.webp"
+    ],
+    "tag": "mintcoil-notification-channels"
   }
 ];
