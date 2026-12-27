@@ -2223,7 +2223,8 @@ export const ITEMS=[
       "timezone-knob.webp",
       "timezone-hand.webp"
     ],
-    "tag": "mintcoil-timezone-wheel"
+    "tag": "mintcoil-timezone-wheel",
+    "version": 2
   },
   {
     "slug": "mintcoil-file-digest",
@@ -2235,7 +2236,8 @@ export const ITEMS=[
       "file-digest-paper.webp",
       "file-digest-latch.webp"
     ],
-    "tag": "mintcoil-file-digest"
+    "tag": "mintcoil-file-digest",
+    "version": 2
   },
   {
     "slug": "mintcoil-fraction-drums",
@@ -2284,5 +2286,41 @@ export const ITEMS=[
       "dedup-rack-ivory.webp"
     ],
     "tag": "mintcoil-dedup-rack"
+  },
+  {
+    "slug": "mintcoil-collation-dial",
+    "title": "Collation Dial",
+    "category": "Input",
+    "description": "Sort real editable labels in English, German or Swedish using Intl.Collator.",
+    "art": [
+      "collation-frame.webp",
+      "collation-knob.webp",
+      "collation-card.webp"
+    ],
+    "tag": "mintcoil-collation-dial"
+  },
+  {
+    "slug": "mintcoil-logic-gate",
+    "title": "Logic Gate",
+    "category": "Input",
+    "description": "Choose AND, OR, or XOR logic for two genuine boolean switches and observe the derived result.",
+    "art": [
+      "logic-frame.webp",
+      "logic-lever.webp",
+      "logic-lamp.webp"
+    ],
+    "tag": "mintcoil-logic-gate"
+  },
+  {
+    "slug": "mintcoil-keyboard-mode",
+    "title": "Keyboard Mode",
+    "category": "Input",
+    "description": "Change a real inputmode hint on editable text without changing its content or claiming validation.",
+    "art": [
+      "keyboard-mode-frame.webp",
+      "keyboard-mode-coral.webp",
+      "keyboard-mode-ivory.webp"
+    ],
+    "tag": "mintcoil-keyboard-mode"
   }
 ];
