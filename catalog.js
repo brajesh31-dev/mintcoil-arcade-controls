@@ -115,5 +115,41 @@ export const ITEMS=[
       "volume-horn.webp"
     ],
     "tag": "mintcoil-detent-volume"
+  },
+  {
+    "slug": "mintcoil-band-range",
+    "title": "Capsule Band Range",
+    "category": "Selection",
+    "description": "Two draggable capsule detents bound a real range with noncrossing limits, native range alternatives and keyboard operation.",
+    "art": [
+      "band-rail.webp",
+      "band-violet.webp",
+      "band-yellow.webp"
+    ],
+    "tag": "mintcoil-band-range"
+  },
+  {
+    "slug": "mintcoil-basket-check",
+    "title": "Basket Check",
+    "category": "Selection",
+    "description": "A real native checkbox opens a glass basket and reveals a seedling, then returns it on uncheck.",
+    "art": [
+      "basket-base.webp",
+      "basket-lid.webp",
+      "basket-seedling.webp"
+    ],
+    "tag": "mintcoil-basket-check"
+  },
+  {
+    "slug": "mintcoil-stamp-field",
+    "title": "Spring Stamp Field",
+    "category": "Input",
+    "description": "A genuine twelve-character local text field printed on a physical paper ticket; moving spring follows the caret.",
+    "art": [
+      "stamp-base.webp",
+      "stamp-head.webp",
+      "stamp-ticket.webp"
+    ],
+    "tag": "mintcoil-stamp-field"
   }
 ];
