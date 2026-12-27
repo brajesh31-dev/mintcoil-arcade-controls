@@ -91,4 +91,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Coin Counter | `npm i @brajesh31-dev/mintcoil-coin-counter` |
 | Offset Clock | `npm i @brajesh31-dev/mintcoil-offset-clock` |
 | Column Rack | `npm i @brajesh31-dev/mintcoil-column-rack` |
+| Set Hopper | `npm i @brajesh31-dev/mintcoil-set-hopper` |
+| Weighted Beam | `npm i @brajesh31-dev/mintcoil-weighted-beam` |
+| Duration Gears | `npm i @brajesh31-dev/mintcoil-duration-gears` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
