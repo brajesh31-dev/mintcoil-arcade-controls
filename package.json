@@ -15,7 +15,10 @@
     "./mintcoil-coil-launcher": "./controls/mintcoil-coil-launcher.js",
     "./mintcoil-intake-capsule": "./controls/mintcoil-intake-capsule.js",
     "./mintcoil-rail-progress": "./controls/mintcoil-rail-progress.js",
-    "./mintcoil-prize-dial-rating": "./controls/mintcoil-prize-dial-rating.js"
+    "./mintcoil-prize-dial-rating": "./controls/mintcoil-prize-dial-rating.js",
+    "./mintcoil-token-stepper": "./controls/mintcoil-token-stepper.js",
+    "./mintcoil-carousel-tabs": "./controls/mintcoil-carousel-tabs.js",
+    "./mintcoil-detent-volume": "./controls/mintcoil-detent-volume.js"
   },
   "files": [
     "controls",
