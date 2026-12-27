@@ -199,3 +199,7 @@
 - `mintcoil-snap-track`: value slide index, FormData actual selected card.
 - `mintcoil-reading-measure`: value measure integer; FormData measure.
 - `mintcoil-text-align-press`: value text alignment; FormData alignment.
+
+- `mintcoil-autocomplete-chute`: value selected option, matches and open getters; FormData selection.
+- `mintcoil-tree-branches`: value selected branch, expanded getter/setter; FormData tree state.
+- `mintcoil-tag-rename`: value tag array, selected/draft/acceptable getters; FormData tags.
