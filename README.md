@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 123; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 126; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -135,6 +135,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Optical Fit | `@brajesh31-dev/mintcoil-optical-fit` |
 | Logarithmic Dial | `@brajesh31-dev/mintcoil-logarithmic-dial` |
 | Preset Slots | `@brajesh31-dev/mintcoil-preset-slots` |
+| Document Carousel | `@brajesh31-dev/mintcoil-document-carousel` |
+| Debounce Clock | `@brajesh31-dev/mintcoil-debounce-clock` |
+| Tally Difference | `@brajesh31-dev/mintcoil-tally-difference` |
 
 ## Build and verification
 
