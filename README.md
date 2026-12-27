@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 39; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 42; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -51,6 +51,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Disclosure Pod | `@brajesh31-dev/mintcoil-disclosure-pod` |
 | Tag Punch | `@brajesh31-dev/mintcoil-tag-punch` |
 | Rewind History | `@brajesh31-dev/mintcoil-rewind-history` |
+| Address Label | `@brajesh31-dev/mintcoil-address-label` |
+| Compass Heading | `@brajesh31-dev/mintcoil-compass-heading` |
+| Shutter Reveal | `@brajesh31-dev/mintcoil-shutter-reveal` |
 
 ## Build and verification
 
