@@ -1885,7 +1885,8 @@ export const ITEMS=[
       "autocomplete-ticket.webp",
       "autocomplete-key.webp"
     ],
-    "tag": "mintcoil-autocomplete-chute"
+    "tag": "mintcoil-autocomplete-chute",
+    "version": 2
   },
   {
     "slug": "mintcoil-tree-branches",
@@ -1909,7 +1910,8 @@ export const ITEMS=[
       "tag-ivory.webp",
       "tag-rename-lever.webp"
     ],
-    "tag": "mintcoil-tag-rename"
+    "tag": "mintcoil-tag-rename",
+    "version": 2
   },
   {
     "slug": "mintcoil-page-size-gate",
@@ -1946,5 +1948,41 @@ export const ITEMS=[
       "row-detail-pull.webp"
     ],
     "tag": "mintcoil-row-detail"
+  },
+  {
+    "slug": "mintcoil-gap-gauge",
+    "title": "Gap Gauge",
+    "category": "Input",
+    "description": "Actual CSS tile gap from zero to 24px with direct physical gauge and reversibility.",
+    "art": [
+      "gap-gauge-frame.webp",
+      "gap-gauge-handle.webp",
+      "gap-gauge-tile.webp"
+    ],
+    "tag": "mintcoil-gap-gauge"
+  },
+  {
+    "slug": "mintcoil-layer-order",
+    "title": "Layer Order",
+    "category": "Input",
+    "description": "Actual CSS z-index stacking with bring-to-front selection and exact Undo.",
+    "art": [
+      "layer-order-rack.webp",
+      "layer-order-coral.webp",
+      "layer-order-ivory.webp"
+    ],
+    "tag": "mintcoil-layer-order"
+  },
+  {
+    "slug": "mintcoil-blur-chamber",
+    "title": "Blur Chamber",
+    "category": "Input",
+    "description": "Real CSS blur filter with reversible focus knob and actual sample image.",
+    "art": [
+      "blur-chamber-optic.webp",
+      "blur-chamber-sample.webp",
+      "blur-chamber-knob.webp"
+    ],
+    "tag": "mintcoil-blur-chamber"
   }
 ];
