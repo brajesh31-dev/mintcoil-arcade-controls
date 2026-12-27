@@ -171,3 +171,7 @@
 - `mintcoil-route-breadcrumb`: value path array; children getter; FormData path.
 - `mintcoil-command-shelf`: value selected command, query and matches getters; mintcoil-command event; FormData command.
 - `mintcoil-notification-channels`: value boolean array; FormData preference mapping.
+
+- `mintcoil-scroll-shuttle`: value scroll percentage; FormData percentage.
+- `mintcoil-popover-dock`: value option, open getter; FormData option.
+- `mintcoil-inline-edit-press`: value committed label, draft and editing getters; FormData committed label.
