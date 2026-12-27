@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 1; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 3; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -13,6 +13,8 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Control | Package |
 |---|---|
 | Shell Hatch Switch | `@brajesh31-dev/mintcoil-shell-switch` |
+| Gantry Picker | `@brajesh31-dev/mintcoil-gantry-picker` |
+| Coil Charge Launcher | `@brajesh31-dev/mintcoil-coil-launcher` |
 
 ## Build and verification
 
