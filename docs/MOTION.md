@@ -288,3 +288,12 @@ Thumbwheel directly adjusts actual line height, moving typeset strips; size sepa
 
 ## Gradient Lens
 Physical dial takes shortest rotation, reflected gradient in glass matches actual CSS.
+
+## Shadow Stage
+Physical light translates in both axes, actual image alpha shadow follows computed CSS.
+
+## Align Platform
+Dial selects actual CSS align-items and justify-items; physical cube lands in real grid layout.
+
+## Direction Printer
+Lever reverses and paper moves according to actual dir attribute; no fake string reversal.
