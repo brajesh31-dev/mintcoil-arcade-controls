@@ -181,4 +181,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Query Dock | `npm i @brajesh31-dev/mintcoil-query-dock` |
 | Buffer Rail | `npm i @brajesh31-dev/mintcoil-buffer-rail` |
 | Normalize Press | `npm i @brajesh31-dev/mintcoil-normalize-press` |
+| Tri Filter | `npm i @brajesh31-dev/mintcoil-tri-filter` |
+| Tooltip Anchor | `npm i @brajesh31-dev/mintcoil-tooltip-anchor` |
+| Resize Jig | `npm i @brajesh31-dev/mintcoil-resize-jig` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
