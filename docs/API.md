@@ -155,3 +155,7 @@
 - `mintcoil-find-index`: value query, matches and index getters; FormData query, current offset and count.
 - `mintcoil-key-assignment`: value alias triple; FormData action-to-alias mapping.
 - `mintcoil-queue-gate`: value completed prefix and pending getter; FormData completed tasks.
+
+- `mintcoil-label-proof`: value text, width and mode getters/setters; FormData exact configuration.
+- `mintcoil-grid-span`: value column/row span; FormData exact spans.
+- `mintcoil-border-press`: value width, borderStyle getter/setter; FormData width, style and CSS.
