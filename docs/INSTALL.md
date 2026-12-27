@@ -34,4 +34,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Inspection Loupe | `npm i @brajesh31-dev/mintcoil-inspection-loupe` |
 | Capsule Hue | `npm i @brajesh31-dev/mintcoil-capsule-hue` |
 | Ribbon Bookmark | `npm i @brajesh31-dev/mintcoil-ribbon-bookmark` |
+| Safe Password | `npm i @brajesh31-dev/mintcoil-safe-password` |
+| Marble Route | `npm i @brajesh31-dev/mintcoil-marble-route` |
+| Clock Time | `npm i @brajesh31-dev/mintcoil-clock-time` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
