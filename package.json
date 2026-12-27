@@ -33,7 +33,10 @@
     "./mintcoil-gear-sort": "./controls/mintcoil-gear-sort.js",
     "./mintcoil-ticket-pagination": "./controls/mintcoil-ticket-pagination.js",
     "./mintcoil-capsule-filter": "./controls/mintcoil-capsule-filter.js",
-    "./mintcoil-notice-flag": "./controls/mintcoil-notice-flag.js"
+    "./mintcoil-notice-flag": "./controls/mintcoil-notice-flag.js",
+    "./mintcoil-inspection-loupe": "./controls/mintcoil-inspection-loupe.js",
+    "./mintcoil-capsule-hue": "./controls/mintcoil-capsule-hue.js",
+    "./mintcoil-ribbon-bookmark": "./controls/mintcoil-ribbon-bookmark.js"
   },
   "files": [
     "controls",
