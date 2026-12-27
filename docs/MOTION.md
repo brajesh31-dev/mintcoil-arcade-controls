@@ -497,3 +497,12 @@ Physical lever pivots as the optional field drops into the cabinet; reverse retr
 
 ## Clamp Rail
 Independent opposed clamp jaws narrow or widen a real numeric band while the stored value is constrained.
+
+## Recipient Tray
+Tokens lift from their sockets on selection and settle back on removal, while the tray displays the actual recipient list.
+
+## Subject Press
+A lever pivots through three detents as a wax-sealed envelope moves in and out of the press; prefix updates the real form value.
+
+## Snooze Bell
+Bell compresses during the actual countdown, reverses when cancelled and rocks as the ticket rises on expiry.
