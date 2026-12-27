@@ -69,7 +69,10 @@
     "./mintcoil-threshold-gate": "./controls/mintcoil-threshold-gate.js",
     "./mintcoil-lane-transfer": "./controls/mintcoil-lane-transfer.js",
     "./mintcoil-seal-dialog": "./controls/mintcoil-seal-dialog.js",
-    "./mintcoil-service-lift": "./controls/mintcoil-service-lift.js"
+    "./mintcoil-service-lift": "./controls/mintcoil-service-lift.js",
+    "./mintcoil-viewer-split": "./controls/mintcoil-viewer-split.js",
+    "./mintcoil-stock-rack": "./controls/mintcoil-stock-rack.js",
+    "./mintcoil-note-roll": "./controls/mintcoil-note-roll.js"
   },
   "files": [
     "controls",
