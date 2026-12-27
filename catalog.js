@@ -2094,7 +2094,8 @@ export const ITEMS=[
       "snooze-bell-bell.webp",
       "snooze-bell-ticket.webp"
     ],
-    "tag": "mintcoil-snooze-bell"
+    "tag": "mintcoil-snooze-bell",
+    "version": 2
   },
   {
     "slug": "mintcoil-file-format-gate",
@@ -2131,5 +2132,41 @@ export const ITEMS=[
       "currency-wheel-coin.webp"
     ],
     "tag": "mintcoil-currency-wheel"
+  },
+  {
+    "slug": "mintcoil-query-dock",
+    "title": "Query Dock",
+    "category": "Input",
+    "description": "Encode a genuine URL query parameter and include or exclude it without changing the local draft.",
+    "art": [
+      "query-dock-frame.webp",
+      "query-dock-key.webp",
+      "query-dock-ticket.webp"
+    ],
+    "tag": "mintcoil-query-dock"
+  },
+  {
+    "slug": "mintcoil-buffer-rail",
+    "title": "Buffer Rail",
+    "category": "Input",
+    "description": "Adjust linked played and buffered percentages, enforcing playback never exceeding available buffered progress.",
+    "art": [
+      "buffer-rail-frame.webp",
+      "buffer-rail-coral.webp",
+      "buffer-rail-ivory.webp"
+    ],
+    "tag": "mintcoil-buffer-rail"
+  },
+  {
+    "slug": "mintcoil-normalize-press",
+    "title": "Normalize Press",
+    "category": "Input",
+    "description": "Apply Unicode NFC, NFKC or whitespace normalization to real editable text without losing the original.",
+    "art": [
+      "normalize-press-frame.webp",
+      "normalize-press-sheet.webp",
+      "normalize-press-lever.webp"
+    ],
+    "tag": "mintcoil-normalize-press"
   }
 ];
