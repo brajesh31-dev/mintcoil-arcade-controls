@@ -130,4 +130,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Optical Fit | `npm i @brajesh31-dev/mintcoil-optical-fit` |
 | Logarithmic Dial | `npm i @brajesh31-dev/mintcoil-logarithmic-dial` |
 | Preset Slots | `npm i @brajesh31-dev/mintcoil-preset-slots` |
+| Document Carousel | `npm i @brajesh31-dev/mintcoil-document-carousel` |
+| Debounce Clock | `npm i @brajesh31-dev/mintcoil-debounce-clock` |
+| Tally Difference | `npm i @brajesh31-dev/mintcoil-tally-difference` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
