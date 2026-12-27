@@ -1393,7 +1393,8 @@ export const ITEMS=[
       "slice-ribbon.webp",
       "slice-lever.webp"
     ],
-    "tag": "mintcoil-text-slice"
+    "tag": "mintcoil-text-slice",
+    "version": 2
   },
   {
     "slug": "mintcoil-change-balance",
@@ -1405,7 +1406,8 @@ export const ITEMS=[
       "change-mint.webp",
       "change-ivory.webp"
     ],
-    "tag": "mintcoil-change-balance"
+    "tag": "mintcoil-change-balance",
+    "version": 2
   },
   {
     "slug": "mintcoil-score-cutoff",
@@ -1417,6 +1419,43 @@ export const ITEMS=[
       "cutoff-pointer.webp",
       "cutoff-pin.webp"
     ],
-    "tag": "mintcoil-score-cutoff"
+    "tag": "mintcoil-score-cutoff",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-find-index",
+    "title": "Find Index",
+    "category": "Input",
+    "description": "Case-insensitive literal search with actual highlighted matches and circular navigation.",
+    "art": [
+      "find-station.webp",
+      "find-loupe.webp",
+      "find-rocker.webp"
+    ],
+    "tag": "mintcoil-find-index"
+  },
+  {
+    "slug": "mintcoil-key-assignment",
+    "title": "Key Assignment",
+    "category": "Input",
+    "description": "Unique local aliases with exact collision swap and empty slots, no global shortcut capture.",
+    "art": [
+      "key-rack.webp",
+      "key-mint.webp",
+      "key-coral.webp"
+    ],
+    "tag": "mintcoil-key-assignment"
+  },
+  {
+    "slug": "mintcoil-queue-gate",
+    "title": "Queue Gate",
+    "category": "Input",
+    "description": "Ordered local task completion with precise undo and disabled terminal states.",
+    "art": [
+      "queue-machine.webp",
+      "queue-ticket.webp",
+      "queue-gate.webp"
+    ],
+    "tag": "mintcoil-queue-gate"
   }
 ];
