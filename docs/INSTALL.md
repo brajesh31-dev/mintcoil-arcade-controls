@@ -13,4 +13,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Intake Capsule | `npm i @brajesh31-dev/mintcoil-intake-capsule` |
 | Rail Hatch Progress | `npm i @brajesh31-dev/mintcoil-rail-progress` |
 | Prize Dial Rating | `npm i @brajesh31-dev/mintcoil-prize-dial-rating` |
+| Token Stepper | `npm i @brajesh31-dev/mintcoil-token-stepper` |
+| Carousel Tabs | `npm i @brajesh31-dev/mintcoil-carousel-tabs` |
+| Detent Volume | `npm i @brajesh31-dev/mintcoil-detent-volume` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
