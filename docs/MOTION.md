@@ -36,3 +36,12 @@ Separate hinged coral lid and seedling have staged independent overshoot and rev
 
 ## Spring Stamp Field
 Carriage follows measured caret position and spring compresses on each real input, overshoots and rebounds; typed text remains native and editable.
+
+## Key Hold Lock
+Key inserts and rotates continuously with actual press duration; brass shackle lifts only on confirmed completion; early release reverses.
+
+## Winding Timer
+Independent winding indicator moves against actual monotonic timer, returns on reset; bell rocks only after completion.
+
+## Ticket Search
+Magnifier traverses to real matching tickets and returns when cleared or no match; independent printed index updates.
