@@ -168,7 +168,10 @@
     "./mintcoil-row-detail": "./controls/mintcoil-row-detail.js",
     "./mintcoil-gap-gauge": "./controls/mintcoil-gap-gauge.js",
     "./mintcoil-layer-order": "./controls/mintcoil-layer-order.js",
-    "./mintcoil-blur-chamber": "./controls/mintcoil-blur-chamber.js"
+    "./mintcoil-blur-chamber": "./controls/mintcoil-blur-chamber.js",
+    "./mintcoil-focus-ring": "./controls/mintcoil-focus-ring.js",
+    "./mintcoil-underline-switch": "./controls/mintcoil-underline-switch.js",
+    "./mintcoil-wrap-selector": "./controls/mintcoil-wrap-selector.js"
   },
   "files": [
     "controls",
