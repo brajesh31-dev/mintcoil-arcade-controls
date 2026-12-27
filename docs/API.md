@@ -207,3 +207,7 @@
 - `mintcoil-page-size-gate`: value page size, page, pages and visible getters; FormData exact page records.
 - `mintcoil-range-docket`: value date range, active and matches getters; FormData range and matching IDs.
 - `mintcoil-row-detail`: value expanded record IDs; FormData IDs.
+
+- `mintcoil-gap-gauge`: value gap integer; FormData gap.
+- `mintcoil-layer-order`: value layer order array; FormData layer order.
+- `mintcoil-blur-chamber`: value radius in pixels; FormData radius.
