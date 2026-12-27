@@ -524,3 +524,12 @@ Two independent riding carriages move along parallel channels, and the coral pla
 
 ## Normalize Press
 The lever travels between four detents, unfolding a printed sheet with actual normalized output, and retracting to preserve original mode.
+
+## Tri Filter
+Coral mechanical paddle seats in one of three physical sockets and the actual filtered tokens rise into view.
+
+## Tooltip Anchor
+The ivory sign deploys around the brass marker and moves smoothly between four actual placement positions.
+
+## Resize Jig
+An independent coral L-shaped corner grip moves on the panel edge; the actual width and height change and reverse.
