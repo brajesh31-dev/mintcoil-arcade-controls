@@ -1835,5 +1835,41 @@ export const ITEMS=[
       "opacity-pattern.webp"
     ],
     "tag": "mintcoil-opacity-blend"
+  },
+  {
+    "slug": "mintcoil-snap-track",
+    "title": "Snap Track",
+    "category": "Navigation",
+    "description": "Actual CSS scroll snap with physical carriage, native touch scrolling and navigation controls.",
+    "art": [
+      "snap-conveyor.webp",
+      "snap-handle.webp",
+      "snap-ticket.webp"
+    ],
+    "tag": "mintcoil-snap-track"
+  },
+  {
+    "slug": "mintcoil-reading-measure",
+    "title": "Reading Measure",
+    "category": "Input",
+    "description": "Actual CSS line-length measure from 16\u201348 ch with direct caliper and real wrapping.",
+    "art": [
+      "measure-bench.webp",
+      "measure-caliper.webp",
+      "measure-paper.webp"
+    ],
+    "tag": "mintcoil-reading-measure"
+  },
+  {
+    "slug": "mintcoil-text-align-press",
+    "title": "Text Align Press",
+    "category": "Input",
+    "description": "Actual CSS left, center and right text alignment with physical press keys.",
+    "art": [
+      "align-board.webp",
+      "align-coral.webp",
+      "align-ivory.webp"
+    ],
+    "tag": "mintcoil-text-align-press"
   }
 ];
