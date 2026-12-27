@@ -2401,5 +2401,41 @@ export const ITEMS=[
       "grapheme-paper.webp"
     ],
     "tag": "mintcoil-grapheme-meter"
+  },
+  {
+    "slug": "mintcoil-color-format",
+    "title": "Color Format Dial",
+    "category": "Input",
+    "description": "Choose actual hexadecimal, RGB, or HSL CSS formatting of the same selected RGB color.",
+    "art": [
+      "color-format-frame.webp",
+      "color-format-knob.webp",
+      "color-format-plaque.webp"
+    ],
+    "tag": "mintcoil-color-format"
+  },
+  {
+    "slug": "mintcoil-draft-baseline",
+    "title": "Draft Baseline",
+    "category": "Input",
+    "description": "Edit, commit or revert a genuine local field draft against the last committed baseline.",
+    "art": [
+      "draft-baseline-frame.webp",
+      "draft-baseline-stamp.webp",
+      "draft-baseline-ticket.webp"
+    ],
+    "tag": "mintcoil-draft-baseline"
+  },
+  {
+    "slug": "mintcoil-delimiter-switch",
+    "title": "Delimiter Switch",
+    "category": "Input",
+    "description": "Split text by literal comma, semicolon or newline with optional trim; not a CSV parser.",
+    "art": [
+      "delimiter-frame.webp",
+      "delimiter-paddle.webp",
+      "delimiter-strip.webp"
+    ],
+    "tag": "mintcoil-delimiter-switch"
   }
 ];
