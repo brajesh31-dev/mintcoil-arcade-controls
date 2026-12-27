@@ -46,4 +46,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Disclosure Pod | `npm i @brajesh31-dev/mintcoil-disclosure-pod` |
 | Tag Punch | `npm i @brajesh31-dev/mintcoil-tag-punch` |
 | Rewind History | `npm i @brajesh31-dev/mintcoil-rewind-history` |
+| Address Label | `npm i @brajesh31-dev/mintcoil-address-label` |
+| Compass Heading | `npm i @brajesh31-dev/mintcoil-compass-heading` |
+| Shutter Reveal | `npm i @brajesh31-dev/mintcoil-shutter-reveal` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
