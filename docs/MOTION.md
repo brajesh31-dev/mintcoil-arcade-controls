@@ -27,3 +27,12 @@ Selected capsule rises independently from its docking recess; pointer slides to 
 
 ## Detent Volume
 Independent knob rotates and horn waves respond to real gain, reverse drag and Escape cancellation; explicit noise sample uses the selected gain.
+
+## Capsule Band Range
+Independent capsules squash on contact; the highlighted physical slot changes with the actual endpoints; cancelled pointer gesture restores both values.
+
+## Basket Check
+Separate hinged coral lid and seedling have staged independent overshoot and reverse motion, without leaving either layer visually stranded.
+
+## Spring Stamp Field
+Carriage follows measured caret position and spring compresses on each real input, overshoots and rebounds; typed text remains native and editable.
