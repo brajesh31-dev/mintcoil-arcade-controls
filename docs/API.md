@@ -243,3 +243,7 @@
 - `mintcoil-byte-budget`: value string; bytes; limit; real form validity and string value.
 - `mintcoil-line-height`: value 1–2 in 0.1 steps; numeric form string.
 - `mintcoil-dedup-rack`: value {entries,ignoreCase,deduplicate,output,duplicates}; JSON form value.
+
+- `mintcoil-collation-dial`: value {locale,labels,sorted}; sorted JSON form value.
+- `mintcoil-logic-gate`: value {a,b,mode,result}; JSON form value.
+- `mintcoil-keyboard-mode`: value {mode,text}; JSON form value; native inputMode.
