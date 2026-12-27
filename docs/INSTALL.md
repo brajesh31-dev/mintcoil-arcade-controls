@@ -109,4 +109,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Pixel Loupe | `npm i @brajesh31-dev/mintcoil-pixel-loupe` |
 | Path Measure | `npm i @brajesh31-dev/mintcoil-path-measure` |
 | JSON Press | `npm i @brajesh31-dev/mintcoil-json-press` |
+| URL Ticket | `npm i @brajesh31-dev/mintcoil-url-ticket` |
+| Markdown Plate | `npm i @brajesh31-dev/mintcoil-markdown-plate` |
+| Branch Check | `npm i @brajesh31-dev/mintcoil-branch-check` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
