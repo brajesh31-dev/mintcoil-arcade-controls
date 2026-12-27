@@ -40,5 +40,44 @@ export const ITEMS=[
       "coil-capsule.webp"
     ],
     "tag": "mintcoil-coil-launcher"
+  },
+  {
+    "slug": "mintcoil-intake-capsule",
+    "title": "Intake Capsule",
+    "category": "Actions",
+    "description": "A glass toy chamber accepts actual local files with a bounded file list, metadata, size tier and removal; no upload.",
+    "art": [
+      "intake-chamber.webp",
+      "intake-lid.webp",
+      "intake-file.webp",
+      "intake-carrier.webp"
+    ],
+    "tag": "mintcoil-intake-capsule"
+  },
+  {
+    "slug": "mintcoil-rail-progress",
+    "title": "Rail Hatch Progress",
+    "category": "Progress",
+    "description": "Five capsules roll and open along an original rail based on real supplied 0\u2013100 progress; reverse progress closes them.",
+    "art": [
+      "rail-track.webp",
+      "rail-lid.webp",
+      "rail-bowl.webp",
+      "rail-prize.webp"
+    ],
+    "tag": "mintcoil-rail-progress"
+  },
+  {
+    "slug": "mintcoil-prize-dial-rating",
+    "title": "Prize Dial Rating",
+    "category": "Selection",
+    "description": "Choose actual one-to-five rating via star tokens, move the physical dial pointer and reveal an original fox robot deterministically; no purchase.",
+    "art": [
+      "rating-machine.webp",
+      "rating-pointer.webp",
+      "rating-star.webp",
+      "rating-fox.webp"
+    ],
+    "tag": "mintcoil-prize-dial-rating"
   }
 ];
