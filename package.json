@@ -63,7 +63,10 @@
     "./mintcoil-drawer-save": "./controls/mintcoil-drawer-save.js",
     "./mintcoil-digit-flip": "./controls/mintcoil-digit-flip.js",
     "./mintcoil-tape-length": "./controls/mintcoil-tape-length.js",
-    "./mintcoil-joystick-vector": "./controls/mintcoil-joystick-vector.js"
+    "./mintcoil-joystick-vector": "./controls/mintcoil-joystick-vector.js",
+    "./mintcoil-photo-rotate": "./controls/mintcoil-photo-rotate.js",
+    "./mintcoil-parcel-message": "./controls/mintcoil-parcel-message.js",
+    "./mintcoil-threshold-gate": "./controls/mintcoil-threshold-gate.js"
   },
   "files": [
     "controls",
