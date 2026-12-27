@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 15; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 18; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -27,6 +27,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Key Hold Lock | `@brajesh31-dev/mintcoil-key-hold` |
 | Winding Timer | `@brajesh31-dev/mintcoil-winding-timer` |
 | Ticket Search | `@brajesh31-dev/mintcoil-ticket-search` |
+| Prize Carousel | `@brajesh31-dev/mintcoil-prize-carousel` |
+| Balance Allocation | `@brajesh31-dev/mintcoil-balance-allocation` |
+| Ticket Discard | `@brajesh31-dev/mintcoil-ticket-discard` |
 
 ## Build and verification
 
