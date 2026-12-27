@@ -1241,7 +1241,8 @@ export const ITEMS=[
       "pixel-sample.webp",
       "pixel-loupe.webp"
     ],
-    "tag": "mintcoil-pixel-loupe"
+    "tag": "mintcoil-pixel-loupe",
+    "version": 2
   },
   {
     "slug": "mintcoil-path-measure",
@@ -1266,5 +1267,41 @@ export const ITEMS=[
       "json-lever.webp"
     ],
     "tag": "mintcoil-json-press"
+  },
+  {
+    "slug": "mintcoil-url-ticket",
+    "title": "URL Ticket",
+    "category": "Input",
+    "description": "Issue or retract a real local URL with correctly encoded query parameters.",
+    "art": [
+      "url-terminal.webp",
+      "url-ticket.webp",
+      "url-button.webp"
+    ],
+    "tag": "mintcoil-url-ticket"
+  },
+  {
+    "slug": "mintcoil-markdown-plate",
+    "title": "Markdown Plate",
+    "category": "Input",
+    "description": "Safe local heading, bullet and bold proof with unchanged source and reversible preview.",
+    "art": [
+      "markdown-frame.webp",
+      "markdown-paper.webp",
+      "markdown-wheel.webp"
+    ],
+    "tag": "mintcoil-markdown-plate"
+  },
+  {
+    "slug": "mintcoil-branch-check",
+    "title": "Branch Check",
+    "category": "Input",
+    "description": "Three independent branch checks with a true mixed-state parent.",
+    "art": [
+      "branch-rack.webp",
+      "branch-coral.webp",
+      "branch-ivory.webp"
+    ],
+    "tag": "mintcoil-branch-check"
   }
 ];
