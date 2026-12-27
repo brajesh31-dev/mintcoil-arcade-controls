@@ -37,4 +37,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Safe Password | `npm i @brajesh31-dev/mintcoil-safe-password` |
 | Marble Route | `npm i @brajesh31-dev/mintcoil-marble-route` |
 | Clock Time | `npm i @brajesh31-dev/mintcoil-clock-time` |
+| Date Flip | `npm i @brajesh31-dev/mintcoil-date-flip` |
+| Spotlight Contrast | `npm i @brajesh31-dev/mintcoil-spotlight-contrast` |
+| Receipt Export | `npm i @brajesh31-dev/mintcoil-receipt-export` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
