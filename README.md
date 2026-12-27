@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 51; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 54; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -63,6 +63,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Die Shape | `@brajesh31-dev/mintcoil-die-shape` |
 | Refresh Crank | `@brajesh31-dev/mintcoil-refresh-crank` |
 | Drawer Save | `@brajesh31-dev/mintcoil-drawer-save` |
+| Digit Flip | `@brajesh31-dev/mintcoil-digit-flip` |
+| Tape Length | `@brajesh31-dev/mintcoil-tape-length` |
+| Joystick Vector | `@brajesh31-dev/mintcoil-joystick-vector` |
 
 ## Build and verification
 
