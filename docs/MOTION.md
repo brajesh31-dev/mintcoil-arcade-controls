@@ -461,3 +461,12 @@ Physical branch nodes descend into linked sockets on expansion and retract on co
 
 ## Tag Rename
 Individual tags lift on selection, lever presses real rename, Undo restores previous label.
+
+## Page Size Gate
+Selector wheel changes actual page size and paper strip exposes the corresponding record indices.
+
+## Range Docket
+Gate lever engages and reverses actual date filtering, matching record IDs print on the docket.
+
+## Row Detail
+Individual physical drawer fronts pull out with real details and return on collapse.
