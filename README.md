@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 183; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 186; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -195,6 +195,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Byte Budget | `@brajesh31-dev/mintcoil-byte-budget` |
 | Line Height Gauge | `@brajesh31-dev/mintcoil-line-height` |
 | Dedup Rack | `@brajesh31-dev/mintcoil-dedup-rack` |
+| Collation Dial | `@brajesh31-dev/mintcoil-collation-dial` |
+| Logic Gate | `@brajesh31-dev/mintcoil-logic-gate` |
+| Keyboard Mode | `@brajesh31-dev/mintcoil-keyboard-mode` |
 
 ## Build and verification
 
