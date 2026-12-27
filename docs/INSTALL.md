@@ -58,4 +58,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Die Shape | `npm i @brajesh31-dev/mintcoil-die-shape` |
 | Refresh Crank | `npm i @brajesh31-dev/mintcoil-refresh-crank` |
 | Drawer Save | `npm i @brajesh31-dev/mintcoil-drawer-save` |
+| Digit Flip | `npm i @brajesh31-dev/mintcoil-digit-flip` |
+| Tape Length | `npm i @brajesh31-dev/mintcoil-tape-length` |
+| Joystick Vector | `npm i @brajesh31-dev/mintcoil-joystick-vector` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
