@@ -443,3 +443,12 @@ Physical wheel selects locale, actual date rendering changes and original day re
 
 ## Opacity Blend
 Draggable physical opacity thumb moves vertically while the real coral glass layer fades/reappears.
+
+## Snap Track
+Independent carriage slides along conveyor and actual ticket strip scrolls to native snap positions.
+
+## Reading Measure
+Independent caliper slides with actual CSS width and paragraph reflows in real time.
+
+## Text Align Press
+Independent spring keys rise on selection and actual print proof repositions text.
