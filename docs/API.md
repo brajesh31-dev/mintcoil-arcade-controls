@@ -63,3 +63,7 @@
 - `mintcoil-film-scrubber`: value seconds, duration 1–120, running getter.
 - `mintcoil-week-rack`: value ordered array Mon–Sun, form CSV.
 - `mintcoil-priority-tower`: value Urgent/Normal/Low.
+
+- `mintcoil-die-shape`: value committed shape, draft getter.
+- `mintcoil-refresh-crank`: value success count; loader callback({signal}); state getter.
+- `mintcoil-drawer-save`: value local string, saved getter, storageKey setter.
