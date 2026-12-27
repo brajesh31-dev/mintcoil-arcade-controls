@@ -96,7 +96,10 @@
     "./mintcoil-column-rack": "./controls/mintcoil-column-rack.js",
     "./mintcoil-set-hopper": "./controls/mintcoil-set-hopper.js",
     "./mintcoil-weighted-beam": "./controls/mintcoil-weighted-beam.js",
-    "./mintcoil-duration-gears": "./controls/mintcoil-duration-gears.js"
+    "./mintcoil-duration-gears": "./controls/mintcoil-duration-gears.js",
+    "./mintcoil-easing-rail": "./controls/mintcoil-easing-rail.js",
+    "./mintcoil-exposure-projector": "./controls/mintcoil-exposure-projector.js",
+    "./mintcoil-snap-board": "./controls/mintcoil-snap-board.js"
   },
   "files": [
     "controls",
