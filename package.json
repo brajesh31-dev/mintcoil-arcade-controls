@@ -174,7 +174,10 @@
     "./mintcoil-wrap-selector": "./controls/mintcoil-wrap-selector.js",
     "./mintcoil-breakpoint-carriage": "./controls/mintcoil-breakpoint-carriage.js",
     "./mintcoil-conditional-latch": "./controls/mintcoil-conditional-latch.js",
-    "./mintcoil-clamp-rail": "./controls/mintcoil-clamp-rail.js"
+    "./mintcoil-clamp-rail": "./controls/mintcoil-clamp-rail.js",
+    "./mintcoil-recipient-tray": "./controls/mintcoil-recipient-tray.js",
+    "./mintcoil-subject-press": "./controls/mintcoil-subject-press.js",
+    "./mintcoil-snooze-bell": "./controls/mintcoil-snooze-bell.js"
   },
   "files": [
     "controls",
