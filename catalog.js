@@ -2364,7 +2364,7 @@ export const ITEMS=[
       "transpose-card.webp"
     ],
     "tag": "mintcoil-table-transpose",
-    "version": 2
+    "version": 3
   },
   {
     "slug": "mintcoil-slug-stamp",
@@ -2376,7 +2376,8 @@ export const ITEMS=[
       "slug-stamp-handle.webp",
       "slug-stamp-ticket.webp"
     ],
-    "tag": "mintcoil-slug-stamp"
+    "tag": "mintcoil-slug-stamp",
+    "version": 2
   },
   {
     "slug": "mintcoil-repeat-step",
@@ -2388,7 +2389,8 @@ export const ITEMS=[
       "repeat-step-coral.webp",
       "repeat-step-ivory.webp"
     ],
-    "tag": "mintcoil-repeat-step"
+    "tag": "mintcoil-repeat-step",
+    "version": 2
   },
   {
     "slug": "mintcoil-grapheme-meter",
@@ -2400,7 +2402,8 @@ export const ITEMS=[
       "grapheme-marker.webp",
       "grapheme-paper.webp"
     ],
-    "tag": "mintcoil-grapheme-meter"
+    "tag": "mintcoil-grapheme-meter",
+    "version": 2
   },
   {
     "slug": "mintcoil-color-format",
@@ -2437,5 +2440,41 @@ export const ITEMS=[
       "delimiter-strip.webp"
     ],
     "tag": "mintcoil-delimiter-switch"
+  },
+  {
+    "slug": "mintcoil-field-state",
+    "title": "Field State",
+    "category": "Input",
+    "description": "Switch native input between editable, required, readonly, and disabled states while preserving its local draft.",
+    "art": [
+      "field-state-frame.webp",
+      "field-state-lever.webp",
+      "field-state-plaque.webp"
+    ],
+    "tag": "mintcoil-field-state"
+  },
+  {
+    "slug": "mintcoil-timecode-gear",
+    "title": "Timecode Gear",
+    "category": "Input",
+    "description": "Convert an actual frame count into integer-rate non-drop HH:MM:SS:FF timecode at 24, 25, 30 or 60 fps.",
+    "art": [
+      "timecode-frame.webp",
+      "timecode-gear.webp",
+      "timecode-spool.webp"
+    ],
+    "tag": "mintcoil-timecode-gear"
+  },
+  {
+    "slug": "mintcoil-focus-rail",
+    "title": "Focus Rail",
+    "category": "Input",
+    "description": "Navigate an actual four-button toolbar using roving tabindex, arrows, Home and End; selection requires activation.",
+    "art": [
+      "focus-rail-frame.webp",
+      "focus-rail-coral.webp",
+      "focus-rail-ivory.webp"
+    ],
+    "tag": "mintcoil-focus-rail"
   }
 ];
