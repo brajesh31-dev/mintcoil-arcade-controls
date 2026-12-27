@@ -315,3 +315,14 @@ Physical type wheel rotates and pulls plate between raw source and safe proof; n
 
 ## Branch Check
 Independent raised coral pegs and ivory inactive pegs; parent rotates for mixed state and toggles all.
+
+## Silhouette Valve
+Independent coral shutter tracks actual luminance threshold, reflected as real black and white image pixels.
+
+## Frame Reel
+Independent film reel rotates with every frame; lever advances and keyboard reverses.
+
+## CSV Docket
+Grid renders parsed cells, physical stamp settles approved paper into tray and retracts on undo.
+
+Optional contact sound: on explicit opt-in, Ticket, Plate, Branch Check, Silhouette Valve, Frame Reel and CSV Docket play a short original filtered mechanical noise on completed user actions. No sound on load; no external audio.
