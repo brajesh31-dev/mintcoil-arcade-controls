@@ -1671,7 +1671,8 @@ export const ITEMS=[
       "tracking-thumb.webp",
       "tracking-label.webp"
     ],
-    "tag": "mintcoil-tracking-rail"
+    "tag": "mintcoil-tracking-rail",
+    "version": 2
   },
   {
     "slug": "mintcoil-aspect-coupler",
@@ -1683,6 +1684,43 @@ export const ITEMS=[
       "aspect-coral.webp",
       "aspect-ivory.webp"
     ],
-    "tag": "mintcoil-aspect-coupler"
+    "tag": "mintcoil-aspect-coupler",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-time-window",
+    "title": "Time Window",
+    "category": "Input",
+    "description": "Exact minute interval with overnight rollover and reversible start/end.",
+    "art": [
+      "time-planner.webp",
+      "time-flip.webp",
+      "time-ticket.webp"
+    ],
+    "tag": "mintcoil-time-window"
+  },
+  {
+    "slug": "mintcoil-density-fan",
+    "title": "Density Fan",
+    "category": "Navigation",
+    "description": "Actual compact, cozy and roomy row spacing with physical fan-tile controls.",
+    "art": [
+      "density-fan.webp",
+      "density-coral.webp",
+      "density-ivory.webp"
+    ],
+    "tag": "mintcoil-density-fan"
+  },
+  {
+    "slug": "mintcoil-pivot-turntable",
+    "title": "Pivot Turntable",
+    "category": "Input",
+    "description": "Actual CSS rotation with adjustable transform origin and reversible knob.",
+    "art": [
+      "pivot-base.webp",
+      "pivot-knob.webp",
+      "pivot-tile.webp"
+    ],
+    "tag": "mintcoil-pivot-turntable"
   }
 ];
