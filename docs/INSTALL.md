@@ -127,4 +127,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Label Proof | `npm i @brajesh31-dev/mintcoil-label-proof` |
 | Grid Span | `npm i @brajesh31-dev/mintcoil-grid-span` |
 | Border Press | `npm i @brajesh31-dev/mintcoil-border-press` |
+| Optical Fit | `npm i @brajesh31-dev/mintcoil-optical-fit` |
+| Logarithmic Dial | `npm i @brajesh31-dev/mintcoil-logarithmic-dial` |
+| Preset Slots | `npm i @brajesh31-dev/mintcoil-preset-slots` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
