@@ -95,3 +95,7 @@
 - `mintcoil-replace-punch`: value literal text, matches getter.
 - `mintcoil-mean-gauge`: value array 0–100, mean getter or null.
 - `mintcoil-round-robin`: value ordered assignment array, next recipient getter.
+
+- `mintcoil-case-shutter`: value transformed text, source getter, mode getter.
+- `mintcoil-match-dock`: value two text strings, mode getter, matched getter; FormData includes texts and mode.
+- `mintcoil-expiry-capsule`: value stored note until expiry, remaining seconds getter.
