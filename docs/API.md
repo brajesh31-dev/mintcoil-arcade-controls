@@ -67,3 +67,7 @@
 - `mintcoil-die-shape`: value committed shape, draft getter.
 - `mintcoil-refresh-crank`: value success count; loader callback({signal}); state getter.
 - `mintcoil-drawer-save`: value local string, saved getter, storageKey setter.
+
+- `mintcoil-digit-flip`: value four digit string, local only not authentication.
+- `mintcoil-tape-length`: value centimeters step5, inches getter.
+- `mintcoil-joystick-vector`: value [x,y] each -100–100 step10, form CSV.
