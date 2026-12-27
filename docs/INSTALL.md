@@ -166,4 +166,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Gap Gauge | `npm i @brajesh31-dev/mintcoil-gap-gauge` |
 | Layer Order | `npm i @brajesh31-dev/mintcoil-layer-order` |
 | Blur Chamber | `npm i @brajesh31-dev/mintcoil-blur-chamber` |
+| Focus Ring | `npm i @brajesh31-dev/mintcoil-focus-ring` |
+| Underline Switch | `npm i @brajesh31-dev/mintcoil-underline-switch` |
+| Wrap Selector | `npm i @brajesh31-dev/mintcoil-wrap-selector` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
