@@ -231,3 +231,7 @@
 - `mintcoil-query-dock`: value {key,value,enabled,query}; query string form value.
 - `mintcoil-buffer-rail`: value {played,buffered}; JSON form value.
 - `mintcoil-normalize-press`: value {source,mode,result}; result string form value.
+
+- `mintcoil-tri-filter`: value all/include/exclude; filtered records; string form value.
+- `mintcoil-tooltip-anchor`: value top/right/bottom/left; open state; string form value.
+- `mintcoil-resize-jig`: value {width,height}; JSON form value.
