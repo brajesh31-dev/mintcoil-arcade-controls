@@ -82,4 +82,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Case Shutter | `npm i @brajesh31-dev/mintcoil-case-shutter` |
 | Match Dock | `npm i @brajesh31-dev/mintcoil-match-dock` |
 | Expiry Capsule | `npm i @brajesh31-dev/mintcoil-expiry-capsule` |
+| Blend Chamber | `npm i @brajesh31-dev/mintcoil-blend-chamber` |
+| Format Register | `npm i @brajesh31-dev/mintcoil-format-register` |
+| Chord Panel | `npm i @brajesh31-dev/mintcoil-chord-panel` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
