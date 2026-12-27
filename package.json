@@ -132,7 +132,10 @@
     "./mintcoil-border-press": "./controls/mintcoil-border-press.js",
     "./mintcoil-optical-fit": "./controls/mintcoil-optical-fit.js",
     "./mintcoil-logarithmic-dial": "./controls/mintcoil-logarithmic-dial.js",
-    "./mintcoil-preset-slots": "./controls/mintcoil-preset-slots.js"
+    "./mintcoil-preset-slots": "./controls/mintcoil-preset-slots.js",
+    "./mintcoil-document-carousel": "./controls/mintcoil-document-carousel.js",
+    "./mintcoil-debounce-clock": "./controls/mintcoil-debounce-clock.js",
+    "./mintcoil-tally-difference": "./controls/mintcoil-tally-difference.js"
   },
   "files": [
     "controls",
