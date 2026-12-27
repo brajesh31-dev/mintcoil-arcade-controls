@@ -362,3 +362,12 @@ The resizing peg follows actual grid endpoints, selected tile fills real CSS gri
 
 ## Border Press
 Turning knob and moving edge gauge follow actual border size; real style and width change sample.
+
+## Optical Fit
+Independent selector carriage moves between four real CSS fit modes; artwork crops or stretches in actual windows.
+
+## Logarithmic Dial
+Mechanical needle and knob follow actual logarithmic exponent, with reversible detents.
+
+## Preset Slots
+Independent stamp caps rise on selection, empty stamps dim, stored values remain visible and restoration changes actual value.
