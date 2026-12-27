@@ -103,4 +103,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Corner Forge | `npm i @brajesh31-dev/mintcoil-corner-forge` |
 | Type Press | `npm i @brajesh31-dev/mintcoil-type-press` |
 | Gradient Lens | `npm i @brajesh31-dev/mintcoil-gradient-lens` |
+| Shadow Stage | `npm i @brajesh31-dev/mintcoil-shadow-stage` |
+| Align Platform | `npm i @brajesh31-dev/mintcoil-align-platform` |
+| Direction Printer | `npm i @brajesh31-dev/mintcoil-direction-printer` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
