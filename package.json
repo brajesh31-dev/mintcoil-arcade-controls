@@ -195,7 +195,10 @@
     "./mintcoil-dedup-rack": "./controls/mintcoil-dedup-rack.js",
     "./mintcoil-collation-dial": "./controls/mintcoil-collation-dial.js",
     "./mintcoil-logic-gate": "./controls/mintcoil-logic-gate.js",
-    "./mintcoil-keyboard-mode": "./controls/mintcoil-keyboard-mode.js"
+    "./mintcoil-keyboard-mode": "./controls/mintcoil-keyboard-mode.js",
+    "./mintcoil-range-select": "./controls/mintcoil-range-select.js",
+    "./mintcoil-cursor-guide": "./controls/mintcoil-cursor-guide.js",
+    "./mintcoil-table-transpose": "./controls/mintcoil-table-transpose.js"
   },
   "files": [
     "controls",
