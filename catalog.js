@@ -656,5 +656,41 @@ export const ITEMS=[
       "joystick-arrow.webp"
     ],
     "tag": "mintcoil-joystick-vector"
+  },
+  {
+    "slug": "mintcoil-photo-rotate",
+    "title": "Photo Rotate",
+    "category": "Actions",
+    "description": "Actual quarter-turn original image orientation and true local PNG export with rotated pixel dimensions.",
+    "art": [
+      "rotate-frame.webp",
+      "rotate-photo.webp",
+      "rotate-dial.webp"
+    ],
+    "tag": "mintcoil-photo-rotate"
+  },
+  {
+    "slug": "mintcoil-parcel-message",
+    "title": "Parcel Message",
+    "category": "Actions",
+    "description": "Real local draft and message log with exact last deposit Undo; no outbound send.",
+    "art": [
+      "parcel-hatch.webp",
+      "parcel-envelope.webp",
+      "parcel-lever.webp"
+    ],
+    "tag": "mintcoil-parcel-message"
+  },
+  {
+    "slug": "mintcoil-threshold-gate",
+    "title": "Threshold Gate",
+    "category": "Selection",
+    "description": "Genuine minimum score filter on three caller-provided records; direct vertical artwork and native alternative.",
+    "art": [
+      "threshold-funnel.webp",
+      "threshold-gate.webp",
+      "threshold-pearl.webp"
+    ],
+    "tag": "mintcoil-threshold-gate"
   }
 ];
