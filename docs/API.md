@@ -259,3 +259,7 @@
 - `mintcoil-color-format`: value {color,mode,formatted}; formatted string form value.
 - `mintcoil-draft-baseline`: value {baseline,draft,dirty}; committed baseline form value.
 - `mintcoil-delimiter-switch`: value {text,delimiter,trim,tokens}; JSON token array form value.
+
+- `mintcoil-field-state`: value {mode,text}; actual required validity, included string or null form value.
+- `mintcoil-timecode-gear`: value {frames,fps,timecode}; JSON form value.
+- `mintcoil-focus-rail`: value selected action; focusedChoice; string form value.
