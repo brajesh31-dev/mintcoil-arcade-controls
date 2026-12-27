@@ -800,5 +800,41 @@ export const ITEMS=[
       "copy-ticket.webp"
     ],
     "tag": "mintcoil-copy-stamp"
+  },
+  {
+    "slug": "mintcoil-ratio-counter",
+    "title": "Ratio Counter",
+    "category": "Input",
+    "description": "Two integer drums compute the exact simplified ratio using greatest common divisor.",
+    "art": [
+      "ratio-cabinet.webp",
+      "ratio-coral.webp",
+      "ratio-ivory.webp"
+    ],
+    "tag": "mintcoil-ratio-counter"
+  },
+  {
+    "slug": "mintcoil-date-span",
+    "title": "Date Span",
+    "category": "Input",
+    "description": "Inclusive calendar day range including leap days; reverse lever normalizes invalid order.",
+    "art": [
+      "span-register.webp",
+      "span-ticket.webp",
+      "span-tab.webp"
+    ],
+    "tag": "mintcoil-date-span"
+  },
+  {
+    "slug": "mintcoil-pair-tray",
+    "title": "Pair Tray",
+    "category": "Selection",
+    "description": "Direct capsule pairing of two source and destination lists, unique assignments with exact undo.",
+    "art": [
+      "pair-tray.webp",
+      "pair-star.webp",
+      "pair-moon.webp"
+    ],
+    "tag": "mintcoil-pair-tray"
   }
 ];
