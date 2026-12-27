@@ -172,4 +172,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Breakpoint Carriage | `npm i @brajesh31-dev/mintcoil-breakpoint-carriage` |
 | Conditional Latch | `npm i @brajesh31-dev/mintcoil-conditional-latch` |
 | Clamp Rail | `npm i @brajesh31-dev/mintcoil-clamp-rail` |
+| Recipient Tray | `npm i @brajesh31-dev/mintcoil-recipient-tray` |
+| Subject Press | `npm i @brajesh31-dev/mintcoil-subject-press` |
+| Snooze Bell | `npm i @brajesh31-dev/mintcoil-snooze-bell` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
