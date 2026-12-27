@@ -1,0 +1,2 @@
+# Mintcoil Arcade Controls
+One dependency-free JS module per control. Catalog.js records available modules. All modules have native semantics and form value; docs/API.md documents their public interfaces. No network assets needed.
