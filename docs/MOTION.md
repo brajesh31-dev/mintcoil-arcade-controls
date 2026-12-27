@@ -99,3 +99,12 @@ Artwork dial rotates, Fresnel lens brightness and projected beam respond in real
 
 ## Receipt Export
 Spring button compresses as receipt emerges, reset retracts paper; no fake network or download.
+
+## Mode Disc
+Independent disc indexes 120 degrees and lever rebounds on actual change, direct reverse radio selection.
+
+## Access Cabinet
+Independent physical key slides into each cabinet while lock withdraws; toggle reverses.
+
+## Weight Converter
+Capsule and scale pointer respond to real canonical mass; spring lever toggles units without accumulated roundoff.
