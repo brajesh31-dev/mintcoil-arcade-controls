@@ -106,4 +106,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Shadow Stage | `npm i @brajesh31-dev/mintcoil-shadow-stage` |
 | Align Platform | `npm i @brajesh31-dev/mintcoil-align-platform` |
 | Direction Printer | `npm i @brajesh31-dev/mintcoil-direction-printer` |
+| Pixel Loupe | `npm i @brajesh31-dev/mintcoil-pixel-loupe` |
+| Path Measure | `npm i @brajesh31-dev/mintcoil-path-measure` |
+| JSON Press | `npm i @brajesh31-dev/mintcoil-json-press` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
