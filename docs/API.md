@@ -211,3 +211,7 @@
 - `mintcoil-gap-gauge`: value gap integer; FormData gap.
 - `mintcoil-layer-order`: value layer order array; FormData layer order.
 - `mintcoil-blur-chamber`: value radius in pixels; FormData radius.
+
+- `mintcoil-focus-ring`: value width 1–8; FormData width.
+- `mintcoil-underline-switch`: value boolean; mintcoil-link custom event.
+- `mintcoil-wrap-selector`: value normal/anywhere/break-all; FormData wrapping mode.
