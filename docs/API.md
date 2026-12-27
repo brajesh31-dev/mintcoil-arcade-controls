@@ -51,3 +51,7 @@
 - `mintcoil-disclosure-pod`: value boolean open/closed, message upto240 characters.
 - `mintcoil-tag-punch`: value string array up to6, JSON form value.
 - `mintcoil-rewind-history`: value current string, history array, index getter.
+
+- `mintcoil-address-label`: value email string, valid and stamped getters, stamp event.
+- `mintcoil-compass-heading`: value 0–359 normalized, direction cardinal getter.
+- `mintcoil-shutter-reveal`: value 0–100 step5, message string.
