@@ -261,3 +261,12 @@ Each brass weight scales and settles against its own pan, numerical result follo
 
 ## Duration Gears
 All changed physical gears rotate in consistent direction on carry and borrow, actual canonical total stays synchronized.
+
+## Easing Rail
+Carriage on actual rail follows selected CSS easing, direction reversal interrupts continuously.
+
+## Exposure Projector
+Independent iris rotates with direct drag and actual image brightness, reversible.
+
+## Snap Board
+Ball follows pointer and lands on actual 5×5 grid, magnet independently toggles and snaps to nearest valid hole.
