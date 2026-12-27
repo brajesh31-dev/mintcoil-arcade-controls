@@ -72,7 +72,10 @@
     "./mintcoil-service-lift": "./controls/mintcoil-service-lift.js",
     "./mintcoil-viewer-split": "./controls/mintcoil-viewer-split.js",
     "./mintcoil-stock-rack": "./controls/mintcoil-stock-rack.js",
-    "./mintcoil-note-roll": "./controls/mintcoil-note-roll.js"
+    "./mintcoil-note-roll": "./controls/mintcoil-note-roll.js",
+    "./mintcoil-manifest-scanner": "./controls/mintcoil-manifest-scanner.js",
+    "./mintcoil-text-budget": "./controls/mintcoil-text-budget.js",
+    "./mintcoil-copy-stamp": "./controls/mintcoil-copy-stamp.js"
   },
   "files": [
     "controls",
