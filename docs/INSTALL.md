@@ -199,4 +199,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Slug Stamp | `npm i @brajesh31-dev/mintcoil-slug-stamp` |
 | Repeat Step | `npm i @brajesh31-dev/mintcoil-repeat-step` |
 | Grapheme Meter | `npm i @brajesh31-dev/mintcoil-grapheme-meter` |
+| Color Format Dial | `npm i @brajesh31-dev/mintcoil-color-format` |
+| Draft Baseline | `npm i @brajesh31-dev/mintcoil-draft-baseline` |
+| Delimiter Switch | `npm i @brajesh31-dev/mintcoil-delimiter-switch` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
