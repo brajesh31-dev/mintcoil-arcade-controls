@@ -36,7 +36,10 @@
     "./mintcoil-notice-flag": "./controls/mintcoil-notice-flag.js",
     "./mintcoil-inspection-loupe": "./controls/mintcoil-inspection-loupe.js",
     "./mintcoil-capsule-hue": "./controls/mintcoil-capsule-hue.js",
-    "./mintcoil-ribbon-bookmark": "./controls/mintcoil-ribbon-bookmark.js"
+    "./mintcoil-ribbon-bookmark": "./controls/mintcoil-ribbon-bookmark.js",
+    "./mintcoil-safe-password": "./controls/mintcoil-safe-password.js",
+    "./mintcoil-marble-route": "./controls/mintcoil-marble-route.js",
+    "./mintcoil-clock-time": "./controls/mintcoil-clock-time.js"
   },
   "files": [
     "controls",
