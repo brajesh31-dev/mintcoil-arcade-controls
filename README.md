@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 84; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 87; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -96,6 +96,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Coin Counter | `@brajesh31-dev/mintcoil-coin-counter` |
 | Offset Clock | `@brajesh31-dev/mintcoil-offset-clock` |
 | Column Rack | `@brajesh31-dev/mintcoil-column-rack` |
+| Set Hopper | `@brajesh31-dev/mintcoil-set-hopper` |
+| Weighted Beam | `@brajesh31-dev/mintcoil-weighted-beam` |
+| Duration Gears | `@brajesh31-dev/mintcoil-duration-gears` |
 
 ## Build and verification
 
