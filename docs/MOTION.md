@@ -533,3 +533,12 @@ The ivory sign deploys around the brass marker and moves smoothly between four a
 
 ## Resize Jig
 An independent coral L-shaped corner grip moves on the panel edge; the actual width and height change and reverse.
+
+## Timezone Wheel
+The selector knob turns through real zones and the independent clock hand rotates to the resulting hour and minute.
+
+## File Digest
+A paper sheet rises from the proof scanner on local selection and the latch settles when the actual digest completes.
+
+## Fraction Drums
+The coral and ivory rolling numeral drums turn as actual integer values change or reduce; reversal restores the original numbers.
