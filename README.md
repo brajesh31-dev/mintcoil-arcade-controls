@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 192; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 195; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -204,6 +204,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Slug Stamp | `@brajesh31-dev/mintcoil-slug-stamp` |
 | Repeat Step | `@brajesh31-dev/mintcoil-repeat-step` |
 | Grapheme Meter | `@brajesh31-dev/mintcoil-grapheme-meter` |
+| Color Format Dial | `@brajesh31-dev/mintcoil-color-format` |
+| Draft Baseline | `@brajesh31-dev/mintcoil-draft-baseline` |
+| Delimiter Switch | `@brajesh31-dev/mintcoil-delimiter-switch` |
 
 ## Build and verification
 
