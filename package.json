@@ -207,7 +207,11 @@
     "./mintcoil-delimiter-switch": "./controls/mintcoil-delimiter-switch.js",
     "./mintcoil-field-state": "./controls/mintcoil-field-state.js",
     "./mintcoil-timecode-gear": "./controls/mintcoil-timecode-gear.js",
-    "./mintcoil-focus-rail": "./controls/mintcoil-focus-rail.js"
+    "./mintcoil-focus-rail": "./controls/mintcoil-focus-rail.js",
+    "./mintcoil-relative-time": "./controls/mintcoil-relative-time.js",
+    "./mintcoil-image-probe": "./controls/mintcoil-image-probe.js",
+    "./mintcoil-phrase-seal": "./controls/mintcoil-phrase-seal.js",
+    "./mintcoil-final-proof": "./controls/mintcoil-final-proof.js"
   },
   "files": [
     "controls",
