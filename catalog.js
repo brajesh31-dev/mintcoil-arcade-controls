@@ -2032,7 +2032,8 @@ export const ITEMS=[
       "breakpoint-carriage-handle.webp",
       "breakpoint-carriage-tile.webp"
     ],
-    "tag": "mintcoil-breakpoint-carriage"
+    "tag": "mintcoil-breakpoint-carriage",
+    "version": 2
   },
   {
     "slug": "mintcoil-conditional-latch",
@@ -2044,7 +2045,8 @@ export const ITEMS=[
       "conditional-latch-lever.webp",
       "conditional-latch-plaque.webp"
     ],
-    "tag": "mintcoil-conditional-latch"
+    "tag": "mintcoil-conditional-latch",
+    "version": 2
   },
   {
     "slug": "mintcoil-clamp-rail",
@@ -2093,5 +2095,41 @@ export const ITEMS=[
       "snooze-bell-ticket.webp"
     ],
     "tag": "mintcoil-snooze-bell"
+  },
+  {
+    "slug": "mintcoil-file-format-gate",
+    "title": "File Format Gate",
+    "category": "Input",
+    "description": "Choose a local file and validate its filename extension against a selected format group; rejected files are omitted from form data.",
+    "art": [
+      "file-format-frame.webp",
+      "file-format-gate.webp",
+      "file-format-card.webp"
+    ],
+    "tag": "mintcoil-file-format-gate"
+  },
+  {
+    "slug": "mintcoil-line-clamp",
+    "title": "Line Clamp Press",
+    "category": "Input",
+    "description": "Choose one through five visible lines of an actual CSS-clamped text sample.",
+    "art": [
+      "line-clamp-frame.webp",
+      "line-clamp-bar.webp",
+      "line-clamp-paper.webp"
+    ],
+    "tag": "mintcoil-line-clamp"
+  },
+  {
+    "slug": "mintcoil-currency-wheel",
+    "title": "Currency Wheel",
+    "category": "Input",
+    "description": "Format the same numeric amount as USD, EUR, INR or JPY using Intl without implying currency conversion.",
+    "art": [
+      "currency-wheel-frame.webp",
+      "currency-wheel-knob.webp",
+      "currency-wheel-coin.webp"
+    ],
+    "tag": "mintcoil-currency-wheel"
   }
 ];
