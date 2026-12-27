@@ -215,3 +215,7 @@
 - `mintcoil-focus-ring`: value width 1–8; FormData width.
 - `mintcoil-underline-switch`: value boolean; mintcoil-link custom event.
 - `mintcoil-wrap-selector`: value normal/anywhere/break-all; FormData wrapping mode.
+
+- `mintcoil-breakpoint-carriage`: value 0–2; FormData compact/medium/wide.
+- `mintcoil-conditional-latch`: value {enabled,label}; JSON form value.
+- `mintcoil-clamp-rail`: value {min,max,value}; JSON form value.
