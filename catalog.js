@@ -1799,5 +1799,41 @@ export const ITEMS=[
       "serial-ticket.webp"
     ],
     "tag": "mintcoil-serial-mask"
+  },
+  {
+    "slug": "mintcoil-image-position",
+    "title": "Image Position",
+    "category": "Input",
+    "description": "Actual CSS object-position percentages with direct two-axis joystick and keyboard.",
+    "art": [
+      "position-frame.webp",
+      "position-joystick.webp",
+      "position-sample.webp"
+    ],
+    "tag": "mintcoil-image-position"
+  },
+  {
+    "slug": "mintcoil-date-format",
+    "title": "Date Format",
+    "category": "Input",
+    "description": "Actual Intl date formatting in four locales without changing the UTC day.",
+    "art": [
+      "date-printer.webp",
+      "date-wheel.webp",
+      "date-ticket.webp"
+    ],
+    "tag": "mintcoil-date-format"
+  },
+  {
+    "slug": "mintcoil-opacity-blend",
+    "title": "Opacity Blend",
+    "category": "Input",
+    "description": "Real composited CSS opacity against a fixed original glass reference.",
+    "art": [
+      "opacity-platform.webp",
+      "opacity-coral.webp",
+      "opacity-pattern.webp"
+    ],
+    "tag": "mintcoil-opacity-blend"
   }
 ];
