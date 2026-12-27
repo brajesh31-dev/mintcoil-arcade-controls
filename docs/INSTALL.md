@@ -184,4 +184,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Tri Filter | `npm i @brajesh31-dev/mintcoil-tri-filter` |
 | Tooltip Anchor | `npm i @brajesh31-dev/mintcoil-tooltip-anchor` |
 | Resize Jig | `npm i @brajesh31-dev/mintcoil-resize-jig` |
+| Timezone Wheel | `npm i @brajesh31-dev/mintcoil-timezone-wheel` |
+| File Digest | `npm i @brajesh31-dev/mintcoil-file-digest` |
+| Fraction Drums | `npm i @brajesh31-dev/mintcoil-fraction-drums` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
