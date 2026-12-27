@@ -371,3 +371,12 @@ Mechanical needle and knob follow actual logarithmic exponent, with reversible d
 
 ## Preset Slots
 Independent stamp caps rise on selection, empty stamps dim, stored values remain visible and restoration changes actual value.
+
+## Document Carousel
+Independent cards sweep through the carousel and lift the current card; physical wheel turns with navigation.
+
+## Debounce Clock
+Winding hand tracks actual timer progress and indicator glows only while a commit is pending.
+
+## Tally Difference
+Independent tactile push keys increment values and keyboard reverses without affecting the other counter.
