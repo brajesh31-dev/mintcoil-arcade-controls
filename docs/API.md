@@ -87,3 +87,7 @@
 - `mintcoil-manifest-scanner`: value array of unique id/quantity records; state ready/reading/valid/invalid.
 - `mintcoil-text-budget`: value text, limit 10–80, over boolean.
 - `mintcoil-copy-stamp`: value text; state ready/pending/copied/denied; copyresult event.
+
+- `mintcoil-ratio-counter`: value two integers 1–99; reduced getter.
+- `mintcoil-date-span`: value pair ISO dates, days getter or null, reversed getter.
+- `mintcoil-pair-tray`: value array of source/destination objects, one-to-one uniqueness.
