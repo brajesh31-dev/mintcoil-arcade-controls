@@ -114,7 +114,10 @@
     "./mintcoil-json-press": "./controls/mintcoil-json-press.js",
     "./mintcoil-url-ticket": "./controls/mintcoil-url-ticket.js",
     "./mintcoil-markdown-plate": "./controls/mintcoil-markdown-plate.js",
-    "./mintcoil-branch-check": "./controls/mintcoil-branch-check.js"
+    "./mintcoil-branch-check": "./controls/mintcoil-branch-check.js",
+    "./mintcoil-silhouette-valve": "./controls/mintcoil-silhouette-valve.js",
+    "./mintcoil-frame-reel": "./controls/mintcoil-frame-reel.js",
+    "./mintcoil-csv-docket": "./controls/mintcoil-csv-docket.js"
   },
   "files": [
     "controls",
