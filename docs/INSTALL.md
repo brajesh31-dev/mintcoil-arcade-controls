@@ -112,4 +112,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | URL Ticket | `npm i @brajesh31-dev/mintcoil-url-ticket` |
 | Markdown Plate | `npm i @brajesh31-dev/mintcoil-markdown-plate` |
 | Branch Check | `npm i @brajesh31-dev/mintcoil-branch-check` |
+| Silhouette Valve | `npm i @brajesh31-dev/mintcoil-silhouette-valve` |
+| Frame Reel | `npm i @brajesh31-dev/mintcoil-frame-reel` |
+| CSV Docket | `npm i @brajesh31-dev/mintcoil-csv-docket` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
