@@ -156,7 +156,10 @@
     "./mintcoil-serial-mask": "./controls/mintcoil-serial-mask.js",
     "./mintcoil-image-position": "./controls/mintcoil-image-position.js",
     "./mintcoil-date-format": "./controls/mintcoil-date-format.js",
-    "./mintcoil-opacity-blend": "./controls/mintcoil-opacity-blend.js"
+    "./mintcoil-opacity-blend": "./controls/mintcoil-opacity-blend.js",
+    "./mintcoil-snap-track": "./controls/mintcoil-snap-track.js",
+    "./mintcoil-reading-measure": "./controls/mintcoil-reading-measure.js",
+    "./mintcoil-text-align-press": "./controls/mintcoil-text-align-press.js"
   },
   "files": [
     "controls",
