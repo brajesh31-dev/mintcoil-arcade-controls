@@ -1984,5 +1984,41 @@ export const ITEMS=[
       "blur-chamber-knob.webp"
     ],
     "tag": "mintcoil-blur-chamber"
+  },
+  {
+    "slug": "mintcoil-focus-ring",
+    "title": "Focus Ring",
+    "category": "Input",
+    "description": "Control actual CSS focus outline thickness with a physical dial and interactive test key.",
+    "art": [
+      "focus-ring-frame.webp",
+      "focus-ring-knob.webp",
+      "focus-ring-key.webp"
+    ],
+    "tag": "mintcoil-focus-ring"
+  },
+  {
+    "slug": "mintcoil-underline-switch",
+    "title": "Underline Switch",
+    "category": "Input",
+    "description": "Switch a real preview link between underlined and plain text.",
+    "art": [
+      "underline-switch-panel.webp",
+      "underline-switch-lever.webp",
+      "underline-switch-paper.webp"
+    ],
+    "tag": "mintcoil-underline-switch"
+  },
+  {
+    "slug": "mintcoil-wrap-selector",
+    "title": "Wrap Selector",
+    "category": "Input",
+    "description": "Choose normal, anywhere or break-all CSS wrapping and inspect the actual identifier.",
+    "art": [
+      "wrap-selector-press.webp",
+      "wrap-selector-coral.webp",
+      "wrap-selector-ivory.webp"
+    ],
+    "tag": "mintcoil-wrap-selector"
   }
 ];
