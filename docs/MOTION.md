@@ -551,3 +551,12 @@ Real line spacing grows or contracts while the coral lever moves progressively t
 
 ## Dedup Rack
 Duplicate coral cards slide away from the rack and return when reversed; the actual output preserves first-occurrence ordering.
+
+## Collation Dial
+Knurled coral dial turns between locales, and the real sorted ivory cards feed back into their numbered rack slots.
+
+## Logic Gate
+Two brass-mounted coral levers pivot independently while the ivory lamp illuminates only when the actual logical expression is true.
+
+## Keyboard Mode
+Coral keycap lifts to select the actual keyboard type while ivory caps settle back; the text remains unchanged.
