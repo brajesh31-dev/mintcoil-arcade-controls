@@ -163,3 +163,7 @@
 - `mintcoil-optical-fit`: value CSS object-fit mode; FormData mode.
 - `mintcoil-logarithmic-dial`: value number, exponent getter; FormData actual number.
 - `mintcoil-preset-slots`: value adjustable integer, slots and selected getters; FormData actual configuration.
+
+- `mintcoil-document-carousel`: value document array, page getter/setter; FormData documents and page.
+- `mintcoil-debounce-clock`: value committed text; draft, pending and delay; FormData committed text.
+- `mintcoil-tally-difference`: value two counters, difference getter; FormData counts and difference.
