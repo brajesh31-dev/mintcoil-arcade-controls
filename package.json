@@ -150,7 +150,10 @@
     "./mintcoil-pivot-turntable": "./controls/mintcoil-pivot-turntable.js",
     "./mintcoil-accordion-bay": "./controls/mintcoil-accordion-bay.js",
     "./mintcoil-closable-tab-rail": "./controls/mintcoil-closable-tab-rail.js",
-    "./mintcoil-validation-station": "./controls/mintcoil-validation-station.js"
+    "./mintcoil-validation-station": "./controls/mintcoil-validation-station.js",
+    "./mintcoil-sticky-header": "./controls/mintcoil-sticky-header.js",
+    "./mintcoil-flex-axis": "./controls/mintcoil-flex-axis.js",
+    "./mintcoil-serial-mask": "./controls/mintcoil-serial-mask.js"
   },
   "files": [
     "controls",
