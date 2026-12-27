@@ -1633,7 +1633,8 @@ export const ITEMS=[
       "popover-latch.webp",
       "popover-card.webp"
     ],
-    "tag": "mintcoil-popover-dock"
+    "tag": "mintcoil-popover-dock",
+    "version": 2
   },
   {
     "slug": "mintcoil-inline-edit-press",
@@ -1645,6 +1646,43 @@ export const ITEMS=[
       "edit-lever.webp",
       "edit-undo.webp"
     ],
-    "tag": "mintcoil-inline-edit-press"
+    "tag": "mintcoil-inline-edit-press",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-view-dock",
+    "title": "View Dock",
+    "category": "Navigation",
+    "description": "Actual grid, list and compact preview with physical mode cards and arrow navigation.",
+    "art": [
+      "view-dock.webp",
+      "view-ivory.webp",
+      "view-coral.webp"
+    ],
+    "tag": "mintcoil-view-dock"
+  },
+  {
+    "slug": "mintcoil-tracking-rail",
+    "title": "Tracking Rail",
+    "category": "Input",
+    "description": "Actual CSS letter spacing with direct drag, precise range and editable label.",
+    "art": [
+      "tracking-base.webp",
+      "tracking-thumb.webp",
+      "tracking-label.webp"
+    ],
+    "tag": "mintcoil-tracking-rail"
+  },
+  {
+    "slug": "mintcoil-aspect-coupler",
+    "title": "Aspect Coupler",
+    "category": "Input",
+    "description": "Linked or independent width and height with stable captured ratio and bounded integers.",
+    "art": [
+      "aspect-board.webp",
+      "aspect-coral.webp",
+      "aspect-ivory.webp"
+    ],
+    "tag": "mintcoil-aspect-coupler"
   }
 ];
