@@ -407,3 +407,12 @@ Physical sliding carriage follows real spacing changes and reverses; actual lett
 
 ## Aspect Coupler
 Independent plugs move into or out of socket when linked, dimensions follow real ratio and preview aspect.
+
+## Time Window
+Physical flip lever moves between overnight and daytime comparisons, real minute totals printed on ticket.
+
+## Density Fan
+Individual fan sectors lift on selection while real list row padding expands/contracts.
+
+## Pivot Turntable
+Detached asymmetrical sample rotates around actual selected CSS pivot, knob reverses.
