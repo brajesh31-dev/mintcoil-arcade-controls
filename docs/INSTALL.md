@@ -160,4 +160,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Autocomplete Chute | `npm i @brajesh31-dev/mintcoil-autocomplete-chute` |
 | Tree Branches | `npm i @brajesh31-dev/mintcoil-tree-branches` |
 | Tag Rename | `npm i @brajesh31-dev/mintcoil-tag-rename` |
+| Page Size Gate | `npm i @brajesh31-dev/mintcoil-page-size-gate` |
+| Range Docket | `npm i @brajesh31-dev/mintcoil-range-docket` |
+| Row Detail | `npm i @brajesh31-dev/mintcoil-row-detail` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
