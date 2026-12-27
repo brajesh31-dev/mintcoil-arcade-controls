@@ -147,3 +147,7 @@
 - `mintcoil-decimal-lathe`: value decimal string, places getter and setter, result getter; FormData rounded decimal.
 - `mintcoil-record-sieve`: value search string, matches and selected IDs getters; FormData selected IDs.
 - `mintcoil-date-shift`: value signed day shift, base date, result getter; FormData shifted date.
+
+- `mintcoil-text-slice`: value source string, range getter and setter, result getter; FormData exact selected string.
+- `mintcoil-change-balance`: value baseline and current pair, result and delta getters; FormData percentage.
+- `mintcoil-score-cutoff`: value threshold integer, matches getter; FormData exact threshold and passing values.
