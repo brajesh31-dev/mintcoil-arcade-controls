@@ -135,7 +135,10 @@
     "./mintcoil-preset-slots": "./controls/mintcoil-preset-slots.js",
     "./mintcoil-document-carousel": "./controls/mintcoil-document-carousel.js",
     "./mintcoil-debounce-clock": "./controls/mintcoil-debounce-clock.js",
-    "./mintcoil-tally-difference": "./controls/mintcoil-tally-difference.js"
+    "./mintcoil-tally-difference": "./controls/mintcoil-tally-difference.js",
+    "./mintcoil-route-breadcrumb": "./controls/mintcoil-route-breadcrumb.js",
+    "./mintcoil-command-shelf": "./controls/mintcoil-command-shelf.js",
+    "./mintcoil-notification-channels": "./controls/mintcoil-notification-channels.js"
   },
   "files": [
     "controls",
