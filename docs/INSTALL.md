@@ -178,4 +178,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | File Format Gate | `npm i @brajesh31-dev/mintcoil-file-format-gate` |
 | Line Clamp Press | `npm i @brajesh31-dev/mintcoil-line-clamp` |
 | Currency Wheel | `npm i @brajesh31-dev/mintcoil-currency-wheel` |
+| Query Dock | `npm i @brajesh31-dev/mintcoil-query-dock` |
+| Buffer Rail | `npm i @brajesh31-dev/mintcoil-buffer-rail` |
+| Normalize Press | `npm i @brajesh31-dev/mintcoil-normalize-press` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
