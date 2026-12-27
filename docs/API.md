@@ -175,3 +175,7 @@
 - `mintcoil-scroll-shuttle`: value scroll percentage; FormData percentage.
 - `mintcoil-popover-dock`: value option, open getter; FormData option.
 - `mintcoil-inline-edit-press`: value committed label, draft and editing getters; FormData committed label.
+
+- `mintcoil-view-dock`: value view mode; FormData view mode.
+- `mintcoil-tracking-rail`: value integer spacing, text getter; FormData spacing and text.
+- `mintcoil-aspect-coupler`: value dimension pair, linked and ratio getters; FormData width height linked.
