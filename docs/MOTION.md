@@ -207,3 +207,12 @@ Both physical tickets shift with real span; lever normalizes reversed dates with
 
 ## Pair Tray
 Source capsule lifts on selection; matching capsules seat with pairing-specific light, reassignment replaces conflicts; undo restores mapping.
+
+## Replace Punch
+Direct punch lever compresses on actual replace-all, paper ejects and returns on Undo.
+
+## Mean Gauge
+Direct coral wheel adds actual sample, brass needle settles at computed mean; removal reverses.
+
+## Round Robin
+Capsule moves to next carousel seat on genuine assignment; Undo restores prior recipient.
