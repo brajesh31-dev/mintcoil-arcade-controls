@@ -40,4 +40,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Date Flip | `npm i @brajesh31-dev/mintcoil-date-flip` |
 | Spotlight Contrast | `npm i @brajesh31-dev/mintcoil-spotlight-contrast` |
 | Receipt Export | `npm i @brajesh31-dev/mintcoil-receipt-export` |
+| Mode Disc | `npm i @brajesh31-dev/mintcoil-mode-disc` |
+| Access Cabinet | `npm i @brajesh31-dev/mintcoil-access-cabinet` |
+| Weight Converter | `npm i @brajesh31-dev/mintcoil-weight-converter` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
