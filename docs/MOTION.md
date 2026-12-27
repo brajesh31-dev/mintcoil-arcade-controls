@@ -416,3 +416,12 @@ Individual fan sectors lift on selection while real list row padding expands/con
 
 ## Pivot Turntable
 Detached asymmetrical sample rotates around actual selected CSS pivot, knob reverses.
+
+## Accordion Bay
+Independent mounted doors hinge open or close with correct disclosure state and real panels.
+
+## Closable Tab Rail
+Physical tabs raise when active, eject on close, restore in original order.
+
+## Validation Station
+Central status lens changes on a real validation result and physical press focuses invalid input.
