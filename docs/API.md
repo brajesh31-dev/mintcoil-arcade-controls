@@ -111,3 +111,7 @@
 - `mintcoil-coin-counter`: value counts array; total getter; form counts and total.
 - `mintcoil-offset-clock`: value UTC date/time and fixed offset; converted ISO local time getter.
 - `mintcoil-column-rack`: value permutation; table follows exact ordering.
+
+- `mintcoil-set-hopper`: value two token arrays, result getter; FormData exact result.
+- `mintcoil-weighted-beam`: value sample and weight arrays, mean getter (null at zero weight).
+- `mintcoil-duration-gears`: value total seconds, parts getter.
