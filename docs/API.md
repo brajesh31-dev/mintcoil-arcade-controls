@@ -83,3 +83,7 @@
 - `mintcoil-viewer-split`: value left panel percentage, right 100-value.
 - `mintcoil-stock-rack`: value array four slots Star/Moon/empty, counts getter.
 - `mintcoil-note-roll`: value string max120, form actual text.
+
+- `mintcoil-manifest-scanner`: value array of unique id/quantity records; state ready/reading/valid/invalid.
+- `mintcoil-text-budget`: value text, limit 10–80, over boolean.
+- `mintcoil-copy-stamp`: value text; state ready/pending/copied/denied; copyresult event.
