@@ -15,3 +15,7 @@
 - `mintcoil-band-range`: value [lower,upper] 0–100 step 5, form value lower,upper.
 - `mintcoil-basket-check`: value boolean, form on only when checked.
 - `mintcoil-stamp-field`: value string up to twelve code units; clear and native input.
+
+- `mintcoil-key-hold`: value boolean; explicit confirm and relock, form locked/unlocked.
+- `mintcoil-winding-timer`: value duration in seconds, remaining and running getters.
+- `mintcoil-ticket-search`: value query, records string array, matches getter.
