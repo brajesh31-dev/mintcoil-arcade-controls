@@ -692,5 +692,41 @@ export const ITEMS=[
       "threshold-pearl.webp"
     ],
     "tag": "mintcoil-threshold-gate"
+  },
+  {
+    "slug": "mintcoil-lane-transfer",
+    "title": "Lane Transfer",
+    "category": "Selection",
+    "description": "Real unique item transfer between available and selected lists, stable order and exact Undo.",
+    "art": [
+      "transfer-tray.webp",
+      "transfer-plus.webp",
+      "transfer-minus.webp"
+    ],
+    "tag": "mintcoil-lane-transfer"
+  },
+  {
+    "slug": "mintcoil-seal-dialog",
+    "title": "Seal Dialog",
+    "category": "Actions",
+    "description": "Native modal confirmation with cancel, confirm, and exact local Undo; no external change.",
+    "art": [
+      "seal-press.webp",
+      "seal-medallion.webp",
+      "seal-trigger.webp"
+    ],
+    "tag": "mintcoil-seal-dialog"
+  },
+  {
+    "slug": "mintcoil-service-lift",
+    "title": "Service Lift",
+    "category": "Navigation",
+    "description": "Three genuine prerequisite-controlled stages with physical elevator car, advance, back and reset.",
+    "art": [
+      "lift-shaft.webp",
+      "lift-car.webp",
+      "lift-knob.webp"
+    ],
+    "tag": "mintcoil-service-lift"
   }
 ];
