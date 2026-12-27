@@ -142,4 +142,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | View Dock | `npm i @brajesh31-dev/mintcoil-view-dock` |
 | Tracking Rail | `npm i @brajesh31-dev/mintcoil-tracking-rail` |
 | Aspect Coupler | `npm i @brajesh31-dev/mintcoil-aspect-coupler` |
+| Time Window | `npm i @brajesh31-dev/mintcoil-time-window` |
+| Density Fan | `npm i @brajesh31-dev/mintcoil-density-fan` |
+| Pivot Turntable | `npm i @brajesh31-dev/mintcoil-pivot-turntable` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
