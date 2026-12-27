@@ -247,3 +247,7 @@
 - `mintcoil-collation-dial`: value {locale,labels,sorted}; sorted JSON form value.
 - `mintcoil-logic-gate`: value {a,b,mode,result}; JSON form value.
 - `mintcoil-keyboard-mode`: value {mode,text}; JSON form value; native inputMode.
+
+- `mintcoil-range-select`: value selected token labels; JSON form value.
+- `mintcoil-cursor-guide`: value {text,start,end,selected}; JSON form value.
+- `mintcoil-table-transpose`: value {matrix,transposed,output}; transposed or original JSON matrix form value.
