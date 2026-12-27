@@ -192,7 +192,10 @@
     "./mintcoil-fraction-drums": "./controls/mintcoil-fraction-drums.js",
     "./mintcoil-byte-budget": "./controls/mintcoil-byte-budget.js",
     "./mintcoil-line-height": "./controls/mintcoil-line-height.js",
-    "./mintcoil-dedup-rack": "./controls/mintcoil-dedup-rack.js"
+    "./mintcoil-dedup-rack": "./controls/mintcoil-dedup-rack.js",
+    "./mintcoil-collation-dial": "./controls/mintcoil-collation-dial.js",
+    "./mintcoil-logic-gate": "./controls/mintcoil-logic-gate.js",
+    "./mintcoil-keyboard-mode": "./controls/mintcoil-keyboard-mode.js"
   },
   "files": [
     "controls",
