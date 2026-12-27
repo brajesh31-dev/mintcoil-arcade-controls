@@ -1152,5 +1152,41 @@ export const ITEMS=[
       "crop-lens.webp"
     ],
     "tag": "mintcoil-crop-viewer"
+  },
+  {
+    "slug": "mintcoil-corner-forge",
+    "title": "Corner Forge",
+    "category": "Input",
+    "description": "Actual CSS border-radius from square to circle, tactile screw drags and keyboard reversal.",
+    "art": [
+      "corner-press.webp",
+      "corner-tile.webp",
+      "corner-screw.webp"
+    ],
+    "tag": "mintcoil-corner-forge"
+  },
+  {
+    "slug": "mintcoil-type-press",
+    "title": "Type Press",
+    "category": "Input",
+    "description": "Actual line height and font size controls with independently adjustable sample typographic rails.",
+    "art": [
+      "type-frame.webp",
+      "type-strip.webp",
+      "type-wheel.webp"
+    ],
+    "tag": "mintcoil-type-press"
+  },
+  {
+    "slug": "mintcoil-gradient-lens",
+    "title": "Gradient Lens",
+    "category": "Input",
+    "description": "Genuine CSS linear gradient with two user-selected colors and direct rotary angle.",
+    "art": [
+      "gradient-frame.webp",
+      "gradient-glass.webp",
+      "gradient-dial.webp"
+    ],
+    "tag": "mintcoil-gradient-lens"
   }
 ];
