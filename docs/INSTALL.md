@@ -205,4 +205,8 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Field State | `npm i @brajesh31-dev/mintcoil-field-state` |
 | Timecode Gear | `npm i @brajesh31-dev/mintcoil-timecode-gear` |
 | Focus Rail | `npm i @brajesh31-dev/mintcoil-focus-rail` |
+| Relative Time Stamp | `npm i @brajesh31-dev/mintcoil-relative-time` |
+| Image Probe | `npm i @brajesh31-dev/mintcoil-image-probe` |
+| Phrase Seal | `npm i @brajesh31-dev/mintcoil-phrase-seal` |
+| Final Proof | `npm i @brajesh31-dev/mintcoil-final-proof` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
