@@ -404,5 +404,41 @@ export const ITEMS=[
       "receipt-button.webp"
     ],
     "tag": "mintcoil-receipt-export"
+  },
+  {
+    "slug": "mintcoil-mode-disc",
+    "title": "Mode Disc",
+    "category": "Selection",
+    "description": "Actual mutually exclusive Browse, Edit and Review mode via direct lever and native radio choices.",
+    "art": [
+      "mode-table.webp",
+      "mode-disc.webp",
+      "mode-lever.webp"
+    ],
+    "tag": "mintcoil-mode-disc"
+  },
+  {
+    "slug": "mintcoil-access-cabinet",
+    "title": "Access Cabinet",
+    "category": "Selection",
+    "description": "Three real editable local permission flags as separate cabinet compartments; no remote security enforcement.",
+    "art": [
+      "access-cabinet.webp",
+      "access-lock.webp",
+      "access-key.webp"
+    ],
+    "tag": "mintcoil-access-cabinet"
+  },
+  {
+    "slug": "mintcoil-weight-converter",
+    "title": "Weight Converter",
+    "category": "Input",
+    "description": "Actual unit conversion with canonical grams, native numeric value and spring lever to switch grams/ounces.",
+    "art": [
+      "weight-scale.webp",
+      "weight-lever.webp",
+      "weight-capsule.webp"
+    ],
+    "tag": "mintcoil-weight-converter"
   }
 ];
