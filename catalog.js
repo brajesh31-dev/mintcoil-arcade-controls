@@ -368,5 +368,41 @@ export const ITEMS=[
       "clock-minute.webp"
     ],
     "tag": "mintcoil-clock-time"
+  },
+  {
+    "slug": "mintcoil-date-flip",
+    "title": "Date Flip",
+    "category": "Input",
+    "description": "Actual calendar date with direct advance knob, previous day and native date input, leap-safe boundaries.",
+    "art": [
+      "date-machine.webp",
+      "date-card.webp",
+      "date-knob.webp"
+    ],
+    "tag": "mintcoil-date-flip"
+  },
+  {
+    "slug": "mintcoil-spotlight-contrast",
+    "title": "Spotlight Contrast",
+    "category": "Selection",
+    "description": "Direct mechanical dimmer changes actual grayscale sample, computes WCAG black-on-gray contrast.",
+    "art": [
+      "light-housing.webp",
+      "light-lens.webp",
+      "light-dial.webp"
+    ],
+    "tag": "mintcoil-spotlight-contrast"
+  },
+  {
+    "slug": "mintcoil-receipt-export",
+    "title": "Receipt Export",
+    "category": "Actions",
+    "description": "Physical eject button creates a real local JSON receipt download from caller records.",
+    "art": [
+      "receipt-printer.webp",
+      "receipt-paper.webp",
+      "receipt-button.webp"
+    ],
+    "tag": "mintcoil-receipt-export"
   }
 ];
