@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 87; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 90; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -99,6 +99,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Set Hopper | `@brajesh31-dev/mintcoil-set-hopper` |
 | Weighted Beam | `@brajesh31-dev/mintcoil-weighted-beam` |
 | Duration Gears | `@brajesh31-dev/mintcoil-duration-gears` |
+| Easing Rail | `@brajesh31-dev/mintcoil-easing-rail` |
+| Exposure Projector | `@brajesh31-dev/mintcoil-exposure-projector` |
+| Snap Board | `@brajesh31-dev/mintcoil-snap-board` |
 
 ## Build and verification
 
