@@ -138,7 +138,10 @@
     "./mintcoil-tally-difference": "./controls/mintcoil-tally-difference.js",
     "./mintcoil-route-breadcrumb": "./controls/mintcoil-route-breadcrumb.js",
     "./mintcoil-command-shelf": "./controls/mintcoil-command-shelf.js",
-    "./mintcoil-notification-channels": "./controls/mintcoil-notification-channels.js"
+    "./mintcoil-notification-channels": "./controls/mintcoil-notification-channels.js",
+    "./mintcoil-scroll-shuttle": "./controls/mintcoil-scroll-shuttle.js",
+    "./mintcoil-popover-dock": "./controls/mintcoil-popover-dock.js",
+    "./mintcoil-inline-edit-press": "./controls/mintcoil-inline-edit-press.js"
   },
   "files": [
     "controls",
