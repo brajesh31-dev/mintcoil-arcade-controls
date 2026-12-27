@@ -1610,5 +1610,41 @@ export const ITEMS=[
       "channel-ivory.webp"
     ],
     "tag": "mintcoil-notification-channels"
+  },
+  {
+    "slug": "mintcoil-scroll-shuttle",
+    "title": "Scroll Shuttle",
+    "category": "Navigation",
+    "description": "Actual local scroll position synchronized to a physical scrollbar, native scrolling and keyboard.",
+    "art": [
+      "scroll-reader.webp",
+      "scroll-thumb.webp",
+      "scroll-paper.webp"
+    ],
+    "tag": "mintcoil-scroll-shuttle"
+  },
+  {
+    "slug": "mintcoil-popover-dock",
+    "title": "Popover Dock",
+    "category": "Input",
+    "description": "Actual local popover selection with Escape close, arrow navigation and focus restoration.",
+    "art": [
+      "popover-tray.webp",
+      "popover-latch.webp",
+      "popover-card.webp"
+    ],
+    "tag": "mintcoil-popover-dock"
+  },
+  {
+    "slug": "mintcoil-inline-edit-press",
+    "title": "Inline Edit Press",
+    "category": "Input",
+    "description": "Local inline draft with explicit edit, commit, validation and cancellation.",
+    "art": [
+      "edit-press.webp",
+      "edit-lever.webp",
+      "edit-undo.webp"
+    ],
+    "tag": "mintcoil-inline-edit-press"
   }
 ];
