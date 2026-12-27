@@ -123,7 +123,10 @@
     "./mintcoil-date-shift": "./controls/mintcoil-date-shift.js",
     "./mintcoil-text-slice": "./controls/mintcoil-text-slice.js",
     "./mintcoil-change-balance": "./controls/mintcoil-change-balance.js",
-    "./mintcoil-score-cutoff": "./controls/mintcoil-score-cutoff.js"
+    "./mintcoil-score-cutoff": "./controls/mintcoil-score-cutoff.js",
+    "./mintcoil-find-index": "./controls/mintcoil-find-index.js",
+    "./mintcoil-key-assignment": "./controls/mintcoil-key-assignment.js",
+    "./mintcoil-queue-gate": "./controls/mintcoil-queue-gate.js"
   },
   "files": [
     "controls",
