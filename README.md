@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 177; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 180; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -189,6 +189,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Tri Filter | `@brajesh31-dev/mintcoil-tri-filter` |
 | Tooltip Anchor | `@brajesh31-dev/mintcoil-tooltip-anchor` |
 | Resize Jig | `@brajesh31-dev/mintcoil-resize-jig` |
+| Timezone Wheel | `@brajesh31-dev/mintcoil-timezone-wheel` |
+| File Digest | `@brajesh31-dev/mintcoil-file-digest` |
+| Fraction Drums | `@brajesh31-dev/mintcoil-fraction-drums` |
 
 ## Build and verification
 
