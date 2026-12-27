@@ -1483,7 +1483,7 @@ export const ITEMS=[
       "grid-tile.webp"
     ],
     "tag": "mintcoil-grid-span",
-    "version": 2
+    "version": 3
   },
   {
     "slug": "mintcoil-border-press",
@@ -1508,7 +1508,8 @@ export const ITEMS=[
       "optical-fit-carriage.webp",
       "optical-fit-sample.webp"
     ],
-    "tag": "mintcoil-optical-fit"
+    "tag": "mintcoil-optical-fit",
+    "version": 2
   },
   {
     "slug": "mintcoil-logarithmic-dial",
@@ -1520,7 +1521,8 @@ export const ITEMS=[
       "log-needle.webp",
       "log-knob.webp"
     ],
-    "tag": "mintcoil-logarithmic-dial"
+    "tag": "mintcoil-logarithmic-dial",
+    "version": 2
   },
   {
     "slug": "mintcoil-preset-slots",
@@ -1532,6 +1534,43 @@ export const ITEMS=[
       "preset-coral.webp",
       "preset-ivory.webp"
     ],
-    "tag": "mintcoil-preset-slots"
+    "tag": "mintcoil-preset-slots",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-document-carousel",
+    "title": "Document Carousel",
+    "category": "Input",
+    "description": "Three independently editable local document cards with preserved contents and reversible navigation.",
+    "art": [
+      "document-carousel.webp",
+      "document-ticket.webp",
+      "document-wheel.webp"
+    ],
+    "tag": "mintcoil-document-carousel"
+  },
+  {
+    "slug": "mintcoil-debounce-clock",
+    "title": "Debounce Clock",
+    "category": "Input",
+    "description": "Actual delayed draft commit with adjustable delay, restart and explicit cancellation.",
+    "art": [
+      "debounce-clock.webp",
+      "debounce-hand.webp",
+      "debounce-lamp.webp"
+    ],
+    "tag": "mintcoil-debounce-clock"
+  },
+  {
+    "slug": "mintcoil-tally-difference",
+    "title": "Tally Difference",
+    "category": "Input",
+    "description": "Two independent bounded integer counters and true signed difference.",
+    "art": [
+      "tally-machine.webp",
+      "tally-mint.webp",
+      "tally-coral.webp"
+    ],
+    "tag": "mintcoil-tally-difference"
   }
 ];
