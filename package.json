@@ -162,7 +162,10 @@
     "./mintcoil-text-align-press": "./controls/mintcoil-text-align-press.js",
     "./mintcoil-autocomplete-chute": "./controls/mintcoil-autocomplete-chute.js",
     "./mintcoil-tree-branches": "./controls/mintcoil-tree-branches.js",
-    "./mintcoil-tag-rename": "./controls/mintcoil-tag-rename.js"
+    "./mintcoil-tag-rename": "./controls/mintcoil-tag-rename.js",
+    "./mintcoil-page-size-gate": "./controls/mintcoil-page-size-gate.js",
+    "./mintcoil-range-docket": "./controls/mintcoil-range-docket.js",
+    "./mintcoil-row-detail": "./controls/mintcoil-row-detail.js"
   },
   "files": [
     "controls",
