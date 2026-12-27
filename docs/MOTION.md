@@ -434,3 +434,12 @@ Independent tiles use position-based FLIP animation into actual CSS flex order, 
 
 ## Serial Mask
 Physical print lever toggles grouping and ticket feeds from the machine, raw serial preserved.
+
+## Image Position
+Physical joystick follows exact crop position while actual still-life image moves in optical window.
+
+## Date Format
+Physical wheel selects locale, actual date rendering changes and original day remains on feed ticket.
+
+## Opacity Blend
+Draggable physical opacity thumb moves vertically while the real coral glass layer fades/reappears.
