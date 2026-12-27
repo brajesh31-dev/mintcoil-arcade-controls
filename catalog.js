@@ -187,5 +187,41 @@ export const ITEMS=[
       "search-ticket.webp"
     ],
     "tag": "mintcoil-ticket-search"
+  },
+  {
+    "slug": "mintcoil-prize-carousel",
+    "title": "Prize Carousel",
+    "category": "Selection",
+    "description": "Two independent illustrated collectibles rotate into the selected dock, actual radio choice with keyboard and buttons.",
+    "art": [
+      "carousel-base.webp",
+      "carousel-rocket.webp",
+      "carousel-cat.webp"
+    ],
+    "tag": "mintcoil-prize-carousel"
+  },
+  {
+    "slug": "mintcoil-balance-allocation",
+    "title": "Balance Allocation",
+    "category": "Selection",
+    "description": "Transfer eight conserved game tokens between two real allocation bins; reset to equal.",
+    "art": [
+      "balance-base.webp",
+      "balance-beam.webp",
+      "balance-block.webp"
+    ],
+    "tag": "mintcoil-balance-allocation"
+  },
+  {
+    "slug": "mintcoil-ticket-discard",
+    "title": "Ticket Discard",
+    "category": "Actions",
+    "description": "Review and discard a local sample ticket, then Undo restores the exact string; no external deletion.",
+    "art": [
+      "discard-machine.webp",
+      "discard-ticket.webp",
+      "discard-cup.webp"
+    ],
+    "tag": "mintcoil-ticket-discard"
   }
 ];
