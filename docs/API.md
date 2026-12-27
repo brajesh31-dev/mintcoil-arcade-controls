@@ -151,3 +151,7 @@
 - `mintcoil-text-slice`: value source string, range getter and setter, result getter; FormData exact selected string.
 - `mintcoil-change-balance`: value baseline and current pair, result and delta getters; FormData percentage.
 - `mintcoil-score-cutoff`: value threshold integer, matches getter; FormData exact threshold and passing values.
+
+- `mintcoil-find-index`: value query, matches and index getters; FormData query, current offset and count.
+- `mintcoil-key-assignment`: value alias triple; FormData action-to-alias mapping.
+- `mintcoil-queue-gate`: value completed prefix and pending getter; FormData completed tasks.
