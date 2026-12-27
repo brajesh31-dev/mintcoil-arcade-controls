@@ -121,4 +121,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Text Slice | `npm i @brajesh31-dev/mintcoil-text-slice` |
 | Change Balance | `npm i @brajesh31-dev/mintcoil-change-balance` |
 | Score Cutoff | `npm i @brajesh31-dev/mintcoil-score-cutoff` |
+| Find Index | `npm i @brajesh31-dev/mintcoil-find-index` |
+| Key Assignment | `npm i @brajesh31-dev/mintcoil-key-assignment` |
+| Queue Gate | `npm i @brajesh31-dev/mintcoil-queue-gate` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
