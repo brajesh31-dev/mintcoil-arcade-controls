@@ -108,3 +108,12 @@ Independent physical key slides into each cabinet while lock withdraws; toggle r
 
 ## Weight Converter
 Capsule and scale pointer respond to real canonical mass; spring lever toggles units without accumulated roundoff.
+
+## Disclosure Pod
+Lid hinges out and independent spring head emerges, actual details panel opens and closes, reverse choreography.
+
+## Tag Punch
+Physical punch lever compresses and individual illustrated printed tag ejects, actual labels removable and restorable.
+
+## Rewind History
+Independent reel wheels counterrotate on each genuine undo/redo or committed snapshot, reverse direction.
