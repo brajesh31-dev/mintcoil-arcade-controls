@@ -81,7 +81,10 @@
     "./mintcoil-pair-tray": "./controls/mintcoil-pair-tray.js",
     "./mintcoil-replace-punch": "./controls/mintcoil-replace-punch.js",
     "./mintcoil-mean-gauge": "./controls/mintcoil-mean-gauge.js",
-    "./mintcoil-round-robin": "./controls/mintcoil-round-robin.js"
+    "./mintcoil-round-robin": "./controls/mintcoil-round-robin.js",
+    "./mintcoil-case-shutter": "./controls/mintcoil-case-shutter.js",
+    "./mintcoil-match-dock": "./controls/mintcoil-match-dock.js",
+    "./mintcoil-expiry-capsule": "./controls/mintcoil-expiry-capsule.js"
   },
   "files": [
     "controls",
