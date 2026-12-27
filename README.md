@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 90; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 93; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -102,6 +102,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Easing Rail | `@brajesh31-dev/mintcoil-easing-rail` |
 | Exposure Projector | `@brajesh31-dev/mintcoil-exposure-projector` |
 | Snap Board | `@brajesh31-dev/mintcoil-snap-board` |
+| Mixture Meter | `@brajesh31-dev/mintcoil-mixture-meter` |
+| Workday Rack | `@brajesh31-dev/mintcoil-workday-rack` |
+| Crop Viewer | `@brajesh31-dev/mintcoil-crop-viewer` |
 
 ## Build and verification
 
