@@ -204,7 +204,10 @@
     "./mintcoil-grapheme-meter": "./controls/mintcoil-grapheme-meter.js",
     "./mintcoil-color-format": "./controls/mintcoil-color-format.js",
     "./mintcoil-draft-baseline": "./controls/mintcoil-draft-baseline.js",
-    "./mintcoil-delimiter-switch": "./controls/mintcoil-delimiter-switch.js"
+    "./mintcoil-delimiter-switch": "./controls/mintcoil-delimiter-switch.js",
+    "./mintcoil-field-state": "./controls/mintcoil-field-state.js",
+    "./mintcoil-timecode-gear": "./controls/mintcoil-timecode-gear.js",
+    "./mintcoil-focus-rail": "./controls/mintcoil-focus-rail.js"
   },
   "files": [
     "controls",
