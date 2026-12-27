@@ -136,4 +136,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Route Breadcrumb | `npm i @brajesh31-dev/mintcoil-route-breadcrumb` |
 | Command Shelf | `npm i @brajesh31-dev/mintcoil-command-shelf` |
 | Notification Channels | `npm i @brajesh31-dev/mintcoil-notification-channels` |
+| Scroll Shuttle | `npm i @brajesh31-dev/mintcoil-scroll-shuttle` |
+| Popover Dock | `npm i @brajesh31-dev/mintcoil-popover-dock` |
+| Inline Edit Press | `npm i @brajesh31-dev/mintcoil-inline-edit-press` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
