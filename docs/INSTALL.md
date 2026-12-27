@@ -148,4 +148,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Accordion Bay | `npm i @brajesh31-dev/mintcoil-accordion-bay` |
 | Closable Tab Rail | `npm i @brajesh31-dev/mintcoil-closable-tab-rail` |
 | Validation Station | `npm i @brajesh31-dev/mintcoil-validation-station` |
+| Sticky Header | `npm i @brajesh31-dev/mintcoil-sticky-header` |
+| Flex Axis | `npm i @brajesh31-dev/mintcoil-flex-axis` |
+| Serial Mask | `npm i @brajesh31-dev/mintcoil-serial-mask` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
