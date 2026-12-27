@@ -193,4 +193,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Collation Dial | `npm i @brajesh31-dev/mintcoil-collation-dial` |
 | Logic Gate | `npm i @brajesh31-dev/mintcoil-logic-gate` |
 | Keyboard Mode | `npm i @brajesh31-dev/mintcoil-keyboard-mode` |
+| Range Select Rack | `npm i @brajesh31-dev/mintcoil-range-select` |
+| Cursor Guide | `npm i @brajesh31-dev/mintcoil-cursor-guide` |
+| Table Transpose | `npm i @brajesh31-dev/mintcoil-table-transpose` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
