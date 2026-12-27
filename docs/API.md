@@ -263,3 +263,8 @@
 - `mintcoil-field-state`: value {mode,text}; actual required validity, included string or null form value.
 - `mintcoil-timecode-gear`: value {frames,fps,timecode}; JSON form value.
 - `mintcoil-focus-rail`: value selected action; focusedChoice; string form value.
+
+- `mintcoil-relative-time`: value {offset,unit,locale,formatted}; formatted string form value.
+- `mintcoil-image-probe`: value {name,state,width,height}; decoded JSON or null form value.
+- `mintcoil-phrase-seal`: phrase; value {matches,confirmed}; confirmed string or null form value.
+- `mintcoil-final-proof`: value {draft,reviewed,confirmed}; confirmed immutable JSON snapshot or null form value.
