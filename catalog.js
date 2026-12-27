@@ -1342,5 +1342,41 @@ export const ITEMS=[
       "csv-stamp.webp"
     ],
     "tag": "mintcoil-csv-docket"
+  },
+  {
+    "slug": "mintcoil-decimal-lathe",
+    "title": "Decimal Lathe",
+    "category": "Input",
+    "description": "Exact decimal half-away-from-zero rounding from zero to five places.",
+    "art": [
+      "decimal-lathe.webp",
+      "decimal-knob.webp",
+      "decimal-strip.webp"
+    ],
+    "tag": "mintcoil-decimal-lathe"
+  },
+  {
+    "slug": "mintcoil-record-sieve",
+    "title": "Record Sieve",
+    "category": "Input",
+    "description": "Filter local records by name or category while retaining independent selected records.",
+    "art": [
+      "sieve-tray.webp",
+      "sieve-gate.webp",
+      "sieve-ticket.webp"
+    ],
+    "tag": "mintcoil-record-sieve"
+  },
+  {
+    "slug": "mintcoil-date-shift",
+    "title": "Date Shift",
+    "category": "Input",
+    "description": "Exact reversible UTC date shift across month and leap-year boundaries.",
+    "art": [
+      "date-shift-box.webp",
+      "date-shift-wheel.webp",
+      "date-shift-card.webp"
+    ],
+    "tag": "mintcoil-date-shift"
   }
 ];
