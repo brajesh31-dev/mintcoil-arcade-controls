@@ -107,3 +107,7 @@
 - `mintcoil-quorum-rack`: value boolean array, count, required and passed getters.
 - `mintcoil-bucket-valve`: value 0–100, bounds and bucket getters.
 - `mintcoil-diff-clip`: value text pair, diff getter of op/text.
+
+- `mintcoil-coin-counter`: value counts array; total getter; form counts and total.
+- `mintcoil-offset-clock`: value UTC date/time and fixed offset; converted ISO local time getter.
+- `mintcoil-column-rack`: value permutation; table follows exact ordering.
