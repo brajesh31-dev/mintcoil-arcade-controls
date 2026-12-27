@@ -19,3 +19,7 @@
 - `mintcoil-key-hold`: value boolean; explicit confirm and relock, form locked/unlocked.
 - `mintcoil-winding-timer`: value duration in seconds, remaining and running getters.
 - `mintcoil-ticket-search`: value query, records string array, matches getter.
+
+- `mintcoil-prize-carousel`: value Rocket or Cat, native choices.
+- `mintcoil-balance-allocation`: value array [left,right] totals eight; setter uses left; form left,right.
+- `mintcoil-ticket-discard`: value local short string, review, discard and undo.
