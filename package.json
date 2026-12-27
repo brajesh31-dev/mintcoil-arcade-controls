@@ -39,7 +39,10 @@
     "./mintcoil-ribbon-bookmark": "./controls/mintcoil-ribbon-bookmark.js",
     "./mintcoil-safe-password": "./controls/mintcoil-safe-password.js",
     "./mintcoil-marble-route": "./controls/mintcoil-marble-route.js",
-    "./mintcoil-clock-time": "./controls/mintcoil-clock-time.js"
+    "./mintcoil-clock-time": "./controls/mintcoil-clock-time.js",
+    "./mintcoil-date-flip": "./controls/mintcoil-date-flip.js",
+    "./mintcoil-spotlight-contrast": "./controls/mintcoil-spotlight-contrast.js",
+    "./mintcoil-receipt-export": "./controls/mintcoil-receipt-export.js"
   },
   "files": [
     "controls",
