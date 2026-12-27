@@ -899,7 +899,8 @@ export const ITEMS=[
       "case-shutter.webp",
       "case-glass.webp"
     ],
-    "tag": "mintcoil-case-shutter"
+    "tag": "mintcoil-case-shutter",
+    "version": 2
   },
   {
     "slug": "mintcoil-match-dock",
@@ -911,7 +912,8 @@ export const ITEMS=[
       "match-coral.webp",
       "match-ivory.webp"
     ],
-    "tag": "mintcoil-match-dock"
+    "tag": "mintcoil-match-dock",
+    "version": 2
   },
   {
     "slug": "mintcoil-expiry-capsule",
@@ -923,6 +925,43 @@ export const ITEMS=[
       "expiry-lid.webp",
       "expiry-ball.webp"
     ],
-    "tag": "mintcoil-expiry-capsule"
+    "tag": "mintcoil-expiry-capsule",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-blend-chamber",
+    "title": "Blend Chamber",
+    "category": "Input",
+    "description": "Exact RGB interpolation between two selectable colors, direct vial-driven adjustment.",
+    "art": [
+      "blend-chamber.webp",
+      "blend-coral.webp",
+      "blend-blue.webp"
+    ],
+    "tag": "mintcoil-blend-chamber"
+  },
+  {
+    "slug": "mintcoil-format-register",
+    "title": "Format Register",
+    "category": "Input",
+    "description": "Native locale-aware decimal, INR currency and percentage formatting with rotary dial.",
+    "art": [
+      "format-register.webp",
+      "format-dial.webp",
+      "format-paper.webp"
+    ],
+    "tag": "mintcoil-format-register"
+  },
+  {
+    "slug": "mintcoil-chord-panel",
+    "title": "Chord Panel",
+    "category": "Input",
+    "description": "Focused local shortcut capture for modifier plus letter or digit, Escape cancellation.",
+    "art": [
+      "chord-panel.webp",
+      "chord-coral.webp",
+      "chord-ivory.webp"
+    ],
+    "tag": "mintcoil-chord-panel"
   }
 ];
