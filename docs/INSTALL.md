@@ -94,4 +94,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Set Hopper | `npm i @brajesh31-dev/mintcoil-set-hopper` |
 | Weighted Beam | `npm i @brajesh31-dev/mintcoil-weighted-beam` |
 | Duration Gears | `npm i @brajesh31-dev/mintcoil-duration-gears` |
+| Easing Rail | `npm i @brajesh31-dev/mintcoil-easing-rail` |
+| Exposure Projector | `npm i @brajesh31-dev/mintcoil-exposure-projector` |
+| Snap Board | `npm i @brajesh31-dev/mintcoil-snap-board` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
