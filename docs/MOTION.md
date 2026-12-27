@@ -72,3 +72,12 @@ Each selected capsule lifts into its own rack shelf, reverses independently, act
 
 ## Notice Flag
 Physical flag folds independently as slip emerges; dismissal retracts, Undo restores prior state.
+
+## Inspection Loupe
+Direct lens follows magnification position; inner optical layer genuinely scales the illustrated robot, reverse and cancellation restore.
+
+## Capsule Hue
+Dial rotates and capsule center tint and three sample wells update from real hue; direct drag and reverse.
+
+## Ribbon Bookmark
+Independent clip rotates and shifts into the passbook; ribbon unfurls and retracts with spring easing.
