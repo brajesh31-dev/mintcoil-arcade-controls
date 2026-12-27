@@ -35,3 +35,7 @@
 - `mintcoil-inspection-loupe`: value number 1–3 step .25, form numeric zoom.
 - `mintcoil-capsule-hue`: value hue in degrees 0–360 step 5, color CSS HSL getter and form value.
 - `mintcoil-ribbon-bookmark`: value boolean, form saved/unsaved.
+
+- `mintcoil-safe-password`: value string max64, revealed boolean; form caller value, demo masked.
+- `mintcoil-marble-route`: value array two destinations Left/Center/Right or empty, form CSV.
+- `mintcoil-clock-time`: value HH:MM 00:00–23:59, form actual time.
