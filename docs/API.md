@@ -123,3 +123,7 @@
 - `mintcoil-mixture-meter`: value two milliliter counts, percentage getter, actual percentage in FormData.
 - `mintcoil-workday-rack`: value start/end pair, days or null, includeWeekends getter.
 - `mintcoil-crop-viewer`: value ratio string, dimensions getter.
+
+- `mintcoil-corner-forge`: value radius percent; FormData exact CSS percent.
+- `mintcoil-type-press`: value lineHeight and fontSize object.
+- `mintcoil-gradient-lens`: value angle degrees; css getter and FormData exact gradient string.
