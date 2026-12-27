@@ -126,7 +126,10 @@
     "./mintcoil-score-cutoff": "./controls/mintcoil-score-cutoff.js",
     "./mintcoil-find-index": "./controls/mintcoil-find-index.js",
     "./mintcoil-key-assignment": "./controls/mintcoil-key-assignment.js",
-    "./mintcoil-queue-gate": "./controls/mintcoil-queue-gate.js"
+    "./mintcoil-queue-gate": "./controls/mintcoil-queue-gate.js",
+    "./mintcoil-label-proof": "./controls/mintcoil-label-proof.js",
+    "./mintcoil-grid-span": "./controls/mintcoil-grid-span.js",
+    "./mintcoil-border-press": "./controls/mintcoil-border-press.js"
   },
   "files": [
     "controls",
