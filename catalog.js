@@ -295,5 +295,41 @@ export const ITEMS=[
       "notice-slip.webp"
     ],
     "tag": "mintcoil-notice-flag"
+  },
+  {
+    "slug": "mintcoil-inspection-loupe",
+    "title": "Inspection Loupe",
+    "category": "Selection",
+    "description": "Move the physical lens to select actual 1\u20133\u00d7 image magnification; pointer and keyboard/numeric alternate.",
+    "art": [
+      "loupe-robot.webp",
+      "loupe-lens.webp",
+      "loupe-carriage.webp"
+    ],
+    "tag": "mintcoil-inspection-loupe"
+  },
+  {
+    "slug": "mintcoil-capsule-hue",
+    "title": "Capsule Hue",
+    "category": "Selection",
+    "description": "Physical rotary dial changes actual HSL color and related darker/lighter sample wells.",
+    "art": [
+      "hue-shell.webp",
+      "hue-dial.webp",
+      "hue-tray.webp"
+    ],
+    "tag": "mintcoil-capsule-hue"
+  },
+  {
+    "slug": "mintcoil-ribbon-bookmark",
+    "title": "Ribbon Bookmark",
+    "category": "Switches",
+    "description": "Direct brass clip saves and unsaves a genuine bookmark value, extending and retracting the physical ribbon.",
+    "art": [
+      "bookmark-book.webp",
+      "bookmark-ribbon.webp",
+      "bookmark-clip.webp"
+    ],
+    "tag": "mintcoil-ribbon-bookmark"
   }
 ];
