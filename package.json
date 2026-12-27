@@ -84,7 +84,10 @@
     "./mintcoil-round-robin": "./controls/mintcoil-round-robin.js",
     "./mintcoil-case-shutter": "./controls/mintcoil-case-shutter.js",
     "./mintcoil-match-dock": "./controls/mintcoil-match-dock.js",
-    "./mintcoil-expiry-capsule": "./controls/mintcoil-expiry-capsule.js"
+    "./mintcoil-expiry-capsule": "./controls/mintcoil-expiry-capsule.js",
+    "./mintcoil-blend-chamber": "./controls/mintcoil-blend-chamber.js",
+    "./mintcoil-format-register": "./controls/mintcoil-format-register.js",
+    "./mintcoil-chord-panel": "./controls/mintcoil-chord-panel.js"
   },
   "files": [
     "controls",
