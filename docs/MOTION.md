@@ -243,3 +243,12 @@ Direct drag or arrow control rotates valved handle, glass flow capsule moves int
 
 ## Diff Clip
 Both independent cards shift opposite directions on actual comparison swap, safe token highlights.
+
+## Coin Counter
+Each physical coin rebounds independently on a real increment or decrement.
+
+## Offset Clock
+Direct right clock cycles permitted offsets, shortest-path hands track mathematically converted time.
+
+## Column Rack
+Selected tile lifts, slides to new physical position; actual DOM column order and Undo remain synchronized.
