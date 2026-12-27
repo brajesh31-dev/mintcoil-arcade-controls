@@ -180,3 +180,12 @@ Direct trigger opens genuine modal; seal emerges only on confirm and retracts on
 
 ## Service Lift
 Independent elevator travels to real selected accessible floor, reverse and reset; the next floor must be unlocked.
+
+## Viewer Split
+Physical divider follows pointer and shifts actual flex widths, independent optical lenses react to real ratio.
+
+## Stock Rack
+Direct token selection and physical rack slot stamping, individual token move reversible.
+
+## Note Roll
+Paper feeds according to real character count, lever clears and Undo restores exact multiline text.
