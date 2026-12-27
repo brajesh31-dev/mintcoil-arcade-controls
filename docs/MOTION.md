@@ -326,3 +326,12 @@ Independent film reel rotates with every frame; lever advances and keyboard reve
 Grid renders parsed cells, physical stamp settles approved paper into tray and retracts on undo.
 
 Optional contact sound: on explicit opt-in, Ticket, Plate, Branch Check, Silhouette Valve, Frame Reel and CSV Docket play a short original filtered mechanical noise on completed user actions. No sound on load; no external audio.
+
+## Decimal Lathe
+Independent spindle advances precision and native range reverses; actual decimal digits on the imprinted strip.
+
+## Record Sieve
+Physical gate advances as unmatched tickets leave the tray, selected tickets slide forward and return on deselection.
+
+## Date Shift
+Independent calendar wheel follows signed shifts, both card values show the exact date calculation.
