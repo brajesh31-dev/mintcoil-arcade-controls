@@ -353,3 +353,12 @@ Individual keys insert or retract with assignment, collision swaps physically up
 
 ## Queue Gate
 Physical lever completes next ticket, moves it aside and raises the next; Undo returns the ticket.
+
+## Label Proof
+Physical rocker switches genuine CSS overflow modes; independent paper advances with width.
+
+## Grid Span
+The resizing peg follows actual grid endpoints, selected tile fills real CSS grid area and reverses.
+
+## Border Press
+Turning knob and moving edge gauge follow actual border size; real style and width change sample.
