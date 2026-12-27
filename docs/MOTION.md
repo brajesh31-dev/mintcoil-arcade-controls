@@ -45,3 +45,12 @@ Independent winding indicator moves against actual monotonic timer, returns on r
 
 ## Ticket Search
 Magnifier traverses to real matching tickets and returns when cleared or no match; independent printed index updates.
+
+## Prize Carousel
+Orbit changes actual layer depth, horizontal position, height and scale; reverse from current angle with continuous easing.
+
+## Balance Allocation
+Beam tips in proportion to imbalance with spring overshoot; latest physical block crosses to target pan.
+
+## Ticket Discard
+Paper moves into the shredder; glass paper cup rises only when local change completes; undo reverses the path.
