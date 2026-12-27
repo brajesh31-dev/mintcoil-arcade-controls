@@ -73,4 +73,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Manifest Scanner | `npm i @brajesh31-dev/mintcoil-manifest-scanner` |
 | Text Budget | `npm i @brajesh31-dev/mintcoil-text-budget` |
 | Copy Stamp | `npm i @brajesh31-dev/mintcoil-copy-stamp` |
+| Ratio Counter | `npm i @brajesh31-dev/mintcoil-ratio-counter` |
+| Date Span | `npm i @brajesh31-dev/mintcoil-date-span` |
+| Pair Tray | `npm i @brajesh31-dev/mintcoil-pair-tray` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
