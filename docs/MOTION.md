@@ -126,3 +126,12 @@ Needle rotates along shortest angular path, crossing 359/0 without long spin; po
 
 ## Shutter Reveal
 Slatted artwork retracts in exact proportion to actual input; handle travels with panel and reverses.
+
+## Tempo Pendulum
+Independent pendulum swings from monotonic timing and pauses; reduced motion retains beat count without swinging.
+
+## Ticket Format
+Ticket advances on explicit check, glass jewel takes valid/invalid color only after checked; editing reverses.
+
+## Card Archive
+Independent cards enter physical archive box and exit when restored, actual archived state drives position.
