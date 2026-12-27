@@ -18,7 +18,10 @@
     "./mintcoil-prize-dial-rating": "./controls/mintcoil-prize-dial-rating.js",
     "./mintcoil-token-stepper": "./controls/mintcoil-token-stepper.js",
     "./mintcoil-carousel-tabs": "./controls/mintcoil-carousel-tabs.js",
-    "./mintcoil-detent-volume": "./controls/mintcoil-detent-volume.js"
+    "./mintcoil-detent-volume": "./controls/mintcoil-detent-volume.js",
+    "./mintcoil-band-range": "./controls/mintcoil-band-range.js",
+    "./mintcoil-basket-check": "./controls/mintcoil-basket-check.js",
+    "./mintcoil-stamp-field": "./controls/mintcoil-stamp-field.js"
   },
   "files": [
     "controls",
