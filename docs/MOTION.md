@@ -234,3 +234,12 @@ Physical dial rotates shortest discrete steps, numeric receipt reflects actual n
 
 ## Chord Panel
 Two physical keycaps depress for armed capture, rebound on cancellation or recorded chord.
+
+## Quorum Rack
+Each actual approval disc seats and rotates individually, exact threshold state controls validity.
+
+## Bucket Valve
+Direct drag or arrow control rotates valved handle, glass flow capsule moves into actual bucket.
+
+## Diff Clip
+Both independent cards shift opposite directions on actual comparison swap, safe token highlights.
