@@ -39,3 +39,7 @@
 - `mintcoil-safe-password`: value string max64, revealed boolean; form caller value, demo masked.
 - `mintcoil-marble-route`: value array two destinations Left/Center/Right or empty, form CSV.
 - `mintcoil-clock-time`: value HH:MM 00:00–23:59, form actual time.
+
+- `mintcoil-date-flip`: value YYYY-MM-DD 1900–2100.
+- `mintcoil-spotlight-contrast`: value 0–100 step 5; contrast actual calculated ratio.
+- `mintcoil-receipt-export`: records {item,quantity} array, payload JSON, value export count.
