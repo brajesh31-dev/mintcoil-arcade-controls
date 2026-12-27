@@ -23,3 +23,7 @@
 - `mintcoil-prize-carousel`: value Rocket or Cat, native choices.
 - `mintcoil-balance-allocation`: value array [left,right] totals eight; setter uses left; form left,right.
 - `mintcoil-ticket-discard`: value local short string, review, discard and undo.
+
+- `mintcoil-token-dock`: value ordered array of Bolt, Flower and empty; form CSV.
+- `mintcoil-proof-press`: value boolean, form approved or unapproved.
+- `mintcoil-gear-sort`: value name/stock/stock-desc, records {name,stock} array, sorted getter.
