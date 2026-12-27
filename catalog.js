@@ -728,5 +728,41 @@ export const ITEMS=[
       "lift-knob.webp"
     ],
     "tag": "mintcoil-service-lift"
+  },
+  {
+    "slug": "mintcoil-viewer-split",
+    "title": "Viewer Split",
+    "category": "Selection",
+    "description": "True split pane width allocation with direct artwork divider and 20\u201380 percentage bounds.",
+    "art": [
+      "split-viewer.webp",
+      "split-lens.webp",
+      "split-slider.webp"
+    ],
+    "tag": "mintcoil-viewer-split"
+  },
+  {
+    "slug": "mintcoil-stock-rack",
+    "title": "Stock Rack",
+    "category": "Selection",
+    "description": "Actual four-slot stock configuration, pick Star or Moon or clear slot, true per-type counts.",
+    "art": [
+      "stock-cabinet.webp",
+      "stock-star.webp",
+      "stock-moon.webp"
+    ],
+    "tag": "mintcoil-stock-rack"
+  },
+  {
+    "slug": "mintcoil-note-roll",
+    "title": "Note Roll",
+    "category": "Input",
+    "description": "Genuine bounded multiline local note with physical clear lever and exact Undo.",
+    "art": [
+      "note-machine.webp",
+      "note-paper.webp",
+      "note-lever.webp"
+    ],
+    "tag": "mintcoil-note-roll"
   }
 ];
