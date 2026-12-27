@@ -2300,7 +2300,8 @@ export const ITEMS=[
       "collation-knob.webp",
       "collation-card.webp"
     ],
-    "tag": "mintcoil-collation-dial"
+    "tag": "mintcoil-collation-dial",
+    "version": 2
   },
   {
     "slug": "mintcoil-logic-gate",
@@ -2324,7 +2325,8 @@ export const ITEMS=[
       "keyboard-mode-coral.webp",
       "keyboard-mode-ivory.webp"
     ],
-    "tag": "mintcoil-keyboard-mode"
+    "tag": "mintcoil-keyboard-mode",
+    "version": 2
   },
   {
     "slug": "mintcoil-range-select",
@@ -2348,7 +2350,8 @@ export const ITEMS=[
       "cursor-guide-pointer.webp",
       "cursor-guide-ruler.webp"
     ],
-    "tag": "mintcoil-cursor-guide"
+    "tag": "mintcoil-cursor-guide",
+    "version": 2
   },
   {
     "slug": "mintcoil-table-transpose",
@@ -2360,6 +2363,43 @@ export const ITEMS=[
       "transpose-handle.webp",
       "transpose-card.webp"
     ],
-    "tag": "mintcoil-table-transpose"
+    "tag": "mintcoil-table-transpose",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-slug-stamp",
+    "title": "Slug Stamp",
+    "category": "Input",
+    "description": "Generate an actual URL-friendly slug from a title and explicitly apply or remove it; ASCII mode optional.",
+    "art": [
+      "slug-stamp-frame.webp",
+      "slug-stamp-handle.webp",
+      "slug-stamp-ticket.webp"
+    ],
+    "tag": "mintcoil-slug-stamp"
+  },
+  {
+    "slug": "mintcoil-repeat-step",
+    "title": "Repeat Step",
+    "category": "Input",
+    "description": "Bounded numerical stepper with press-and-hold auto-repeat and clean release.",
+    "art": [
+      "repeat-step-frame.webp",
+      "repeat-step-coral.webp",
+      "repeat-step-ivory.webp"
+    ],
+    "tag": "mintcoil-repeat-step"
+  },
+  {
+    "slug": "mintcoil-grapheme-meter",
+    "title": "Grapheme Meter",
+    "category": "Input",
+    "description": "Count user-perceived Unicode character clusters using Intl.Segmenter and validate a real form input without discarding its draft.",
+    "art": [
+      "grapheme-frame.webp",
+      "grapheme-marker.webp",
+      "grapheme-paper.webp"
+    ],
+    "tag": "mintcoil-grapheme-meter"
   }
 ];
