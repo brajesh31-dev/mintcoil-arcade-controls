@@ -187,3 +187,7 @@
 - `mintcoil-accordion-bay`: value index -1 through 2; FormData selected label.
 - `mintcoil-closable-tab-rail`: value selected tab, tabs getter; FormData tabs and selection.
 - `mintcoil-validation-station`: value field strings, errors and reviewed getters; FormData only approved fields.
+
+- `mintcoil-sticky-header`: value boolean sticky preference; FormData boolean string.
+- `mintcoil-flex-axis`: value flex-direction; FormData direction.
+- `mintcoil-serial-mask`: value raw inventory digits, grouped/result getters; FormData raw digits.
