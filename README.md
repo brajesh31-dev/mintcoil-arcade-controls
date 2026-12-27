@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 9; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 12; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -21,6 +21,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Token Stepper | `@brajesh31-dev/mintcoil-token-stepper` |
 | Carousel Tabs | `@brajesh31-dev/mintcoil-carousel-tabs` |
 | Detent Volume | `@brajesh31-dev/mintcoil-detent-volume` |
+| Capsule Band Range | `@brajesh31-dev/mintcoil-band-range` |
+| Basket Check | `@brajesh31-dev/mintcoil-basket-check` |
+| Spring Stamp Field | `@brajesh31-dev/mintcoil-stamp-field` |
 
 ## Build and verification
 
