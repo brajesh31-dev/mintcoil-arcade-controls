@@ -31,3 +31,7 @@
 - `mintcoil-ticket-pagination`: value integer page 1–total, total 1–99.
 - `mintcoil-capsule-filter`: value array Star/Moon, records and matches arrays.
 - `mintcoil-notice-flag`: value unread/read/dismissed, message string up to 80 chars.
+
+- `mintcoil-inspection-loupe`: value number 1–3 step .25, form numeric zoom.
+- `mintcoil-capsule-hue`: value hue in degrees 0–360 step 5, color CSS HSL getter and form value.
+- `mintcoil-ribbon-bookmark`: value boolean, form saved/unsaved.
