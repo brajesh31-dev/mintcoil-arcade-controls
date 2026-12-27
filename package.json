@@ -66,7 +66,10 @@
     "./mintcoil-joystick-vector": "./controls/mintcoil-joystick-vector.js",
     "./mintcoil-photo-rotate": "./controls/mintcoil-photo-rotate.js",
     "./mintcoil-parcel-message": "./controls/mintcoil-parcel-message.js",
-    "./mintcoil-threshold-gate": "./controls/mintcoil-threshold-gate.js"
+    "./mintcoil-threshold-gate": "./controls/mintcoil-threshold-gate.js",
+    "./mintcoil-lane-transfer": "./controls/mintcoil-lane-transfer.js",
+    "./mintcoil-seal-dialog": "./controls/mintcoil-seal-dialog.js",
+    "./mintcoil-service-lift": "./controls/mintcoil-service-lift.js"
   },
   "files": [
     "controls",
