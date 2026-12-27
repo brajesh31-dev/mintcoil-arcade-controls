@@ -27,7 +27,10 @@
     "./mintcoil-ticket-search": "./controls/mintcoil-ticket-search.js",
     "./mintcoil-prize-carousel": "./controls/mintcoil-prize-carousel.js",
     "./mintcoil-balance-allocation": "./controls/mintcoil-balance-allocation.js",
-    "./mintcoil-ticket-discard": "./controls/mintcoil-ticket-discard.js"
+    "./mintcoil-ticket-discard": "./controls/mintcoil-ticket-discard.js",
+    "./mintcoil-token-dock": "./controls/mintcoil-token-dock.js",
+    "./mintcoil-proof-press": "./controls/mintcoil-proof-press.js",
+    "./mintcoil-gear-sort": "./controls/mintcoil-gear-sort.js"
   },
   "files": [
     "controls",
