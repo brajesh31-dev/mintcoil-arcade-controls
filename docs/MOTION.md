@@ -452,3 +452,12 @@ Independent caliper slides with actual CSS width and paragraph reflows in real t
 
 ## Text Align Press
 Independent spring keys rise on selection and actual print proof repositions text.
+
+## Autocomplete Chute
+Individual paper suggestions drop into the chute, physical confirmation commits actual selected item.
+
+## Tree Branches
+Physical branch nodes descend into linked sockets on expansion and retract on collapse, selected node lifts.
+
+## Tag Rename
+Individual tags lift on selection, lever presses real rename, Undo restores previous label.
