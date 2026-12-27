@@ -398,3 +398,12 @@ Physical latch lifts while choices appear, selection settles card, Escape revers
 
 ## Inline Edit Press
 Press lever contacts the label only on actual commit, cancel restores previously committed value.
+
+## View Dock
+Independent seated cards lift to select and switch the actual CSS layout.
+
+## Tracking Rail
+Physical sliding carriage follows real spacing changes and reverses; actual letters expand or contract.
+
+## Aspect Coupler
+Independent plugs move into or out of socket when linked, dimensions follow real ratio and preview aspect.
