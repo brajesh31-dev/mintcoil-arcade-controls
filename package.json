@@ -141,7 +141,10 @@
     "./mintcoil-notification-channels": "./controls/mintcoil-notification-channels.js",
     "./mintcoil-scroll-shuttle": "./controls/mintcoil-scroll-shuttle.js",
     "./mintcoil-popover-dock": "./controls/mintcoil-popover-dock.js",
-    "./mintcoil-inline-edit-press": "./controls/mintcoil-inline-edit-press.js"
+    "./mintcoil-inline-edit-press": "./controls/mintcoil-inline-edit-press.js",
+    "./mintcoil-view-dock": "./controls/mintcoil-view-dock.js",
+    "./mintcoil-tracking-rail": "./controls/mintcoil-tracking-rail.js",
+    "./mintcoil-aspect-coupler": "./controls/mintcoil-aspect-coupler.js"
   },
   "files": [
     "controls",
