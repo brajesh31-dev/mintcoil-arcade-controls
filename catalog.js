@@ -1810,7 +1810,8 @@ export const ITEMS=[
       "position-joystick.webp",
       "position-sample.webp"
     ],
-    "tag": "mintcoil-image-position"
+    "tag": "mintcoil-image-position",
+    "version": 2
   },
   {
     "slug": "mintcoil-date-format",
@@ -1834,7 +1835,8 @@ export const ITEMS=[
       "opacity-coral.webp",
       "opacity-pattern.webp"
     ],
-    "tag": "mintcoil-opacity-blend"
+    "tag": "mintcoil-opacity-blend",
+    "version": 2
   },
   {
     "slug": "mintcoil-snap-track",
@@ -1870,6 +1872,43 @@ export const ITEMS=[
       "align-coral.webp",
       "align-ivory.webp"
     ],
-    "tag": "mintcoil-text-align-press"
+    "tag": "mintcoil-text-align-press",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-autocomplete-chute",
+    "title": "Autocomplete Chute",
+    "category": "Input",
+    "description": "Real local filtered autocomplete with keyboard navigation, explicit selection and Escape.",
+    "art": [
+      "autocomplete-station.webp",
+      "autocomplete-ticket.webp",
+      "autocomplete-key.webp"
+    ],
+    "tag": "mintcoil-autocomplete-chute"
+  },
+  {
+    "slug": "mintcoil-tree-branches",
+    "title": "Tree Branches",
+    "category": "Navigation",
+    "description": "Local parent expansion and child selection with selected branch preserved on collapse.",
+    "art": [
+      "tree-rack.webp",
+      "tree-ivory.webp",
+      "tree-coral.webp"
+    ],
+    "tag": "mintcoil-tree-branches"
+  },
+  {
+    "slug": "mintcoil-tag-rename",
+    "title": "Tag Rename",
+    "category": "Input",
+    "description": "Local tag renaming with duplicate rejection and exact last-change undo.",
+    "art": [
+      "tag-press.webp",
+      "tag-ivory.webp",
+      "tag-rename-lever.webp"
+    ],
+    "tag": "mintcoil-tag-rename"
   }
 ];
