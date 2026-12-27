@@ -43,4 +43,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Mode Disc | `npm i @brajesh31-dev/mintcoil-mode-disc` |
 | Access Cabinet | `npm i @brajesh31-dev/mintcoil-access-cabinet` |
 | Weight Converter | `npm i @brajesh31-dev/mintcoil-weight-converter` |
+| Disclosure Pod | `npm i @brajesh31-dev/mintcoil-disclosure-pod` |
+| Tag Punch | `npm i @brajesh31-dev/mintcoil-tag-punch` |
+| Rewind History | `npm i @brajesh31-dev/mintcoil-rewind-history` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
