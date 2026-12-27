@@ -131,3 +131,7 @@
 - `mintcoil-shadow-stage`: value X,Y,blur array; css getter and FormData exact drop-shadow.
 - `mintcoil-align-platform`: value vertical/horizontal index pair; css getter.
 - `mintcoil-direction-printer`: value text/direction object; form actual text/direction.
+
+- `mintcoil-pixel-loupe`: value coordinate pair, color and ready getters; FormData sampled hex.
+- `mintcoil-path-measure`: value two coordinate pairs, distance getter; FormData points and distance.
+- `mintcoil-json-press`: value source string; result getter, pretty state; FormData real formatted JSON.
