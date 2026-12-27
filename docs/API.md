@@ -179,3 +179,7 @@
 - `mintcoil-view-dock`: value view mode; FormData view mode.
 - `mintcoil-tracking-rail`: value integer spacing, text getter; FormData spacing and text.
 - `mintcoil-aspect-coupler`: value dimension pair, linked and ratio getters; FormData width height linked.
+
+- `mintcoil-time-window`: value time pair, minutes and overnight getters; FormData exact interval.
+- `mintcoil-density-fan`: value density mode, padding getter; FormData density mode.
+- `mintcoil-pivot-turntable`: value angle, pivot getter/setter; FormData CSS angle and origin.
