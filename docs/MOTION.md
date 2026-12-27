@@ -162,3 +162,12 @@ Flexible artwork extends with actual input, ring moves with length, reverse and 
 
 ## Joystick Vector
 Handle tilts and moves in two axes from actual vector, reverse drag and center restore.
+
+## Photo Rotate
+Direct physical dial and framed photo rotate together, reverse and reset align.
+
+## Parcel Message
+Envelope enters physical hatch only upon explicit local deposit, Undo restores exact draft and returns envelope.
+
+## Threshold Gate
+Physical slide gate moves vertically and independent pearls signal actual filtered records; reversible.
