@@ -198,3 +198,12 @@ Spool winds and unwinds with actual character count, tape tracks budget and brak
 
 ## Copy Stamp
 Stamp compresses against ticket during actual request; only verified clipboard success reveals impression and releases ticket.
+
+## Ratio Counter
+Independent direct drum increments, keyboard reverse and rebound; live exact ratio.
+
+## Date Span
+Both physical tickets shift with real span; lever normalizes reversed dates with distinct spring return.
+
+## Pair Tray
+Source capsule lifts on selection; matching capsules seat with pairing-specific light, reassignment replaces conflicts; undo restores mapping.
