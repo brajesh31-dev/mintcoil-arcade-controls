@@ -1444,7 +1444,8 @@ export const ITEMS=[
       "key-mint.webp",
       "key-coral.webp"
     ],
-    "tag": "mintcoil-key-assignment"
+    "tag": "mintcoil-key-assignment",
+    "version": 2
   },
   {
     "slug": "mintcoil-queue-gate",
@@ -1456,7 +1457,8 @@ export const ITEMS=[
       "queue-ticket.webp",
       "queue-gate.webp"
     ],
-    "tag": "mintcoil-queue-gate"
+    "tag": "mintcoil-queue-gate",
+    "version": 2
   },
   {
     "slug": "mintcoil-label-proof",
@@ -1480,7 +1482,8 @@ export const ITEMS=[
       "grid-peg.webp",
       "grid-tile.webp"
     ],
-    "tag": "mintcoil-grid-span"
+    "tag": "mintcoil-grid-span",
+    "version": 2
   },
   {
     "slug": "mintcoil-border-press",
@@ -1492,6 +1495,43 @@ export const ITEMS=[
       "border-knob.webp",
       "border-gauge.webp"
     ],
-    "tag": "mintcoil-border-press"
+    "tag": "mintcoil-border-press",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-optical-fit",
+    "title": "Optical Fit",
+    "category": "Input",
+    "description": "Real object-fit comparison with fixed contain reference and reversible four-mode preview.",
+    "art": [
+      "optical-fit-frame.webp",
+      "optical-fit-carriage.webp",
+      "optical-fit-sample.webp"
+    ],
+    "tag": "mintcoil-optical-fit"
+  },
+  {
+    "slug": "mintcoil-logarithmic-dial",
+    "title": "Logarithmic Dial",
+    "category": "Input",
+    "description": "Positive base-10 logarithmic scale from 1 to 1000 with exact exponent mapping.",
+    "art": [
+      "log-dial.webp",
+      "log-needle.webp",
+      "log-knob.webp"
+    ],
+    "tag": "mintcoil-logarithmic-dial"
+  },
+  {
+    "slug": "mintcoil-preset-slots",
+    "title": "Preset Slots",
+    "category": "Input",
+    "description": "Four local adjustable value slots with explicit save, restore and clearing.",
+    "art": [
+      "preset-tray.webp",
+      "preset-coral.webp",
+      "preset-ivory.webp"
+    ],
+    "tag": "mintcoil-preset-slots"
   }
 ];
