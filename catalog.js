@@ -2019,6 +2019,43 @@ export const ITEMS=[
       "wrap-selector-coral.webp",
       "wrap-selector-ivory.webp"
     ],
-    "tag": "mintcoil-wrap-selector"
+    "tag": "mintcoil-wrap-selector",
+    "version": 2
+  },
+  {
+    "slug": "mintcoil-breakpoint-carriage",
+    "title": "Breakpoint Carriage",
+    "category": "Input",
+    "description": "Physically resize a real viewport and switch one-, two- and three-column layouts using CSS container queries.",
+    "art": [
+      "breakpoint-carriage-frame.webp",
+      "breakpoint-carriage-handle.webp",
+      "breakpoint-carriage-tile.webp"
+    ],
+    "tag": "mintcoil-breakpoint-carriage"
+  },
+  {
+    "slug": "mintcoil-conditional-latch",
+    "title": "Conditional Latch",
+    "category": "Input",
+    "description": "Include or exclude a genuine optional input while preserving its local draft on reversal.",
+    "art": [
+      "conditional-latch-cabinet.webp",
+      "conditional-latch-lever.webp",
+      "conditional-latch-plaque.webp"
+    ],
+    "tag": "mintcoil-conditional-latch"
+  },
+  {
+    "slug": "mintcoil-clamp-rail",
+    "title": "Clamp Rail",
+    "category": "Input",
+    "description": "Two movable jaws constrain an actual numeric value between editable lower and upper bounds.",
+    "art": [
+      "clamp-rail-frame.webp",
+      "clamp-rail-coral.webp",
+      "clamp-rail-ivory.webp"
+    ],
+    "tag": "mintcoil-clamp-rail"
   }
 ];
