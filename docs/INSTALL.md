@@ -100,4 +100,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Mixture Meter | `npm i @brajesh31-dev/mintcoil-mixture-meter` |
 | Workday Rack | `npm i @brajesh31-dev/mintcoil-workday-rack` |
 | Crop Viewer | `npm i @brajesh31-dev/mintcoil-crop-viewer` |
+| Corner Forge | `npm i @brajesh31-dev/mintcoil-corner-forge` |
+| Type Press | `npm i @brajesh31-dev/mintcoil-type-press` |
+| Gradient Lens | `npm i @brajesh31-dev/mintcoil-gradient-lens` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
