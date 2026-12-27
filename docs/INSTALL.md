@@ -79,4 +79,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Replace Punch | `npm i @brajesh31-dev/mintcoil-replace-punch` |
 | Mean Gauge | `npm i @brajesh31-dev/mintcoil-mean-gauge` |
 | Round Robin | `npm i @brajesh31-dev/mintcoil-round-robin` |
+| Case Shutter | `npm i @brajesh31-dev/mintcoil-case-shutter` |
+| Match Dock | `npm i @brajesh31-dev/mintcoil-match-dock` |
+| Expiry Capsule | `npm i @brajesh31-dev/mintcoil-expiry-capsule` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
