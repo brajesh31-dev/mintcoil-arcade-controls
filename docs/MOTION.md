@@ -542,3 +542,12 @@ A paper sheet rises from the proof scanner on local selection and the latch sett
 
 ## Fraction Drums
 The coral and ivory rolling numeral drums turn as actual integer values change or reduce; reversal restores the original numbers.
+
+## Byte Budget
+Brass weighing bar travels as actual TextEncoder bytes increase or decrease; over-budget text remains editable and visibly invalid.
+
+## Line Height Gauge
+Real line spacing grows or contracts while the coral lever moves progressively through its arc.
+
+## Dedup Rack
+Duplicate coral cards slide away from the rack and return when reversed; the actual output preserves first-occurrence ordering.
