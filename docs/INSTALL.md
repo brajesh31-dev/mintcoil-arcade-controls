@@ -31,4 +31,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Ticket Pagination | `npm i @brajesh31-dev/mintcoil-ticket-pagination` |
 | Capsule Rack Filter | `npm i @brajesh31-dev/mintcoil-capsule-filter` |
 | Notice Flag | `npm i @brajesh31-dev/mintcoil-notice-flag` |
+| Inspection Loupe | `npm i @brajesh31-dev/mintcoil-inspection-loupe` |
+| Capsule Hue | `npm i @brajesh31-dev/mintcoil-capsule-hue` |
+| Ribbon Bookmark | `npm i @brajesh31-dev/mintcoil-ribbon-bookmark` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
