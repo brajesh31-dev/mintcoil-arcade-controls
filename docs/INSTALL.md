@@ -118,4 +118,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Decimal Lathe | `npm i @brajesh31-dev/mintcoil-decimal-lathe` |
 | Record Sieve | `npm i @brajesh31-dev/mintcoil-record-sieve` |
 | Date Shift | `npm i @brajesh31-dev/mintcoil-date-shift` |
+| Text Slice | `npm i @brajesh31-dev/mintcoil-text-slice` |
+| Change Balance | `npm i @brajesh31-dev/mintcoil-change-balance` |
+| Score Cutoff | `npm i @brajesh31-dev/mintcoil-score-cutoff` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
