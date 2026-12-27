@@ -45,7 +45,10 @@
     "./mintcoil-receipt-export": "./controls/mintcoil-receipt-export.js",
     "./mintcoil-mode-disc": "./controls/mintcoil-mode-disc.js",
     "./mintcoil-access-cabinet": "./controls/mintcoil-access-cabinet.js",
-    "./mintcoil-weight-converter": "./controls/mintcoil-weight-converter.js"
+    "./mintcoil-weight-converter": "./controls/mintcoil-weight-converter.js",
+    "./mintcoil-disclosure-pod": "./controls/mintcoil-disclosure-pod.js",
+    "./mintcoil-tag-punch": "./controls/mintcoil-tag-punch.js",
+    "./mintcoil-rewind-history": "./controls/mintcoil-rewind-history.js"
   },
   "files": [
     "controls",
