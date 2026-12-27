@@ -9,3 +9,12 @@ Separate gantry travel, lowering, grip compression, rising, transfer and deliver
 
 ## Coil Charge Launcher
 Pull retracts knob and compresses spring with actual power; release springs forward and sends a capsule along a bounded arc scaled to charge.
+
+## Intake Capsule
+Lid opens on actual acceptance or removal; independent file token falls into chamber, capsule carrier appears. Removal reverses movement and updates real metadata.
+
+## Rail Hatch Progress
+Each stage interpolates to its own progress, roll precedes hinge opening and upright prize emergence; native progress reflects actual value immediately.
+
+## Prize Dial Rating
+Independent pointer rotates to real rating, selected star tokens brighten, collectible rises with spring rebound and recedes on clear.
