@@ -157,4 +157,7 @@ For GitHub Packages (once release is verified), set @brajesh31-dev registry to h
 | Snap Track | `npm i @brajesh31-dev/mintcoil-snap-track` |
 | Reading Measure | `npm i @brajesh31-dev/mintcoil-reading-measure` |
 | Text Align Press | `npm i @brajesh31-dev/mintcoil-text-align-press` |
+| Autocomplete Chute | `npm i @brajesh31-dev/mintcoil-autocomplete-chute` |
+| Tree Branches | `npm i @brajesh31-dev/mintcoil-tree-branches` |
+| Tag Rename | `npm i @brajesh31-dev/mintcoil-tag-rename` |
 | Full kit | `npm i @brajesh31-dev/mintcoil-arcade-controls` |
