@@ -2,7 +2,7 @@
 
 Small machines, real controls. A distinct collection of original capsule-arcade objects with layered toy artwork and independent elastic mechanisms.
 
-**Target:** 202 original standalone controls. Source implements 21; live deployment and release status are checked separately.
+**Target:** 202 original standalone controls. Source implements 24; live deployment and release status are checked separately.
 
 - [Live gallery](https://brajesh31-dev.github.io/mintcoil-arcade-controls/)
 - [Install guide](docs/INSTALL.md)
@@ -33,6 +33,9 @@ Small machines, real controls. A distinct collection of original capsule-arcade 
 | Token Dock | `@brajesh31-dev/mintcoil-token-dock` |
 | Proof Press | `@brajesh31-dev/mintcoil-proof-press` |
 | Gear Sort | `@brajesh31-dev/mintcoil-gear-sort` |
+| Ticket Pagination | `@brajesh31-dev/mintcoil-ticket-pagination` |
+| Capsule Rack Filter | `@brajesh31-dev/mintcoil-capsule-filter` |
+| Notice Flag | `@brajesh31-dev/mintcoil-notice-flag` |
 
 ## Build and verification
 
