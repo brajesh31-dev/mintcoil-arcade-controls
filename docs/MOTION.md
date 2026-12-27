@@ -270,3 +270,12 @@ Independent iris rotates with direct drag and actual image brightness, reversibl
 
 ## Snap Board
 Ball follows pointer and lands on actual 5×5 grid, magnet independently toggles and snaps to nearest valid hole.
+
+## Mixture Meter
+Independent droplet and physical knob adjust actual volumes in 25 mL increments and reverse by arrows.
+
+## Workday Rack
+Three independent physical cards alter actual dates and weekend state, date count updates from true calendar.
+
+## Crop Viewer
+Physical lens rotates between ratio presets, preview crops while actual exporter renders exact frame.
