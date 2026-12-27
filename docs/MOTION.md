@@ -144,3 +144,12 @@ Independent day tokens flip between sun and star and settle into physical rack, 
 
 ## Priority Tower
 Selected lens lights and springs subtly while previous lens dims, direct real selection state.
+
+## Die Shape
+Die depresses and tile displays actual selected silhouette only after apply, draft revert preserves current.
+
+## Refresh Crank
+Independent gear and crank turn only while actual awaited work runs, stop on completion/error/cancel.
+
+## Drawer Save
+Physical drawer pulls out and capsule appears for actual stored value, save closes drawer, restore reopens.
