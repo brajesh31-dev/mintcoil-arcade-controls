@@ -1910,5 +1910,41 @@ export const ITEMS=[
       "tag-rename-lever.webp"
     ],
     "tag": "mintcoil-tag-rename"
+  },
+  {
+    "slug": "mintcoil-page-size-gate",
+    "title": "Page Size Gate",
+    "category": "Navigation",
+    "description": "Real local page sizes and page clamp with preserved anchor record.",
+    "art": [
+      "page-size-machine.webp",
+      "page-size-wheel.webp",
+      "page-size-paper.webp"
+    ],
+    "tag": "mintcoil-page-size-gate"
+  },
+  {
+    "slug": "mintcoil-range-docket",
+    "title": "Range Docket",
+    "category": "Input",
+    "description": "Actual inclusive local date filter with independent enable control and leap-day records.",
+    "art": [
+      "range-docket-machine.webp",
+      "range-docket-lever.webp",
+      "range-docket-paper.webp"
+    ],
+    "tag": "mintcoil-range-docket"
+  },
+  {
+    "slug": "mintcoil-row-detail",
+    "title": "Row Detail",
+    "category": "Navigation",
+    "description": "Independent expandable local record detail drawers with actual detail panels.",
+    "art": [
+      "row-detail-cabinet.webp",
+      "row-detail-card.webp",
+      "row-detail-pull.webp"
+    ],
+    "tag": "mintcoil-row-detail"
   }
 ];
