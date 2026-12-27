@@ -506,3 +506,12 @@ A lever pivots through three detents as a wax-sealed envelope moves in and out o
 
 ## Snooze Bell
 Bell compresses during the actual countdown, reverses when cancelled and rocks as the ticket rises on expiry.
+
+## File Format Gate
+Two brass-hinged gate leaves separate when the file extension matches; the card rises through the real aperture and returns when cleared.
+
+## Line Clamp Press
+The pressure bar travels along the real paper surface as the text clamps and expands; source text remains intact.
+
+## Currency Wheel
+A real detent selector rotates the brass wheel and turns the coin as the readout changes locale and denomination.
