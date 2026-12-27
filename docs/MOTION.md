@@ -344,3 +344,12 @@ Two independent physical weights change and tilt with actual difference; compari
 
 ## Score Cutoff
 Threshold pointer moves in both directions; independent sample pegs recede when filtered and lift again on return.
+
+## Find Index
+Independent magnifier follows true match position; both sides of a physical rocker navigate forward or backward.
+
+## Key Assignment
+Individual keys insert or retract with assignment, collision swaps physically update both slots.
+
+## Queue Gate
+Physical lever completes next ticket, moves it aside and raises the next; Undo returns the ticket.
