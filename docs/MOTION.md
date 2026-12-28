@@ -1,4 +1,8 @@
 # Motion system
+
+Motion expresses the real control state. It is not fabricated activity, actual machinery, or an audio performance. Keep optional nonmusical sound effects off by default and do not play them in source verification. Reduced motion must preserve meaning, committed values and effective cancellation. Compare user gestures and host property updates separately. See [design](../DESIGN.md) and [accessibility](ACCESSIBILITY.md).
+
+## Existing motion catalogue
 Every control uses original layered art and real state. No repeated idle animation masquerades as functionality.
 
 ## Shell Hatch Switch
