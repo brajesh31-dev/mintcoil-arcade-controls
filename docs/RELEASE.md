@@ -1,26 +1,18 @@
 # Release verification
 
-The first release is planned as 0.1.0. The live gallery is independent of any package publication.
+Planned version 0.1.0. Live Pages status and package publication are independent. The 202 controls and 614 embedded layers are audited source facts, with one additional gallery illustration. Original code and embedded original art are retained; no loose artwork or gallery is included in the new package candidates.
 
-## Candidate contents
+| Gate | Required evidence |
+|---|---|
+| Source | Exact 202/202 JS, tag/export checks and embedded WebP bytes |
+| Interaction | Current-commit tests at 930, 390 and 320 px in both motion preferences, side effects isolated |
+| Pages | Successful hosted deploy and actual catalogue/standalone routes |
+| Archive inventory | 203 GitHub candidates plus 406 offline npm-ready candidates; exact manifests and hashes |
+| Offline install | Independent individual and umbrella path/export and byte checks |
+| GitHub Releases | Actual immutable version and downloaded asset integrity |
+| GitHub Packages | Actual package names/version and registry integrity |
+| Public npm | Deferred; only owner-authorized future submission |
 
-- 202 individual ES-module custom elements and one umbrella package.
-- 614 original embedded WebP layers; optional short contact sound effects.
-- No runtime dependencies or external asset fetches.
-- One public main branch; source, independent demos, accessibility and usage documentation.
+Historical CI and Pages succeeded and the current live catalogue was checked, but this does not establish a fresh release or registry. The existing root source manifest remains private. Never advertise a candidate install as available without checking its exact version. Do not use the broad legacy umbrella file list as final distribution evidence.
 
-## Required checks
-
-| Gate | Evidence |
-| --- | --- |
-| Source validation | `node tests/check.mjs` |
-| Browser syntax | `node --check tests/browser.mjs` |
-| Interaction QA | Successful existing CI across 930, 390 and 320 px, each with standard and reduced motion |
-| Hosted gallery | Successful GitHub Actions Pages deployment, actual 202/202 gallery count |
-| Archive integrity | `node scripts/pack-local.mjs local-archives`, including SHA-256 manifests and exact source bytes |
-| Clean install | Successful `node scripts/verify-install.mjs local-archives` in an authorized package-manager environment |
-| Release and registry | Immutable v0.1.0 release, all 203 package versions independently checked against actual registry records |
-
-An archive integrity pass is not a clean installation pass. A successful Pages deployment is not a release or registry publication. Do not advertise an install command as available until its specific package and version exist.
-
-The root source manifest remains private to prevent accidental registry publication. The generated archive manifests identify the intended GitHub Packages registry.
+The release notes should explicitly report source controls, eligible archives, motion and accessibility evidence, applicable rights, and outstanding verification separately. Existing immutable versions are never rewritten. See [distribution](DISTRIBUTION.md) and [testing](TESTING.md).
