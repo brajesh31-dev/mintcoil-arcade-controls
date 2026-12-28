@@ -2,9 +2,40 @@ name: Check mintcoil controls
 on:
   push:
     branches: [main]
+    paths:
+      - 'controls/**'
+      - 'assets/**'
+      - 'catalog.js'
+      - 'gallery.js'
+      - 'gallery.css'
+      - 'index.html'
+      - 'demo.html'
+      - 'package*.json'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'publication/**'
+      - '.github/workflows/**'
   pull_request:
+    branches: [main]
+    paths:
+      - 'controls/**'
+      - 'assets/**'
+      - 'catalog.js'
+      - 'gallery.js'
+      - 'gallery.css'
+      - 'index.html'
+      - 'demo.html'
+      - 'package*.json'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'publication/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: mintcoil-source-ci-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   static:
     runs-on: ubuntu-24.04
@@ -28,6 +59,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - run: npm install --ignore-scripts
+      - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npx playwright install --with-deps --only-shell chromium
       - run: npm test
