@@ -1,13 +1,15 @@
 # Changelog
 
-## 0.1.0 release candidate (unreleased)
+## Unreleased — existing collection maintenance
 
-- 202 standalone, dependency-free custom-element controls for the Mintcoil Arcade theme.
-- 614 original WebP artwork layers, embedded in the individual modules; no external artwork or sound requests.
-- Real form values, meaningful interaction, reversible mechanisms, opt-in contact sounds and keyboard operation.
-- Browse 2 switches, 32 selection controls, 18 actions, 2 progress controls, 16 navigation controls, 130 input controls and 2 feedback controls.
-- Responsive gallery cards, search, category filtering and standalone demos with individual source downloads.
-- Accessibility and reduced-motion guidance, documented component API and motion design, and an installation guide with individual and umbrella package names.
-- Source archive candidates for each component and the umbrella package with byte-level verification and SHA-256 checksums.
+- Preserve the original 202 standalone controls, 614 embedded layers and original gallery hero.
+- Expand source-specific architecture, accessibility, integration, security, privacy, installation, support, testing and distribution guidance.
+- Reconcile live gallery evidence with planned package publication; no new registry version is implied.
+- Clarify original JS with integral artwork, minimal archive boundary, and deferred public npm submission.
+- Correct the issue template's prior unrelated theme name.
 
-This is a release candidate, not a published package version. See [release verification](docs/RELEASE.md) for the remaining gates.
+## 0.1.0 candidate (historical source)
+
+The original collection implemented all 202 standalone, dependency-free control modules, independently layered artwork and native form behavior. The gallery included search, category filtering and standalone demos. The candidate had no asserted package publication in the original changelog.
+
+See [release verification](docs/RELEASE.md) for current gates. Historical candidate wording is not evidence of a published immutable release.
