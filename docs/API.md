@@ -1,4 +1,8 @@
-# APIs
+# Component APIs
+
+The reference below records distinct native component contracts. Use the exact custom-element tag, wait for module registration before assigning properties, and inspect native FormData with a unique name. Getter/setter shapes are component-specific, and event emission is defined by the source, not a universal promise. Programmatic assignments need not emit user input events. Optional soundEnabled should remain false in tests and examples. See [integration](INTEGRATION.md), [privacy](PRIVACY.md) and [accessibility](ACCESSIBILITY.md).
+
+## Exact source contract catalogue
 - `mintcoil-shell-switch`: boolean value getter/setter, native switch button, form value "true" or "false", input and change events on user toggles, optional soundEnabled. visualState reports independent springs for verification.
 
 - `mintcoil-gantry-picker`: value selected toy name or null; pending selection index; grab() and cancel().
