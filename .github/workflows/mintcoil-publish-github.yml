@@ -1,0 +1,68 @@
+name: Mintcoil manually approved immutable GitHub releases
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Exact reviewed current main commit
+        required: true
+        type: string
+      archive_run_id:
+        description: Successful exact-main read-only archive gate run
+        required: true
+        type: string
+      ci_run_id:
+        description: Successful exact-main source CI run
+        required: true
+        type: string
+      codeql_run_id:
+        description: Successful exact-main CodeQL run
+        required: true
+        type: string
+      pages_run_id:
+        description: Successful exact-main Pages run
+        required: true
+        type: string
+      batch_start:
+        description: One-based approved catalog index (umbrella at 203)
+        required: true
+        type: string
+      batch_count:
+        description: Bounded sequential batch size 1–20
+        required: true
+        type: string
+      confirmation:
+        description: Explicitly enter publish-github-only-immutable
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: mintcoil-immutable-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'publish-github-only-immutable'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      packages: write
+      actions: read
+      security-events: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Preflight and publish one bounded exact immutable GitHub batch
+        env:
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          ARCHIVE_RUN_ID: ${{ inputs.archive_run_id }}
+          CI_RUN_ID: ${{ inputs.ci_run_id }}
+          CODEQL_RUN_ID: ${{ inputs.codeql_run_id }}
+          PAGES_RUN_ID: ${{ inputs.pages_run_id }}
+          BATCH_START: ${{ inputs.batch_start }}
+          BATCH_COUNT: ${{ inputs.batch_count }}
+          CONFIRMATION: ${{ inputs.confirmation }}
+          GH_TOKEN: ${{ github.token }}
+          NODE_AUTH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 scripts/publish-mintcoil-github.py
