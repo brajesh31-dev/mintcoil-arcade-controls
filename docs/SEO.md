@@ -14,3 +14,6 @@ The public project page presents existing controls and a standalone query-based 
 ## Deployment verification
 
 Any sitemap should list only verified canonical public routes, and robots policy should agree. Validate actual status/content, metadata, title, canonical and media loading after deploy. A successful action alone is not proof of rendered routes. CDN delivery and public npm are separate verification tasks. This guidance does not assert that metadata or sitemap changes have been deployed.
+
+
+The proposed artifact builder creates a canonical static route for each exact catalog slug with unique title, description and original image metadata, plus the homepage (203 sitemap routes). The legacy query demo still functions and is noindex/follow. The generated static demo uses the original visual DOM and native runtime, serving unchanged runtime and WebP bytes. Local generation passed; deployed route verification remains separate.
